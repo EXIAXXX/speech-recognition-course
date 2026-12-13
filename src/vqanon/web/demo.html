@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VQ-VAE 语音匿名化演示</title>
+  <style>
+    :root { color-scheme: light; font-family: "Microsoft YaHei UI", "Segoe UI", sans-serif; color: #17212b; background: #f4f6f8; }
+    body { max-width: 880px; margin: 32px auto; padding: 0 20px; }
+    header { margin-bottom: 22px; }
+    h1 { margin: 0 0 8px; font-size: 28px; }
+    p { line-height: 1.55; }
+    .notice { border-left: 4px solid #d69018; background: #fff8e9; padding: 12px 16px; }
+    main { background: white; padding: 22px; border: 1px solid #dce2e8; border-radius: 8px; }
+    label { display: block; margin: 16px 0 6px; font-weight: 600; }
+    input, select, button { font: inherit; }
+    input[type=file], input[type=text], input[type=number], select { width: 100%; box-sizing: border-box; padding: 10px; border: 1px solid #aebbc7; border-radius: 4px; background: white; }
+    button { margin-top: 20px; border: 0; border-radius: 4px; padding: 11px 18px; color: white; background: #145b87; cursor: pointer; }
+    button:disabled { opacity: .55; cursor: wait; }
+    #status { min-height: 24px; margin-top: 16px; }
+    #result { display: none; margin-top: 20px; border-top: 1px solid #dce2e8; padding-top: 18px; }
+    audio { display: block; width: 100%; margin: 12px 0; }
+    pre { white-space: pre-wrap; overflow-wrap: anywhere; background: #f4f6f8; padding: 12px; }
+    .small { color: #4f5d6a; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>VQ-VAE + Prosody 语音匿名化</h1>
+    <p id="modelStatus" class="small">正在检查本机模型状态…</p>
+  </header>
+  <p class="notice">课程工程演示：上传音频后，使用真实多说话人池替换说话人条件。现有结果来自小规模开发集及固定 ECAPA 攻击器，尚未完成正式隐私验收或情绪保留评估。</p>
+  <main>
+    <form id="form">
+      <label for="audio">输入语音（WAV 或 FLAC，最多 25 MiB、30 秒）</label>
+      <input id="audio" name="audio" type="file" accept="audio/wav,audio/x-wav,audio/flac,.wav,.flac" required>
+      <audio id="sourcePlayer" controls hidden aria-label="原始音频试听"></audio>
+
+      <label for="f0_strategy">匿名化韵律策略</label>
+      <select id="f0_strategy" name="f0_strategy">
+        <option value="random">随机音高因子（0.8–1.2）</option>
+        <option value="target_mean">伪说话人目标平均音高</option>
+      </select>
+
+      <label for="seed">随机种子</label>
+      <input id="seed" name="seed" type="number" min="0" max="2147483647" value="42" required>
+
+      <label for="source_speaker">已知来源 speaker ID（可选）</label>
+      <input id="source_speaker" name="source_speaker" type="text" maxlength="120" placeholder="例如 LibriSpeech:1034">
+      <p class="small">若该身份存在于伪说话人池中，算法会将其排除。身份未知时留空；来源身份排除情况需在报告中披露。</p>
+
+      <button id="submit" type="submit">运行匿名化</button>
+    </form>
+    <div id="status" role="status" aria-live="polite"></div>
+    <section id="result">
+      <h2>匿名化输出</h2>
+      <audio id="player" controls></audio>
+      <a id="download" download="anonymous.wav">下载 WAV</a>
+      <pre id="metadata"></pre>
+    </section>
+  </main>
+  <script>
+    const statusNode = document.getElementById("status");
+    const button = document.getElementById("submit");
+    const modelStatus = document.getElementById("modelStatus");
+    async function health() {
+      try {
+        const response = await fetch("/api/health", { cache: "no-store" });
+        const body = await response.json();
+        modelStatus.textContent = body.ready
+          ? `模型已就绪 · 更新步数 ${body.model_updates} · 本机推理`
+          : `暂不可用：${body.error}`;
+      } catch (_) { modelStatus.textContent = "无法连接本机推理服务。"; }
+    }
+    health();
+    let sourceUrl;
+    document.getElementById("audio").addEventListener("change", event => {
+      if (sourceUrl) URL.revokeObjectURL(sourceUrl);
+      const file = event.target.files[0];
+      const player = document.getElementById("sourcePlayer");
+      player.hidden = !file;
+      if (file) { sourceUrl = URL.createObjectURL(file); player.src = sourceUrl; }
+    });
+    document.getElementById("form").addEventListener("submit", async (event) => {
+      event.preventDefault();
+      button.disabled = true;
+      statusNode.textContent = "正在提取特征并运行模型；首次加载可能需要一些时间…";
+      document.getElementById("result").style.display = "none";
+      try {
+        const response = await fetch("/api/infer", { method: "POST", body: new FormData(event.currentTarget) });
+        const body = await response.json();
+        if (!response.ok || !body.ok) throw new Error(body.error || `请求失败（${response.status}）`);
+        const audioUrl = `${body.audio_url}?v=${Date.now()}`;
+        document.getElementById("player").src = audioUrl;
+        document.getElementById("download").href = body.audio_url;
+        document.getElementById("metadata").textContent = JSON.stringify({
+          warning: body.warning,
+          checkpoint_step: body.metadata.checkpoint_step,
+          config_name: body.metadata.config_name,
+          speaker_selection: body.metadata.speaker_selection,
+          f0_strategy: body.metadata.f0_strategy,
+          f0_factor: body.metadata.f0_factor,
+          target_f0_mean: body.metadata.target_f0_mean,
+          forward_seconds: body.metadata.forward_seconds,
+          real_time_factor: body.metadata.real_time_factor,
+          privacy_evaluated: body.metadata.privacy_evaluated
+        }, null, 2);
+        document.getElementById("result").style.display = "block";
+        statusNode.textContent = "处理完成。请试听，并注意页面上的评估限制。";
+      } catch (error) { statusNode.textContent = `处理失败：${error.message}`; }
+      finally { button.disabled = false; }
+    });
+  </script>
+</body>
+</html>

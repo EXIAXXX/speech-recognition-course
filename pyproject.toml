@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vq-anonymizer"
+version = "0.1.0"
+description = "Stage-one research implementation of VQ-VAE with prosody-conditioned HiFi-GAN"
+requires-python = ">=3.10,<3.12"
+dependencies = [
+  "torch==2.4.1", "torchaudio==2.4.1",
+  "numpy==1.26.4", "scipy==1.14.1", "librosa==0.10.2.post1",
+  "soundfile==0.12.1", "matplotlib==3.9.4", "PyYAML==6.0.2",
+  "speechbrain==1.0.3", "huggingface-hub>=0.25,<1.0",
+  "AMFM-decompy>=1.0.11,<2", "pytest>=8,<9",
+]
+
+[project.scripts]
+vqanon = "vqanon.cli:main"
+vqanon-demo = "vqanon.demo_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+vqanon = ["web/*.html", "web/*.css", "web/*.js"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

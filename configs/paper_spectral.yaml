@@ -1,0 +1,52 @@
+# Diagnostic waveform fine-tuning after stable_gan_001, not an author recipe.
+name: paper-spectral-v3
+seed: 42
+audio:
+  sample_rate: 16000
+  n_fft: 1024
+  win_length: 400
+  hop_length: 160
+  n_mels: 80
+  fmin: 0
+  fmax: 8000
+  pitch_method: yaapt
+model:
+  encoder_channels: 768
+  code_dim: 256
+  num_codes: 1024
+  commitment_beta: 1.0
+  vq_input_norm: true
+  vq_data_init: true
+  prosody_hidden: 128
+  speaker_dim: 192
+  decoder_channels: 512
+  upsample_rates: [10, 4, 4]
+  upsample_kernels: [20, 8, 8]
+  resblock_kernels: [3, 7, 11]
+  resblock_dilations: [1, 3, 5]
+  discriminator_channels: 32
+train:
+  segment_samples: 10240
+  batch_size: 1
+  learning_rate: 0.0001
+  encoder_lr_scale: 0.05
+  codebook_lr_scale: 5.0
+  encoder_warmup_steps: 200
+  freeze_content: true
+  betas: [0.8, 0.99]
+  lr_decay: 1.0
+  grad_accumulation: 1
+  amp: true
+  clip_per_group: true
+  max_grad_norm: 10.0
+  max_vq_loss: 10.0
+  max_encoder_rms: 2.0
+  vq_init_items: 8
+  mel_weight: 45.0
+  vq_weight: 10.0
+  feature_matching_weight: 2.0
+  stft_weight: 10.0
+  # (FFT size, hop, window): 32, 64 and 128 ms windows at 16 kHz.
+  stft_resolutions: [[512, 128, 512], [1024, 256, 1024], [2048, 256, 2048]]
+  reconstruction_steps: 1000
+  save_every: 250

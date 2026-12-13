@@ -1,0 +1,3 @@
+# Project-local network setting. Official HF endpoint timed out on this machine.
+# Set https://huggingface.co on a network where it is reachable, or override HF_ENDPOINT.
+hub_endpoint: https://hf-mirror.com

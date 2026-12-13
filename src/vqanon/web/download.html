@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>语料下载监控 · VQ-Anon</title>
+  <link rel="stylesheet" href="/download.css">
+  <script src="/download.js" defer></script>
+</head>
+<body>
+  <main>
+    <header><div><span class="eyebrow">VQ-ANON / LOCAL WORKSPACE</span><h1>语料下载监控</h1><p class="subtitle">不用猜它是否还在下载。这里显示的是本机文件和后台任务的真实状态。</p></div><div class="local-tag"><span></span>仅本机访问</div></header>
+    <section class="panel hero" aria-live="polite">
+      <div class="hero-top"><span id="dataset" class="dataset">LibriSpeech / train-clean-100</span><span id="connection" class="connection">正在连接面板…</span></div>
+      <div id="state" class="state waiting"><span class="status-dot"></span><span id="state-title">读取下载状态</span></div>
+      <p id="state-message" class="state-message">首次连接后会自动刷新，不需要手动刷新页面。</p>
+      <div class="progress-heading"><div><strong id="percent">—</strong><span class="percent-sign">%</span></div><span id="bytes">正在读取本机分块文件</span></div>
+      <div id="progress" class="progress" role="progressbar" aria-label="下载进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="progress-fill"></div></div>
+      <div class="progress-note"><span>下载完成后还需要校验、解压和整理</span><span id="poll-time">每 2 秒自动检查</span></div>
+    </section>
+    <section class="metrics">
+      <article class="panel metric"><span>近期实际速度</span><strong id="speed">—</strong><small>根据最近约30秒的文件增长计算</small></article>
+      <article class="panel metric"><span>预计下载剩余</span><strong id="eta">—</strong><small>不含后续处理；网络波动时会变化</small></article>
+      <article class="panel metric"><span>后台任务</span><strong id="worker">检查中</strong><small id="heartbeat">正在读取任务锁</small></article>
+    </section>
+    <section class="panel steps-panel"><div class="section-heading"><h2>任务阶段</h2><span id="phase-label">等待状态</span></div><ol class="steps"><li id="step-download"><i>1</i><span>下载</span></li><li id="step-verify"><i>2</i><span>文件校验</span></li><li id="step-extract"><i>3</i><span>解压</span></li><li id="step-index"><i>4</i><span>整理与划分</span></li><li id="step-ready"><i>5</i><span>数据就绪</span></li></ol></section>
+    <section id="error-panel" class="panel error-panel" hidden><h2>任务错误</h2><pre id="error-message"></pre><p>断点保留，不需要删除重下。可用项目中的恢复命令继续；本页面不会偷偷重启任务。</p></section>
+    <section class="panel details"><div class="section-heading"><h2>如何判断有没有中断？</h2><span id="task-time">尚未取得状态</span></div><p>进度增加、近期速度非零，说明确实在写入新数据。任务锁消失会显示“后台任务未运行”；进程仍在但暂时无增长会显示等待警告。</p><dl><div><dt>最近文件写入</dt><dd id="file-time">—</dd></div><div><dt>数据目录</dt><dd id="job-path">—</dd></div></dl></section>
+    <footer><span>此页面只读 · 不启动下载、不启动训练、不使用云资源</span><span>页面连接失败时也会明确提示，不会把旧数字伪装成实时进度。</span></footer>
+  </main>
+</body>
+</html>

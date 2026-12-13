@@ -1,0 +1,4 @@
+# Optional independent local ASR evaluator; no API or cloud service.
+transformers==4.44.2
+safetensors==0.4.5
+tokenizers==0.19.1

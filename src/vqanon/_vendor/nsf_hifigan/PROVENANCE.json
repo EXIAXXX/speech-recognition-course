@@ -1,0 +1,27 @@
+{
+  "repository": "https://github.com/openvpi/DiffSinger",
+  "revision": "5c12a750c622d5cfe185c6ac1d27cbab8befdbb0",
+  "files": {
+    "models.py": {
+      "original_sha256": "71b5be3d1d7f8cc34624e466f69806f4e7dc3cdad8d659835b4775487546e2a3",
+      "vendored_sha256": "782938f941ddcb76b04f35ee557cb2b9a161a065b033b62bf8a2e65e602dbea4"
+    },
+    "env.py": {
+      "original_sha256": "bea225f0afdd6788c1d20dc3812bca2ba6efd5adbc3e992a6a48ac1fe5ebcf26",
+      "vendored_sha256": "bea225f0afdd6788c1d20dc3812bca2ba6efd5adbc3e992a6a48ac1fe5ebcf26"
+    },
+    "utils.py": {
+      "original_sha256": "95b1f0cae7c00e421f42ea7ca0b2c6b77cbf57b4fbc22dc60749ba35b5257957",
+      "vendored_sha256": "95b1f0cae7c00e421f42ea7ca0b2c6b77cbf57b4fbc22dc60749ba35b5257957"
+    },
+    "LICENSE": {
+      "original_sha256": "4e99b4693e8b8aa3f29ada6f80e62dba136958987a6d5eea9ecc2451528d4f83",
+      "vendored_sha256": "4e99b4693e8b8aa3f29ada6f80e62dba136958987a6d5eea9ecc2451528d4f83"
+    }
+  },
+  "changes": [
+    "Remove unused Lightning import",
+    "Remove upstream unsafe load_model; local wrapper verifies hash and uses weights_only=True"
+  ],
+  "weights_separate_license": "CC BY-NC-SA4.0, retained in weights/NOTICE"
+}

@@ -1,0 +1,19 @@
+{
+  "checks": {
+    "page": true,
+    "health": true,
+    "invalid_content_type_rejected": true,
+    "cross_origin_write_rejected": true,
+    "real_upload_inference": true,
+    "download_finite_pcm_audio": true,
+    "uploaded_input_removed": true
+  },
+  "all_passed": true,
+  "run_id": "1994fce7-0110-4839-b385-f0a4699c3064",
+  "model_step": 127384,
+  "audio_samples": 111360,
+  "input_seconds": 6.96,
+  "http_inference_seconds": 17.968999999997322,
+  "browser_visual_review": false,
+  "training_performed": false
+}

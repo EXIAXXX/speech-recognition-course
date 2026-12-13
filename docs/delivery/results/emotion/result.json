@@ -1,0 +1,108 @@
+{
+  "cremad_revision": "1658cd342dff90010aa843eaeebd53610a08b1dc",
+  "panel_sha256": "cda485584d8c267dcd8582d48a22a2ac5e8c5ad7390b67bc2ee9d60e70b9677e",
+  "source_labels": "audio-only unique majority vote",
+  "speakers": 12,
+  "ser_model": "superb/wav2vec2-base-superb-er",
+  "ser_revision": "441a7599c3b22107314dcbd9166621c5c83f2cc5",
+  "ser_sha256": "dac0f46128deec048751ce33eb1a9caecb570904d3d6cf732d6ec345cd6c2e1b",
+  "anonymizer_step": 127384,
+  "conditions": {
+    "source": {
+      "utterances": 48,
+      "uar": 0.4166666666666667,
+      "per_class": [
+        {
+          "emotion": "neu",
+          "support": 12,
+          "correct": 2,
+          "recall": 0.16666666666666666
+        },
+        {
+          "emotion": "hap",
+          "support": 12,
+          "correct": 1,
+          "recall": 0.08333333333333333
+        },
+        {
+          "emotion": "ang",
+          "support": 12,
+          "correct": 12,
+          "recall": 1.0
+        },
+        {
+          "emotion": "sad",
+          "support": 12,
+          "correct": 5,
+          "recall": 0.4166666666666667
+        }
+      ],
+      "input_kind": "user_supplied_SER_predictions",
+      "warning": "Metric calculation alone does not validate dataset, recognizer, paired conditions or speaker independence"
+    },
+    "reconstruction": {
+      "utterances": 48,
+      "uar": 0.4583333333333333,
+      "per_class": [
+        {
+          "emotion": "neu",
+          "support": 12,
+          "correct": 4,
+          "recall": 0.3333333333333333
+        },
+        {
+          "emotion": "hap",
+          "support": 12,
+          "correct": 3,
+          "recall": 0.25
+        },
+        {
+          "emotion": "ang",
+          "support": 12,
+          "correct": 12,
+          "recall": 1.0
+        },
+        {
+          "emotion": "sad",
+          "support": 12,
+          "correct": 3,
+          "recall": 0.25
+        }
+      ],
+      "input_kind": "user_supplied_SER_predictions",
+      "warning": "Metric calculation alone does not validate dataset, recognizer, paired conditions or speaker independence"
+    },
+    "anonymous": {
+      "utterances": 48,
+      "uar": 0.375,
+      "per_class": [
+        {
+          "emotion": "neu",
+          "support": 12,
+          "correct": 2,
+          "recall": 0.16666666666666666
+        },
+        {
+          "emotion": "hap",
+          "support": 12,
+          "correct": 8,
+          "recall": 0.6666666666666666
+        },
+        {
+          "emotion": "ang",
+          "support": 12,
+          "correct": 8,
+          "recall": 0.6666666666666666
+        },
+        {
+          "emotion": "sad",
+          "support": 12,
+          "correct": 0,
+          "recall": 0.0
+        }
+      ],
+      "input_kind": "user_supplied_SER_predictions",
+      "warning": "Metric calculation alone does not validate dataset, recognizer, paired conditions or speaker independence"
+    }
+  }
+}

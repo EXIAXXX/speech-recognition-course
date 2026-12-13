@@ -1,0 +1,46 @@
+{
+  "complete": true,
+  "checkpoint_step": 127384,
+  "model_updates": 307725,
+  "speakers": 25,
+  "enrollment_utterances": 25,
+  "trial_utterances": 25,
+  "asr": {
+    "source": {
+      "utterances": 25,
+      "reference_words": 803,
+      "errors": 22,
+      "wer": 0.0273972602739726,
+      "complete_decodes": 25
+    },
+    "anonymous": {
+      "utterances": 25,
+      "reference_words": 803,
+      "errors": 201,
+      "wer": 0.2503113325031133,
+      "complete_decodes": 25
+    }
+  },
+  "asv_ecapa": {
+    "trial_scores": 625,
+    "genuine_trials": 25,
+    "impostor_trials": 600,
+    "source_eer": 0.0,
+    "anonymous_eer": 0.16666666666666666,
+    "source_genuine_mean_cosine": 0.8595344424247742,
+    "anonymous_genuine_mean_cosine": 0.3124571144580841,
+    "impostor_mean_cosine": 0.13683262467384338,
+    "interpretation": "Higher anonymous EER/lower target cosine suggests reduced linkability against this fixed ECAPA attacker; no universal privacy guarantee."
+  },
+  "ser_uar": {
+    "status": "not_computed",
+    "reason": "LibriSpeech has no emotion labels; do not infer UAR from ASR or prosody scores."
+  },
+  "selected_pseudo_speaker_union_size": 201,
+  "anonymous_clipped_fraction_max": 0.0,
+  "test_opened": false,
+  "cloud_used": false,
+  "training_performed": false,
+  "quality_accepted": false,
+  "elapsed_seconds": 81.5027437999961
+}
