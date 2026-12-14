@@ -1,0 +1,2607 @@
+{
+  "split": "dev",
+  "records": {
+    "ctc": {
+      "source": [
+        {
+          "text": "MISSUS RACHEL WOULD HAVE LIKED TO STAY UNTIL MATTHEW CAME HOME WITH HIS IMPORTED ORPHAN BUT REFLECTING THAT IT WOULD BE A GOOD TWO HOURS AT LEAST BEFORE HIS ARRIVAL SHE CONCLUDED TO GO UP THE ROAD TO ROBERT BELL'S AND TELL THE NEWS IT WOULD CERTAINLY MAKE A SENSATION SECOND TO NONE",
+          "reference_words": 54,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": "ISABEL PRESENTLY FOUND HERSELF IN THE SINGULAR SITUATION OF DEFENDING THE BRITISH CONSTITUTION AGAINST HER AUNT",
+          "reference_words": 16,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": "A CONVENIENT CAKE THAT INSURES BEAUTIFUL TEETH",
+          "reference_words": 7,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": "PETER REMEMBERED HOW HE HAD WATCHED WELCOME ROBIN LISTEN AND THEN SUDDENLY PLUNGE HIS BILL INTO THE GROUND AND PULL OUT A WORM BUT THE WORMS WELCOME ROBIN GOT WERE ALWAYS CLOSE TO THE SURFACE",
+          "reference_words": 35,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": "AS I SEE THERE IS NO CONCEALING ANYTHING FROM YOU YES I WAS EXPECTED AND VERY IMPATIENTLY I ACKNOWLEDGE",
+          "reference_words": 19,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": "AND ALL THE TIME THE SLY FOX HAD GOT THE TIMES IN HIS COAT POCKET BUT HE WAS ONLY OBEYING THE ORDERS OF HIS MASTER IT HAD BEEN CAPTAIN LEVISON'S RECENT PLEASURE THAT THE NEWSPAPERS SHOULD NOT BE SEEN BY LADY ISABEL UNTIL HE HAD OVERLOOKED THEM",
+          "reference_words": 49,
+          "errors": 2,
+          "substitutions": 1,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.04081632653061224
+        },
+        {
+          "text": "SINCE THEY ARE ENDOWED WITH MANY ORGANS ANALOGOUS TO OURS THEY COULD AS EASILY COMMUNICATE THEIR THOUGHTS TO US AS TO THEIR FELLOWS",
+          "reference_words": 23,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": "AND GO ON EXCHANGING I SHALL CERTAINLY LOSE AND THEREFORE SHOULD NOT EXCHANGE WHEN MY OPPONENT HAS SIXTEEN MEN AND I HAVE FOURTEEN I AM ONLY ONE EIGHTH WEAKER THAN HE BUT WHEN I HAVE EXCHANGED THIRTEEN MORE MEN",
+          "reference_words": 38,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": "MY FATHER SHALL I HAVE TIME ASKED THE DYING MAN GOD WILL GIVE IT T YOU REPLIED THE MONK",
+          "reference_words": 19,
+          "errors": 1,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.05263157894736842
+        },
+        {
+          "text": "WHOM I HAD MADE HER MEET HAD TOLD ME THAT ONLY REST AND CALM COULD PRESERVE HER HEALTH SO THAT IN PLACE OF SUPPER AND SLEEPLESS NIGHTS I SUCCEEDED IN SUBSTITUTING A HYGENIC REGIME AND REGULAR SLEEP IN SPITE OF HERSELF",
+          "reference_words": 41,
+          "errors": 1,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.024390243902439025
+        },
+        {
+          "text": "FAMILIAR WITH THE WAYS OF EVOLUTION ELSEWHERE IN THE UNIVERSE WE NATURALLY SHOULD HAVE WONDERED WHAT COURSE IT WOULD TAKE ON THIS EARTH EVEN IN THIS OUT OF THE WAY CORNER OF THE COSMOS WE MIGHT HAVE REFLECTED AND ON THIS TINY STAR",
+          "reference_words": 43,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": "FOR SEVERAL DAYS THE AMERICAN AND FRENCH AVIATORS HAD BEEN REPORTING HEAVY GERMAN FORMATIONS IN THAT REGION EVIDENTLY WITH THE DESIGN OF A TERRIFIC ASSAULT BUT THE ALLIED COMMANDERS HAD NOT EXPECTED IT SO SOON AND IN TRUTH THEY WERE NOT FULLY PREPARED FOR IT",
+          "reference_words": 45,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": "IT SERVED AS BOTH NEST AND NOURISHMENT FOR MYRIADS OF CRUSTACEANS AND MOLLUSKS FOR CRABS AND CUTTLEFISH HERE SEALS AND OTTERS COULD INDULGE IN A SUMPTUOUS MEAL MIXING MEAT FROM FISH",
+          "reference_words": 31,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": "WHO PERHAPS USED TO ALLOW HIMSELF TO BE HARNESSED BY THE PLOW AT ANY RATE OUR HERO SUCCEEDED PERFECTLY WELL IN BREAKING UP THE GREEN SWORD AND BY THE TIME THAT THE MOON WAS A QUARTER OF HER JOURNEY UP THE SKY THE PLOWED FIELD LAY BEFORE HIM",
+          "reference_words": 47,
+          "errors": 3,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 1,
+          "wer": 0.06382978723404255
+        },
+        {
+          "text": "HE WAS SITTING UPON HIS HORSE AND STARING WITH AMAZEMENT AT BETH",
+          "reference_words": 12,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": "THE GRANDEST I HAD CARRIED IN MANY A DAY I REACHED THE HOTEL ON THE LAKE ABOUT DUSK WITH ALL MY FRESH RICHES AND MY FIRST MOUNTAIN RAMBLE IN UTAH WAS ACCOMPLISHED ON MY WAY BACK TO THE CITY THE NEXT DAY",
+          "reference_words": 42,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": "WAS ONCE UNITED FRONT TO FRONT WITH THE GREATER GLACIER THOUGH AT FIRST BOTH WERE TRIBUTARIES OF THE MAIN STICKEEN GLACIER WHICH ONCE FILLED THE WHOLE GRAND CANYON AFTER THE MAIN TRUNK CANYON WAS MELTED OUT",
+          "reference_words": 36,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": "SHE STRUGGLED THEY HELD HER HER EYES PRAYED TO HIS BUT HIS WERE THE FIRE OF DELL SHE FELL BACK UPON HER PILLOW IN SILENCE HE HAD NOT UTTERED A WORD HE HELD HER",
+          "reference_words": 34,
+          "errors": 1,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.029411764705882353
+        },
+        {
+          "text": "UNIVERSALLY RECEIVED WITH FAVOR AND DISTINCTION IN REALITY HIS WEALTH AND IMPORTANCE HIS MILITARY HONORS AND THE DIGNITY OF HIS CHARACTER AS EXPRESSED IN HIS MANNERS AND DEPORTMENT",
+          "reference_words": 28,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": "I HAVE SO MANY FRESHMEN SHE APOLOGIZED I CANNOT ALL OF THEM WITH THEIR QUEER NAMES REMEMBER PRISCILLA INQUIRED ABOUT KATE FERRIS FROM THE FRESHMAN SHE KNEW",
+          "reference_words": 27,
+          "errors": 1,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.037037037037037035
+        },
+        {
+          "text": "HE FELT THAT THIS TIME AT ANY RATE HE WAS NOT BEING DECEIVED BY THE OUTWARD SHOWS OF A CHARMING HUMAN BEING THIS YOUNG WOMAN HAD REAL FIRMNESS OF CHARACTER TO BACK UP HER FREE AND INDEPENDENT JUDGMENTS",
+          "reference_words": 38,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": "WHICH OFTEN SALUTED MY EARS PROCEEDED FROM THE THROATS OF THE LITTLE WINGED ANIMALS",
+          "reference_words": 14,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": "THEN THE MIDDLE SON WENT HUNTING AND AS HE ISSUED FROM THE TOWN A HARE SPRANG OUT OF A BUSH AND THE PRINCE AFTER IT AND HITHER AND THITHER TILL THE HARE FLED INTO THE WATER MILL AND THE PRINCE AFTER IT",
+          "reference_words": 42,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": "FOUR MEN IN MASKS ENTERED AND CARRIED HER OFF LEAVING HER IN A DARK CELL AND IN THE UTMOST DESOLATION MEANTIME KING CHARMING EAGERLY AWAITED HER REAPPEARANCE BUT HE SAW HER NO MORE",
+          "reference_words": 34,
+          "errors": 2,
+          "substitutions": 1,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.058823529411764705
+        },
+        {
+          "text": "INSTEAD OF THE POSITIVE MERIT OF DOING GOOD ANOTHER ILL EFFECT OF THE EXCLUSION WOULD BE THE TEMPTATION TO SORDID VIEWS TO PECULATION AND IN SOME INSTANCES TO USURPATION",
+          "reference_words": 29,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        }
+      ],
+      "reconstruction": [
+        {
+          "text": "MISSUS RACHEL WOULD HAVE LIKED TO STAY UNTIL MATTHEW CAME LONE WITH HIS IMPORTEDT ORPHAN BUT REFLECTING THAT IT WOULD BE A GOOD TWO HOURS AT LEAST BEFORE HIS ARRIVAL SHE CONCLUDED TO GO UP THE ROAD TO TO ROBERT BELLS AND TOLD THE NEWS IT WOULD CERTAINLY NAT A SENSATION SECOND TO NONE",
+          "reference_words": 54,
+          "errors": 7,
+          "substitutions": 7,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.12962962962962962
+        },
+        {
+          "text": "ISABEL PRESENTLY FOUND HERSELF IN THE SINGULAR SITUATION OF DEFENDING THE BRITISH CONSTITUTION AGAINST HER ELENT",
+          "reference_words": 16,
+          "errors": 1,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0625
+        },
+        {
+          "text": "I DONT BE ONE KAKE THERE AND SHOW TILEFULTI",
+          "reference_words": 7,
+          "errors": 9,
+          "substitutions": 7,
+          "deletions": 0,
+          "insertions": 2,
+          "wer": 1.2857142857142858
+        },
+        {
+          "text": "PETER OF EDWARD HOW HE HAD WATCHED WELCOME ROBIN LISTENED AND THEN SUDDENLY PLUNGE HIS BILL INTO THE GROUND AND PULL OUT A WORM BUT THE WON OF WELCOME ROBIN DOT WERE ALWAYS CLOSE TO THE SURFACE",
+          "reference_words": 35,
+          "errors": 6,
+          "substitutions": 4,
+          "deletions": 0,
+          "insertions": 2,
+          "wer": 0.17142857142857143
+        },
+        {
+          "text": "AS I SEE THERE IS NO CONCEALING ANYTHING FROM YOU YES I WAS EXPECTED AND VERY IMPATIENTLY I ACKNOWLEDGE",
+          "reference_words": 19,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": "AN ALL THE TIME MISS SLALFARX HAD AT THE TIMES IN HIS COAT POCKET BUT HE WAS ALLY OBEYING THE ORDERS OF HIS MASTER IT HAD BEEN KEPT IN LEVINENSRY SOME PLEASURE TOF A NEWSPAPERS SHOULD NOT BE SEEN BYLATY ISABEL UNTIL HE HAD OVERLOOKED THEM",
+          "reference_words": 49,
+          "errors": 16,
+          "substitutions": 13,
+          "deletions": 3,
+          "insertions": 0,
+          "wer": 0.32653061224489793
+        },
+        {
+          "text": "SINCE THEY ARE ENDOWED WITH MANY ORGANS ANALOGOUS TO OURS THEY COULD AS EASILY COMMUNICATE THEIR THOUGHTS TO US AS TO THEIR FELLOWS",
+          "reference_words": 23,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": "AND GO ON EXCHANGING I SHALL CERTAINLY LOSE AND THEREFORE SHOULD NOT EXCHANGE I MY OPPONET HAS SIXTEEN MEN AND I HAFER TO YOU I HADLY RE MY EIGHTH WEAKER THAN HE THAT WHEN I YEV EXCHANGED THIRTEEN MERE MEN",
+          "reference_words": 38,
+          "errors": 12,
+          "substitutions": 10,
+          "deletions": 0,
+          "insertions": 2,
+          "wer": 0.3157894736842105
+        },
+        {
+          "text": "MY FATHER SHALL I HAVE TIME ASKED THE DYING MAN GOD WILL GIVE IT YOU REPLIED THE MONK",
+          "reference_words": 19,
+          "errors": 1,
+          "substitutions": 0,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.05263157894736842
+        },
+        {
+          "text": "WHOM I HAD MADE HER MEET HAD TOLD ME THAT ONLY REST AND CALM COULD PRESERVE HER HEALTH SO THAT IN PLACE OF SUPPER AND SLEEPLESS NIGHTS AS SUCCEEDED IN SUBSTITUTING A HYGENAC REGEM AND REGULAR SLEEP IN SPITE OF HERSELF",
+          "reference_words": 41,
+          "errors": 3,
+          "substitutions": 3,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.07317073170731707
+        },
+        {
+          "text": "FAMILIAR WITH THE WAYS OF ETOLUTION ELSEWHERE THE ENIVNERSE WE NATURALLY SHOULD HAVE WONDERED WHAT COURSE IT WOULD TAKE ON THIS EARTH EVEN IN THIS OUT OF THE WAY CORNER OF THE COSMOS WE MIGHT HAVE REFLECTED AND ON THIS TINY STYRE",
+          "reference_words": 43,
+          "errors": 4,
+          "substitutions": 3,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.09302325581395349
+        },
+        {
+          "text": "FOR SEVERAL DAYS THE AMERICA AND FRENCH AVIATORS HAD BEEN RPOURTING HEAVY GERMAN FARMATIONS IN THAT REGION THAT DELIA WITH THE DESIGN OF THE TERRIFIC ASSAULT TUT THE ALLIED COMMANDERS HAD NOT EXPECTED IT SO SILE AND IN TRUTH THEY WERE NOT FULLY PREPARED FOR IT",
+          "reference_words": 45,
+          "errors": 8,
+          "substitutions": 7,
+          "deletions": 0,
+          "insertions": 1,
+          "wer": 0.17777777777777778
+        },
+        {
+          "text": "IT SERVED AS BOTH NEST AND NOURISHMENT FOR MYRIADS OF CRUSTACEANS AND MOLLUSKS FOR CRABS AND CUTTLEFISH HERE SEALS AND OTTERS COULD INDULGE IN A SUMPTUOUS MEAL MIXING LEAT FROM FISH",
+          "reference_words": 31,
+          "errors": 1,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.03225806451612903
+        },
+        {
+          "text": "WHO PERHAPS CEASED TO ALLOW HIMSELF TO BE HARMESS BY THE PLOW AT ANY RATE OR HERO SUCCEEDED PERFECTLY WELL IN DRAGGING UP THE GREENSWORD AND BY THE TIME THE NOON WAS A QUARTER OF HER JOURNEY UP TO SKY THE PLOUED FIELD LAD BEFORE HIM",
+          "reference_words": 47,
+          "errors": 11,
+          "substitutions": 10,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.23404255319148937
+        },
+        {
+          "text": "HE WAS SITTING UPON HIS HORSE AND STARING WITH AMAZEMENT AT BATH",
+          "reference_words": 12,
+          "errors": 1,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.08333333333333333
+        },
+        {
+          "text": "THE GRAND DECIDED CARRIED IN MANY A DAY I REACHED THE HOTEL ON THE LAKE ABOUT DESK WITH ALLIN MY FRESH REECHES AND MY FIRST MUTTEN RAMBLE IN UTAH WAS ACCOMPLISHED ON MY WAY BACK TO THE CITY THE NEXT DAY",
+          "reference_words": 42,
+          "errors": 7,
+          "substitutions": 6,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.16666666666666666
+        },
+        {
+          "text": "WAS ONCE UNITED FRONT TO FRONT WITH THE GREATER GLACIER THOUGH AT FIRST BOTH WERE TRIBUTARIES OF THE MAIN STICKEEN GLACIER WHICH ONCE FILLED THE WHOLE GRAND CANYON AFTER THE MAIN TRUNK CANYON WAS MELTED OUT",
+          "reference_words": 36,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": "SHE STRURTLED THE HELD HER HER EYES PRAYED TO HIS BUT HES WE THE FIRE OF THE COW SHE FELL BACK UPON HER PILLOW IN SILENCE SHE HAD NOT UTTERED A WORD HE HELD HER",
+          "reference_words": 34,
+          "errors": 7,
+          "substitutions": 6,
+          "deletions": 0,
+          "insertions": 1,
+          "wer": 0.20588235294117646
+        },
+        {
+          "text": "UNIVERSALLY RECEIVED WITH FAVOR AND DISTINCTION IN REALITY HIS WEALTH AND IMPORTANCE HIS MILITARY HONORS AND THE DIGNITY OF HIS CHARACTER AS EXPERIENCED IN HIS YANERIES ARE INDEQUIRED",
+          "reference_words": 28,
+          "errors": 4,
+          "substitutions": 4,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.14285714285714285
+        },
+        {
+          "text": "I HAVE SO MANY FRESHMEN SHE APOLOGIZED I CARRT ALL OF THEM WITH THEIR QUEER NAMES FOR MEMBER PRISCILLA INQUIRED ABOUT KATE FERRIS FROM THE FRESHMAN SHE MALE",
+          "reference_words": 27,
+          "errors": 5,
+          "substitutions": 4,
+          "deletions": 0,
+          "insertions": 1,
+          "wer": 0.18518518518518517
+        },
+        {
+          "text": "HE FELT THAT THIS TIME AT ANY RATE HE WAS NOT BEING DECEIVED BY THE OUTWARD SHOWS OF A CHARLENG HUMAN BEING THIS YOUNG WOMAN HAD REAL FIRMNESS OF CHARACTER TO BACK UP HER FREE AND INDEPENDENT JUDGMENTS",
+          "reference_words": 38,
+          "errors": 1,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.02631578947368421
+        },
+        {
+          "text": "WHICH OFTEN SALUTED MY EARS PROCEEDED FROM THE THROATS OF THE LITTLE WANED ANIMALS",
+          "reference_words": 14,
+          "errors": 1,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.07142857142857142
+        },
+        {
+          "text": "THEN THE MIDDLE SON LINT HUNTING AND AS HE ISSUED FROM THE TAVERN A HARE SPRANG OUT OF A BUSH AND THE PRINCE AFTER IT AND HITHER AND THITHER TILL THE HARE FLED INTO THE WATERL AND THE PRINCE AFTER IT",
+          "reference_words": 42,
+          "errors": 4,
+          "substitutions": 3,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.09523809523809523
+        },
+        {
+          "text": "FOUR ILIN NASKS ENTERED AND CARRIED HER OFF LEAVING HER IN A DARK FELL AND DID NO UTMASK DEFLOATION MEANTIME TUN TREMORY DANGILI AWAITED HER REAPPEARANCE BUT HE SAW HER NO MORE",
+          "reference_words": 34,
+          "errors": 13,
+          "substitutions": 11,
+          "deletions": 2,
+          "insertions": 0,
+          "wer": 0.38235294117647056
+        },
+        {
+          "text": "INSTEAD OF THE POSITIVE MERIT OF DOING GOODIT ANOTHER ERO EFFECT OF THE EXCLUSION WOULD BE THE TEMPTATION TO SORDID VIEWS TO PETULATION AND IN SERME INSTANCES TO USURPETISHA",
+          "reference_words": 29,
+          "errors": 5,
+          "substitutions": 5,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.1724137931034483
+        }
+      ],
+      "random": [
+        {
+          "text": "MISSUS RACHEL WOULD HAVE LIKED TO STAY UNTIL MATTHEW CAME ALONE WITH HIS IMPORTED ORPHAN BUT REFLECTING THAT IT WOULD BE A GOOD TWO HOURS AT LEAST BEFORE HIS ARRIVAL SHE CONCLUDED TO GO UP THE VILGE TO RODIC BELLS AND TOL THE NEWS IT WOULD CERTAINLY NEED A SENSATION SECOND TO NONE",
+          "reference_words": 54,
+          "errors": 7,
+          "substitutions": 6,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.12962962962962962
+        },
+        {
+          "text": "ISABEL PRESENTLY FOUND HERSELF IN THE SINGULAR SITUATION OF DEFENDING THE BRITISH CONSTITUTION AGAINST HER EUNT",
+          "reference_words": 16,
+          "errors": 1,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0625
+        },
+        {
+          "text": "A COLDINIAN CAKE THERE AND SHOWED STILOSATI",
+          "reference_words": 7,
+          "errors": 5,
+          "substitutions": 5,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.7142857142857143
+        },
+        {
+          "text": "PETER AND EDWARD HAVE WATCHED WELCOMED ROD AN LISTEN AND THEN SUDDENLY PLUNGE HIS BILL INTO THE GROUND AND PULL OUT ALARM BUT E LOOKING OFTEN RODIN DOT WERE ALWAYS CLOSE TO THE SURFACE",
+          "reference_words": 35,
+          "errors": 14,
+          "substitutions": 13,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.4
+        },
+        {
+          "text": "AS I SEE THERE IS NO CONCEALING ANYTHING FROM YOU YES I WAS EXPECTED AND VERY IMPATIENTLY I ACKNOWLEDGE",
+          "reference_words": 19,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": "AND NOW ALL THE TIME MISS LAND FARKS HAD AFT THE TIMES IN HIS COAT COCKET BUT HE WAS ARLY OBEYING THE ORDERS IT HIS MASTER IT HAD BEEN KEPT IN LAVIENSRY SOME PLEASURE CAF A NEWSPAPERS SHOULD NOT BE SEEN BY METHE ISABEL UNTIL HE HAD OVERLECKED THEM",
+          "reference_words": 49,
+          "errors": 17,
+          "substitutions": 15,
+          "deletions": 1,
+          "insertions": 1,
+          "wer": 0.3469387755102041
+        },
+        {
+          "text": "SINCE THEY ART ENDOWED WITH MANY ORGANS ANOLOGIS OF OURS THEY COULD AS EASILY REIGITE THEIR THOUGHTS TO US AS TO THEIR FELLOWS",
+          "reference_words": 23,
+          "errors": 4,
+          "substitutions": 4,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.17391304347826086
+        },
+        {
+          "text": "IN GO ON EXCHANGING I SHALL CERTAINLY LETTERS AND THEREFORE SHOULD NOT EXCHANGE I MY APPONENT HAS SIXTEEN EN AND I AFERRED TO YOU IANLYI YN EAGTH WEAKER THAN YE THAT THEN I AVE EXCHANGED THORTEENTH OUR MEN",
+          "reference_words": 38,
+          "errors": 17,
+          "substitutions": 17,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.4473684210526316
+        },
+        {
+          "text": "WHY FITHER SHALL I HAVE TIME ASKED THE DYING MAN GOD WILL GIVE IT TO YOU REPLIED TEMONK",
+          "reference_words": 19,
+          "errors": 4,
+          "substitutions": 3,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.21052631578947367
+        },
+        {
+          "text": "HAM I HAD MADE HER MEET HAD TOLD ME THAT ONLY REST AND CALM COULD PRESERVE HER HEALTH SO THAT IN PLACE OF SUPPER AND SLEEPLESS NIGHTS I SUCCEEDED IN SUBSTITUTING A HYGENA REGEME AND REGULAR SLEEP IN SPITE OF HERSELF",
+          "reference_words": 41,
+          "errors": 3,
+          "substitutions": 3,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.07317073170731707
+        },
+        {
+          "text": "FAMILRAN WITH THE WAYS OF EITHING ISH AND ELSEWHER UNIVERSE WE NATURALLY SHOULD HAVE WONDERD IF CLERSA WOULD TAKE ON THIS EARTH WEVIN I THIS OUT OF THE WAY CORNER OF THE COSMOS WE NIGHT REFLECTED AND ON THIS TIMY STYLE",
+          "reference_words": 43,
+          "errors": 15,
+          "substitutions": 13,
+          "deletions": 2,
+          "insertions": 0,
+          "wer": 0.3488372093023256
+        },
+        {
+          "text": "FOR SEVERAL DAYS THE AMERICAN AND FRENCH EVIERS HAD THEIR APPORTE HEAVY GERMAN FARMATIONS IN THAT REGION NAT THE DELIA WITH THE DESIGN OF THE TERRIFIC ASSAULT THAT THE ALLIED COMMANDERS HAD NOT EXPECTED IT SO SOL AND IN TRUTH THEY WERE NOT FOLLY PRETARED FOR IT",
+          "reference_words": 45,
+          "errors": 12,
+          "substitutions": 10,
+          "deletions": 0,
+          "insertions": 2,
+          "wer": 0.26666666666666666
+        },
+        {
+          "text": "IT SERVED AS BOTH NEST AND NOURISHMENT FOR MYRIADS OF CRUSTACEANS AND MOLLUSKS FOR CRABS AND CUTTERFISH HERE SEALS AND OTTERS COULD INDULGE IN A SENPSUOUS MEAL MIXING MEAT FROM FISH",
+          "reference_words": 31,
+          "errors": 2,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.06451612903225806
+        },
+        {
+          "text": "WHO PERHAPS CEASED TO ALLOW HIMSELF TO BE HARMLESS BY THE PLOW AT ANY RATE OUR HERO SUCCEEDED PERFECTLY WELL IN DRAGKING UP THE GREEN SWORD AND BY THE TIME THET GOA NOEN WAS A QUARTER OF HER JERRY BUPT TO SKY THE PLOUED FIELD LAY BEFORE HIM",
+          "reference_words": 47,
+          "errors": 13,
+          "substitutions": 12,
+          "deletions": 0,
+          "insertions": 1,
+          "wer": 0.2765957446808511
+        },
+        {
+          "text": "HE WAS SITTING UPON HIS HORSE AND STARING WITH AMAZEMENT AT ATH",
+          "reference_words": 12,
+          "errors": 1,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.08333333333333333
+        },
+        {
+          "text": "THE GRANDECIN HAD CARRIED IN MANY A DAY I REACHED THE HOTEL ON THE LAKE ABOUT DESK WITH ALL IN MY FRESH RICHES AND MY FIRST MUTTON RIVAL IN UTON WAS ACCOMPLISHED ON MY WAY BACK TO THE CITY THE NEXT DAY",
+          "reference_words": 42,
+          "errors": 7,
+          "substitutions": 5,
+          "deletions": 1,
+          "insertions": 1,
+          "wer": 0.16666666666666666
+        },
+        {
+          "text": "WAS ONCE UNITED FRONT TO FRONT WITH THE GREATER GLACIER THOUGH AT FIRST BOTH WERE TRIBUTARIES OF THE MAIN STOCKEEN GLACIER WHICH ONCE FILLED THE WHOLE GRAND CANYON ATTER THE MAIN CHARL CANYON WAS MELTED OUT",
+          "reference_words": 36,
+          "errors": 3,
+          "substitutions": 3,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.08333333333333333
+        },
+        {
+          "text": "SHE STARTLED THEY HELD HER HER EYES PRAYED TO HIS BUT HES WY THE FIRE OF COWL SHE FELL BACK UPON HER PILLOW IN SILENCE SHE HAD NOT UTTERED A WORD HE HELD HER",
+          "reference_words": 34,
+          "errors": 5,
+          "substitutions": 5,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.14705882352941177
+        },
+        {
+          "text": "UNIVERSALLY RECEIVED WITH FAVOR AND DISTINCTION IN REALITY HIS WORLD AND IMPORTANCE HIS MILITARY HONORS AND THE DIGNITY OF HIS CHARACTER AS EXPERIENCED IN HIS GRALERIES ARE DEPARTED",
+          "reference_words": 28,
+          "errors": 5,
+          "substitutions": 5,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.17857142857142858
+        },
+        {
+          "text": "I WAN SO MANY FRESHMEN SHE APOLOGIZED I CARAP ALL OF FAMILY WITH THEIR QUEERIN NAMES FOR MEMBER PRISCILLA INQUIRED ABOUT KATE FERRIS FROM THE FRESHMAN SHE WEL",
+          "reference_words": 27,
+          "errors": 8,
+          "substitutions": 7,
+          "deletions": 0,
+          "insertions": 1,
+          "wer": 0.2962962962962963
+        },
+        {
+          "text": "HE FELT THAT THIS TIME AT ANY RATE HE WAS NOT BEING DECEIVED BY THE OUTWARD SHOWS OF A CHARLEY N HUMAN BEING THIS YOUNG WOMAN HAD REAL FIRMNESS OF CHARACTER TO BACK UP HER FREE AND INDEPENDENT JUDGMENTS",
+          "reference_words": 38,
+          "errors": 2,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 1,
+          "wer": 0.05263157894736842
+        },
+        {
+          "text": "WHICH OFTEN SALUTED MY EARS PROCEEDED FROM THE THROAT OF THE LITTLE WANED ANIMALS",
+          "reference_words": 14,
+          "errors": 2,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.14285714285714285
+        },
+        {
+          "text": "THEN THE MIDDLE'S SON WENT HUNTING AND AS HE ISSUED FROM THE TOVERN A HARE SPRANG OUT OF A BUSH AND THE PRINCE AFTER IT AND HITHER AND THITHER TILL HER HARE FLED INTO THE WATER AND THE PRINCE AFTER IT",
+          "reference_words": 42,
+          "errors": 4,
+          "substitutions": 2,
+          "deletions": 1,
+          "insertions": 1,
+          "wer": 0.09523809523809523
+        },
+        {
+          "text": "FOR THE MEMASKS ENTER AND TARRY HER OFF LEAVING HER IN A DARK FEWL AND I NOT OTMOST A FOLISHOL MEANTIME CLIMATHA IBUWI HAD AWABLED HER WING APPEAENC BUT HE TOUGH HER NO MORE",
+          "reference_words": 34,
+          "errors": 19,
+          "substitutions": 17,
+          "deletions": 1,
+          "insertions": 1,
+          "wer": 0.5588235294117647
+        },
+        {
+          "text": "INSTEAD OF THE POSITIVE MERIT OF DOING GRUNIT ANOTHER ERO EFFECT OF THE EXCLUSION WOULD BE THE TEMPTATION TO SORDID VIEWS TO CALCULATION AND IN SERME INSTANCES TO USURPESHIT",
+          "reference_words": 29,
+          "errors": 5,
+          "substitutions": 5,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.1724137931034483
+        }
+      ],
+      "original": [
+        {
+          "text": "MISSUS RACHEL WOULD HAVE LIKED TO STAY UNTIL MATTHEW CAME LONE WITH HIS IMPORTE ORPHAN BUT REFLECTING THAT IT WOULD BE A GOOD TWO HOURS AT LEAST BEFORE HIS ARRIVAL SHE CONCLUDED TO GO UP THE RIVRAGE TO RODIC BELLS AND TOLD THE NEWS IT WOULD CERTAINLY NEED A SENSATION SECOND TO NONE",
+          "reference_words": 54,
+          "errors": 8,
+          "substitutions": 7,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.14814814814814814
+        },
+        {
+          "text": "ISABEL PRESENTLY FOUND HERSELF IN THE SINGULAR SITUATION OF DEFENDING THE BRITISH CONSTITUTION AGAINST HER AUNT",
+          "reference_words": 16,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": "A COMDINIAN CAKE THERE AND SHOW TIDOSETA",
+          "reference_words": 7,
+          "errors": 5,
+          "substitutions": 5,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.7142857142857143
+        },
+        {
+          "text": "PETER OF EDWARD HAV YE WATCHED WELCOME ROUND HIM LISTEN AND THEN SUDDENLY PLUNGE HIS BILL INTO THE GROUND AND PULL OUT ALON BUT THE GLUNKING OFFEN ROWDIN GOT WERE ALWAYS CLOSE TO THE SURFACE",
+          "reference_words": 35,
+          "errors": 11,
+          "substitutions": 9,
+          "deletions": 1,
+          "insertions": 1,
+          "wer": 0.3142857142857143
+        },
+        {
+          "text": "AS I SEE THERE IS NO CONCEALING ANYTHING FROM YOU YES I WAS EXPECTED AND VERY IMPATIENTLY I ACKNOWLEDGE",
+          "reference_words": 19,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": "AND NO ALL THE TIME MISS LAND FARKS HAD AFT THE TIMES OF HIS COAT POCKET BUT HE WAS ARDLY OBEYING THE ORDERS OF HIS MASTER IT HAD BEEN CAPT IN LAVINUNSRI SOME PLEASURE COF A NEWSPAPERS SHOULD NOT BE SEEN BALE THE ISABEL UNTIL HE HAD REVELUCKED THEM",
+          "reference_words": 49,
+          "errors": 16,
+          "substitutions": 14,
+          "deletions": 1,
+          "insertions": 1,
+          "wer": 0.32653061224489793
+        },
+        {
+          "text": "SINCE THEY ART ENDOWED WITH MANY ORANS ANALOGIS OF OURS THEY COULD AS EASILY CREIGATE THEIR THOUGHTS TO US AS TO THEIR FELLOWS",
+          "reference_words": 23,
+          "errors": 5,
+          "substitutions": 5,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.21739130434782608
+        },
+        {
+          "text": "IN GO ON EXCHANGING I SHALL CERTAINLY LESE AND THEREFORE SHOULD NOT EXCHANGE NA MY APPARENT HAS SIXTEE MEN AND I HAFERRED TO YOU AENYLY LET EATH WEAKER THAN HE THAT WHEN I AVE EXCHANGED FRU TO HAREN",
+          "reference_words": 38,
+          "errors": 16,
+          "substitutions": 16,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.42105263157894735
+        },
+        {
+          "text": "MY FATHER SHALL I HAVE TIME ASKED THE DYING MAN DOD WILL GIVE IT TO YOU REPLIED THE MON",
+          "reference_words": 19,
+          "errors": 2,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.10526315789473684
+        },
+        {
+          "text": "HER NIHD MADE HER MEET HAD TOLD ME THAT ONLY REST AN CALM COULD PRESERVE HER HEALTH SO THAT IN PLACE OF SUPPER AND SLEEPLESS NIGHTS AS SUCCEEDED IN SUBSTITUTING A HYGENA RAGEM AND REGULAR SLEEP IN SPITE OF HERSELF",
+          "reference_words": 41,
+          "errors": 7,
+          "substitutions": 6,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.17073170731707318
+        },
+        {
+          "text": "THEMELIAN WITH THE LAYS OF EITHENG ESH AND ELSEWHERETE UNIVERSE WE NATURALLY SHOULD HAVE WONDERED AW CUNS AT WOULD TAKE ON THIS EARTH LEVEN IN THIS POUT OF THE WAY CORNER OF THE COSMOS WE MIGHT REFLECTED AND ON THIS TIMY STYLE",
+          "reference_words": 43,
+          "errors": 14,
+          "substitutions": 13,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.32558139534883723
+        },
+        {
+          "text": "FOR SEVERAL DAYS THE AMERICAN HAD FUCE ABIERS HAD THEIR PORTING HEAVY GERMAN FORMATIONS IN THAT REGION THAT THE DELLIA WITH THE DESIGN OF THE TERRIFIC ASSAULT THAT THE ALLIED COMMANDERS HAD NOT EXPECTED IT SO SALEN AND IN TRUTH THEY WERE NOT FOLLY PREPARED FOR IT",
+          "reference_words": 45,
+          "errors": 12,
+          "substitutions": 10,
+          "deletions": 0,
+          "insertions": 2,
+          "wer": 0.26666666666666666
+        },
+        {
+          "text": "IT SERVED AS BOTH NEST AND NOURISHMENT FOR MYRIADS OF CRUSTACEANS AND MOLLUSKS FOR CRABS AND CUTTERFISH HERE SEALS AND OTTERS COULD INDULGE IN A SENSUOUS MEAL MIXING MEAT FROM FISH",
+          "reference_words": 31,
+          "errors": 2,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.06451612903225806
+        },
+        {
+          "text": "WHO PERHAPS CEASED TO ALLOW HIMSELF TO BE HARMLESS BY THE PLOW AT ANY RATE OUR HERO SUCCEEDED PERFECTLY WELL IN GRAGGING UP THE GREEN SWORD AND BY THE TIME THE GOOD NOON WAS A QUARTER OF HER JERRY UP TO SKY THE PLOUD FIELD LAD BEFOREHIM",
+          "reference_words": 47,
+          "errors": 15,
+          "substitutions": 13,
+          "deletions": 1,
+          "insertions": 1,
+          "wer": 0.3191489361702128
+        },
+        {
+          "text": "HE WAS SITTING UPON HIS HORSE AND STARING WITH AMAZEMENT AT ATH",
+          "reference_words": 12,
+          "errors": 1,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.08333333333333333
+        },
+        {
+          "text": "THE GRANDESCIN AD TARRIED IN MANY A DAY I REACHED THE HOTEL ON THE LAKE ABOUT DESK WITH ALL I MY FRESH RICHES AND MY FIRST MUTTON RIVAL IN UTON WAS ACCOMPLISHED ON MY WAY BACK TO THE CITY THE NEXT DAY",
+          "reference_words": 42,
+          "errors": 9,
+          "substitutions": 7,
+          "deletions": 1,
+          "insertions": 1,
+          "wer": 0.21428571428571427
+        },
+        {
+          "text": "WAS ONCE UNITED FRONT TO FRONT WITH THE GREATER GLACIER THOUGH AT FIRST BOTH WERE TRIBUTARIES OF THE MAIN STICKEEN GLACIER WHICH ONCE FILLED THE WHOLE GRAND CANYON AFTER THE MAN TRUNK CANYON WAS MELTED OUT",
+          "reference_words": 36,
+          "errors": 1,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.027777777777777776
+        },
+        {
+          "text": "SHE STARTLED THEY HELD HER HER EYES PRAYED TO HIS BUT HES BIT A FIRE OF COWL SHE FELL BACK UPON HER PILLOW IN SILENCE SHE HAD NOT UTTERED A WORD HE HELD HER",
+          "reference_words": 34,
+          "errors": 6,
+          "substitutions": 6,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.17647058823529413
+        },
+        {
+          "text": "UNIVERSALLY RECEIVED WITH FAVOR AND DISTINCTION IN REALITY HE IS WEALLH AND IMPORTANCE HIS MILITARY AMES AND THE DIGNITY OF HIS CHARACTER AS EXPERIENCED IN HIS MARERIES ANDDEPUIRED",
+          "reference_words": 28,
+          "errors": 8,
+          "substitutions": 6,
+          "deletions": 1,
+          "insertions": 1,
+          "wer": 0.2857142857142857
+        },
+        {
+          "text": "I AM SO MANY FRESHMEN SHE APOLOGIZED I CARRUP ALOLD FAMILY WITH THEIR CREER NAMES FOR MEMBER PRISCELA INQUIRED ABOUT KATE FERRIS FROM THE FRESHMAN CHEMEL",
+          "reference_words": 27,
+          "errors": 12,
+          "substitutions": 9,
+          "deletions": 2,
+          "insertions": 1,
+          "wer": 0.4444444444444444
+        },
+        {
+          "text": "HE FELT THAT THIS TIME AT ANY RATE HE WAS NOT BEING DECEIVED BY THE OUTWARD SHOWS OF A CHARLEN HUMAN BEING THIS YOUNG WOMAN HAD REAL FIRMNESS OF CHARACTER TO BACK UP HER FREE AND INDEPENDENT JUDGMENTS",
+          "reference_words": 38,
+          "errors": 1,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.02631578947368421
+        },
+        {
+          "text": "WHICH OFTEN SALUTED MY EARS PROCEEDED FROM THE THROAT OF THE LITTLE WANED ANIMALS",
+          "reference_words": 14,
+          "errors": 2,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.14285714285714285
+        },
+        {
+          "text": "THEN THE MIDDLE'S SON WENT HUNTING AND AS HE ISSUED FROM THE TOVERN A HARE SPRANG OUT OF A BUSH AND THE PRINCE AFTER IT AND HITHER AND THITHER TILL THE HARE FLED INTO THE WATER AND THE PRINCE AFTER IT",
+          "reference_words": 42,
+          "errors": 3,
+          "substitutions": 1,
+          "deletions": 1,
+          "insertions": 1,
+          "wer": 0.07142857142857142
+        },
+        {
+          "text": "FOR TH MEANWILSKS ENTERED AND TARRY HER OFF LEAVING HER IN A DARK FELL AND DID NOT OTMOST TE FOLISHAL MEANTIME CLIATREMORY EGE WE HAD AWABED HER WINA PIANO BUT HE THROUGHT HER NO MORE",
+          "reference_words": 34,
+          "errors": 19,
+          "substitutions": 16,
+          "deletions": 1,
+          "insertions": 2,
+          "wer": 0.5588235294117647
+        },
+        {
+          "text": "INSTEAD OF THE POSITIVE MERIT OF DOING GRUNIT ANOTHER ERO EFFECT OF THE EXCLUSION WOULD BE THE TEMPTATION TO SORDID VIEWS TO CACULATION AND IN SERME INSTANCES TO USURPETIO",
+          "reference_words": 29,
+          "errors": 5,
+          "substitutions": 5,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.1724137931034483
+        }
+      ],
+      "target_mean": [
+        {
+          "text": "MISSUS RACHEL WOULD HAVE LIKED TO STAY UNTIL NATPHEW CAME HOME WITH HIS IMPORTYD MORPHAN BUT REFLECTING THAT IT WOULD BE A GOOD TWO HOURS AT LEAST BEFORE HIS ARRIVAL SHE CONCLUDED TO GO UP THE ROADS TO RODER BELLS AND TOLD THE NEWS IT WOULD CERTAINLY NEED A SENSATION SECOND TO NONE",
+          "reference_words": 54,
+          "errors": 9,
+          "substitutions": 8,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.16666666666666666
+        },
+        {
+          "text": "ISABEL PRESENTLY FOUND HERSELF IN THE SINGULAR SITUATION OF DEFENDING THE BRITISH CONSTITUTION AGAINST HER AUNT",
+          "reference_words": 16,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": "AGOD BEN ON CAKE THERE AND SHOWS SIDASUTI",
+          "reference_words": 7,
+          "errors": 7,
+          "substitutions": 6,
+          "deletions": 0,
+          "insertions": 1,
+          "wer": 1.0
+        },
+        {
+          "text": "PETER REMEMBERED HOW HE HAD WATCHED WELCOMED ROD IM LISTENED AND THEN SUDDENLY PLUNGE HIS BILL INTO THE GROUND AND PULL OUT ALON BUT THE GLINGHIN OFFEN RODON GOT WERE ALWAYS CLOSE TO THE SURFACE",
+          "reference_words": 35,
+          "errors": 9,
+          "substitutions": 7,
+          "deletions": 1,
+          "insertions": 1,
+          "wer": 0.2571428571428571
+        },
+        {
+          "text": "AS I SEE THERE IS NO KINSION ANYTHING FROM YOU YES I WAS EXPECTED AND VERY IMPATIENTLY I ACKNOWLEDGE",
+          "reference_words": 19,
+          "errors": 1,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.05263157894736842
+        },
+        {
+          "text": "AND AL THE TIME MIS SLAN FAX HADT HAVE THE TIMES ON HIS COAT POCKET BUT HE WAS ARLY OBEYING THE ORDERS OF HIS MASTER IT HAD BEEN CAPTAIN AVAENCRY SOME PLEASURE CAFA NEWSPAPERS SHOULD NOT BE SEEN BY LADY ISABEL UNTIL HE HAD OVERLOOKED THEM",
+          "reference_words": 49,
+          "errors": 15,
+          "substitutions": 12,
+          "deletions": 3,
+          "insertions": 0,
+          "wer": 0.30612244897959184
+        },
+        {
+          "text": "SINCE THEY ARE ENDOWED WITH MANY ORGANS INOLIGIS OF OURS THEY COULD AS EASILY TREATIGATE THEIR THOUGHTS TO US AS TO THEIR FELLOWS",
+          "reference_words": 23,
+          "errors": 3,
+          "substitutions": 3,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.13043478260869565
+        },
+        {
+          "text": "AND GO ON EXCHANGING IF I SHALL SERTALY THEIRS AND THEREFORE SHOULD NOT EXCHANGE WHY MY APPARENT HAS SIXTEEN MEN AN I I FERRD TO YOU I AM TERY ME EATH WEAKER THAN HE THET THEN I GEV EXCHANGED THIRTEEN OUR MEN",
+          "reference_words": 38,
+          "errors": 17,
+          "substitutions": 13,
+          "deletions": 0,
+          "insertions": 4,
+          "wer": 0.4473684210526316
+        },
+        {
+          "text": "WHY FATHER SHALL I HAVE TIE ASKED THE DYING MAN GOD WILL GIVE IT TO YOU REPLIED THE MONK",
+          "reference_words": 19,
+          "errors": 2,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.10526315789473684
+        },
+        {
+          "text": "HER IHAD MADE HER MEET HAD TOLD ME THAT ONLY REST AND CALM COULD PRESERVE HER HEALTH SO THAT IN PLACE OF SUPPER AND SLEEPLESS NIGHTS I SUCCEEDED IN SUBSTITIBING A HYGENA RAGEM AND REGULAR SLEEP IN SPITE OF HERSELF",
+          "reference_words": 41,
+          "errors": 6,
+          "substitutions": 5,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.14634146341463414
+        },
+        {
+          "text": "THEBELIAR WITH THE LAYS OF EATHEN ENSH AND ELSEWHERE UNIVNERS WE NATURALLY SHOULD HAVE WONDERED OW CONSE THAT WOULD TAKE ON THIS EARTH LEVEN IN THIS POUT OF THE WAY CORNER OF THE COSMOS WE KNIGHT REFLECTED AND ON THIS TIMY STYLE",
+          "reference_words": 43,
+          "errors": 16,
+          "substitutions": 15,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.37209302325581395
+        },
+        {
+          "text": "FOR SEVERAL DAYS THE AMERICA AND FRENCH EVIERS HAD BEEN POURING HEAVY GERMIN FARMATIONS IN THEIR REGION THAT THE DALIE WITH HE DESIGN OF THE TERRIFIC ASSAULT THAT THE ALLIED COMMANDERS HAD NOT EXPECTED IT SO SOON AND IN TRUTH THEY WERE NOT FOLIN PRETARIB FOR",
+          "reference_words": 45,
+          "errors": 15,
+          "substitutions": 12,
+          "deletions": 1,
+          "insertions": 2,
+          "wer": 0.3333333333333333
+        },
+        {
+          "text": "IT SERVED AS BOTH NEST AND NOURISHMENT FOR MYRIADS OF CRUSTACEANS AND MOLLUSKS FOR CRABS AND CUTTEFISH HARE SEALS AND OTTERS COULD INDULGE IN A SEMPSUOUS MEAL MIXING MEAT FROM FISH",
+          "reference_words": 31,
+          "errors": 3,
+          "substitutions": 3,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0967741935483871
+        },
+        {
+          "text": "WHO PERHAPS CEASED TO ALLOW HIMSELF TO BE HARLESS BY THE PLOW AT ANY RATE OUR HERO SUCCEEDED PERFECTLY WELL IN CRAGGING UP THE GREENESTFORD AND BY THE TIME THAT GOOD NOON WAS A QUARTER OF HER JERRY BAUPT TO STYE THE PLOUED FIELD MAD BEFORE HIM",
+          "reference_words": 47,
+          "errors": 13,
+          "substitutions": 13,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.2765957446808511
+        },
+        {
+          "text": "HE WAS SITTING UPON HIS HORSE AND STARING WITH AMAZEMENT THE GATH",
+          "reference_words": 12,
+          "errors": 2,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.16666666666666666
+        },
+        {
+          "text": "THE GRAND ES SECONTARIED IN MANYU DAY I REACHED THE HOTEL ON THE LAKE ABOUT DESK WITH AIMY FRESH RICHES AND MY FIRST MEVIN RAVEL IN UTON WAS ACCOMPLISHED ON MY WAY BACK TO THE CITY THE NEXT DAY",
+          "reference_words": 42,
+          "errors": 12,
+          "substitutions": 9,
+          "deletions": 3,
+          "insertions": 0,
+          "wer": 0.2857142857142857
+        },
+        {
+          "text": "WAS ONCE UNITED FRONT TO FRONT WITH THE GREATER GLACIER THOUGH AT FIRST BOTH WERE TRIBUTARIES OF THE MAIN STACKEEN GLACIER WHICH ONCE FILLED THE WHOLE GRAND CANYON AFTER THE RAMED TRUNK CANYON WAS MELTED OUT",
+          "reference_words": 36,
+          "errors": 2,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.05555555555555555
+        },
+        {
+          "text": "SHE STARTLED THEY HELD HER HER EYES PRAYED TE HIS BUT HIS WEN THE FIRE OF THE COW SHE FELL BACK UPON HER PILLOW AND SILENCE SHE HAD NOT UTTERED A WORD HE HELD HER",
+          "reference_words": 34,
+          "errors": 7,
+          "substitutions": 6,
+          "deletions": 0,
+          "insertions": 1,
+          "wer": 0.20588235294117646
+        },
+        {
+          "text": "UNIVERSALLY RECEIVED WITH FAVOR AND DISTINCTION IN REALITY HE IS WEALTH AND IMPORTANCE HIS MILITARY ERS AND THE DIGNITY OF HIS CHARACTER AS EXPERIENCED IN HIS ALERIES ARE NDEPRIBED",
+          "reference_words": 28,
+          "errors": 7,
+          "substitutions": 6,
+          "deletions": 0,
+          "insertions": 1,
+          "wer": 0.25
+        },
+        {
+          "text": "I HAVE SO MANY FRESHMEN SHE APOLOGIZED I CAREOT ALLD FAMILY WITH THEIR QUEER NAMES FOR MEMBER PRUSSOA INQUIRING ABOUT KATE FERRIS FROM THE FRESHMAN SHE LERL",
+          "reference_words": 27,
+          "errors": 10,
+          "substitutions": 8,
+          "deletions": 1,
+          "insertions": 1,
+          "wer": 0.37037037037037035
+        },
+        {
+          "text": "HE FELT THAT THIS TIME AT ANY RATE HE WAYS NOT BEING DECEIVED BY THE OUTWARD SHOWS OF A CHARLEYNG HUMAN BEING THIS YOUNG WOMAN HAD REAL FIRMNESS OF CHARACTER TO BOCK UP HER FREE AND INDEPENDENT JUDGMENTS",
+          "reference_words": 38,
+          "errors": 3,
+          "substitutions": 3,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.07894736842105263
+        },
+        {
+          "text": "WHICH OFTEN SALUTED MY EARS PROCEEDED FROM THE THROATS OF THE LITTLE WANED ANIMALS",
+          "reference_words": 14,
+          "errors": 1,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.07142857142857142
+        },
+        {
+          "text": "THEN THE MIDDLE'S SON WENT HUNTING AND AS HE ISSUED FROM THE TAVERN A HARE SPRANG OUT OF A BUSH AND THE PRINCE AFTER IT ANK YITHER AND THITHER TILL THE HARE FLED INTO THE WATER AND THE PRINCE AFTER IT",
+          "reference_words": 42,
+          "errors": 5,
+          "substitutions": 3,
+          "deletions": 1,
+          "insertions": 1,
+          "wer": 0.11904761904761904
+        },
+        {
+          "text": "FOR INE MOUSKS ENTER AND TARRY HER OFF LEAVING HER IN A DARK FELL AND I NOT NOT MOSTE FOLISHOL MEANTIME TOO MAC HAY IBEWEETTL RABLED HER RING A PIANET BUT HE FAR HER NO MORE",
+          "reference_words": 34,
+          "errors": 21,
+          "substitutions": 17,
+          "deletions": 1,
+          "insertions": 3,
+          "wer": 0.6176470588235294
+        },
+        {
+          "text": "INSTEAD OF THE POSITIVE MERIT OF DOING GRUNAT ANOTHER HERO EFFECT OF THE EXCLUSION WOULD BE THE TEMPTATION TO SORDID VIEWS TO CACULATION AND INSERME INSTANCES TO USURPENISHIT",
+          "reference_words": 29,
+          "errors": 6,
+          "substitutions": 5,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.20689655172413793
+        }
+      ]
+    },
+    "whisper": {
+      "source": [
+        {
+          "text": " Mrs. Rachel would have liked to stay until Matthew came home with his imported orphan. But reflecting that it would be a good two hours at least before his arrival, she concluded to go up the road to Robert Bell's until the news. It would certainly make a sensation second to none.",
+          "tokens": 60,
+          "capped": false,
+          "reference_words": 54,
+          "errors": 2,
+          "substitutions": 1,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.037037037037037035
+        },
+        {
+          "text": " Isabel presently found herself in the singular situation of defending the British Constitution against her aunt.",
+          "tokens": 19,
+          "capped": false,
+          "reference_words": 16,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": " a convenient cake that ensures beautiful teeth,",
+          "tokens": 10,
+          "capped": false,
+          "reference_words": 7,
+          "errors": 1,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.14285714285714285
+        },
+        {
+          "text": " Peter remembered how he had watched Welcome Robin listen and then suddenly plunge his bill into the ground and pull out a worm. But the worms Welcome Robin got were always close to the surface.",
+          "tokens": 39,
+          "capped": false,
+          "reference_words": 35,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": " As I see, there is no concealing anything from you. Yes, I was expected, and very impatiently, I acknowledge.",
+          "tokens": 29,
+          "capped": false,
+          "reference_words": 19,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": " And all the time the sly fox had got the times in his coat pocket, but he was only obeying the orders of his master. It had been Captain Levison's recent pleasure that the newspapers should not be seen by Lady Isabelle until he had overlooked them.",
+          "tokens": 56,
+          "capped": false,
+          "reference_words": 49,
+          "errors": 3,
+          "substitutions": 2,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.061224489795918366
+        },
+        {
+          "text": " Since they are endowed with many organs analogous to ours, they could as easily communicate their thoughts to us as to their fellows.",
+          "tokens": 27,
+          "capped": false,
+          "reference_words": 23,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": " and go on exchanging, I shall certainly lose, and therefore should not exchange. When my opponent has sixteen men, and I have fourteen, I am only one-eighth weaker than he, but when I have exchanged thirteen more men,",
+          "tokens": 50,
+          "capped": false,
+          "reference_words": 38,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": " My father, shall I have time? Ask the dying man. God will give it to you,\" replied the monk.",
+          "tokens": 26,
+          "capped": false,
+          "reference_words": 19,
+          "errors": 1,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.05263157894736842
+        },
+        {
+          "text": " whom I had made her meet, had told me that only rest and calm could preserve her health, so that in place of supper and sleepless nights, I succeeded in substituting a hygienic regime and regular sleep. In spite of herself,",
+          "tokens": 53,
+          "capped": false,
+          "reference_words": 41,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": " Familiar with the ways of evolution elsewhere in the universe, we naturally should have wondered what course it would take on this Earth. Even in this out-of-the-way corner of the cosmos, we might have reflected, and on this tiny star,",
+          "tokens": 54,
+          "capped": false,
+          "reference_words": 43,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": " For several days the American and French aviators had been reporting heavy German formations in that region, evidently with the design of a terrific assault, but the Allied commanders had not expected it so soon, and in truth they were not fully prepared for it.",
+          "tokens": 53,
+          "capped": false,
+          "reference_words": 45,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": " It served as both nest and nourishment for myriads of crustaceans and mollusks, for crabs and cuttlefish. Here seals and otters could indulge in a sumptuous meal mixing meat from fish,",
+          "tokens": 49,
+          "capped": false,
+          "reference_words": 31,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": " who perhaps used to allow himself to be harnessed by the plow. At any rate, our hero succeeded perfectly well in breaking up the green sword, and by the time that the moon was a quarter of her journey up the sky, the plowed field lay before him.",
+          "tokens": 58,
+          "capped": false,
+          "reference_words": 47,
+          "errors": 3,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 1,
+          "wer": 0.06382978723404255
+        },
+        {
+          "text": " He was sitting upon his horse and staring with amazement at Beth.",
+          "tokens": 16,
+          "capped": false,
+          "reference_words": 12,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": " The grandassine carried in many a day. I reached the hotel on the lake about dusk with all my fresh riches, and my first mountain ramble in Utah was accomplished. On my way back to the city the next day,",
+          "tokens": 49,
+          "capped": false,
+          "reference_words": 42,
+          "errors": 3,
+          "substitutions": 1,
+          "deletions": 2,
+          "insertions": 0,
+          "wer": 0.07142857142857142
+        },
+        {
+          "text": " was once united front to front with the greater glacier. Though at first both were tributaries of the main sticking glacier, which once filled the whole Grand Canyon. After the main Trunk Canyon was melted out,",
+          "tokens": 45,
+          "capped": false,
+          "reference_words": 36,
+          "errors": 1,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.027777777777777776
+        },
+        {
+          "text": " She struggled, they held her. Her eyes prayed to his. But his were the fire of hell. She fell back upon her pillow in silence. He had not uttered a word. He held her.",
+          "tokens": 43,
+          "capped": false,
+          "reference_words": 34,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": " universally received with favor and distinction. In reality his wealth and importance, his military honors, and the dignity of his character as expressed in his manners and deportment,",
+          "tokens": 35,
+          "capped": false,
+          "reference_words": 28,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": " I have so many freshmen, she apologized. I cannot all of them with their queer names remember. Priscilla inquired about Kate Ferris from the freshman she knew.",
+          "tokens": 36,
+          "capped": false,
+          "reference_words": 27,
+          "errors": 1,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.037037037037037035
+        },
+        {
+          "text": " He felt that this time, at any rate, he was not being deceived by the outward shows of a charming human being. This young woman had real firmness of character to back up her free and independent judgments.",
+          "tokens": 45,
+          "capped": false,
+          "reference_words": 38,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": " which often saluted my ears, proceeded from the throats of the little winged animals.",
+          "tokens": 20,
+          "capped": false,
+          "reference_words": 14,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": " Then the middle sun went hunting, and as he issued from the town, a hair sprang out of a bush, and the prince after it, and hither and thither, till the hair fled into the water mill and the prince after it.",
+          "tokens": 51,
+          "capped": false,
+          "reference_words": 42,
+          "errors": 3,
+          "substitutions": 3,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.07142857142857142
+        },
+        {
+          "text": " Four men in masks entered and carried her off, leaving her in a dark cell and in the utmost desolation. Meantime, King Charming eagerly awaited her reappearance, but he saw her no more.",
+          "tokens": 45,
+          "capped": false,
+          "reference_words": 34,
+          "errors": 2,
+          "substitutions": 1,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.058823529411764705
+        },
+        {
+          "text": " instead of the positive merit of doing good. Another ill effect of the exclusion would be the temptation to sorted views, to speculation and in some instances to usurpation.",
+          "tokens": 36,
+          "capped": false,
+          "reference_words": 29,
+          "errors": 2,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.06896551724137931
+        }
+      ],
+      "reconstruction": [
+        {
+          "text": " Mrs. Rachel would have liked to stay until Matthew came home with his imported orphan. But reflecting that it would be a good two hours at least before his arrival, she concluded to go up the road to do rotted bells until the news. It would certainly make a sensation second to none.",
+          "tokens": 61,
+          "capped": false,
+          "reference_words": 54,
+          "errors": 5,
+          "substitutions": 4,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.09259259259259259
+        },
+        {
+          "text": " Isabelle presently found herself in the singular situation of defending the British Constitution against her aunt.",
+          "tokens": 20,
+          "capped": false,
+          "reference_words": 16,
+          "errors": 1,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0625
+        },
+        {
+          "text": " I can't be in cake that ensures tea or fotty",
+          "tokens": 15,
+          "capped": false,
+          "reference_words": 7,
+          "errors": 9,
+          "substitutions": 5,
+          "deletions": 0,
+          "insertions": 4,
+          "wer": 1.2857142857142858
+        },
+        {
+          "text": " Pete remembered how he had watched Wilton Robin listen and then suddenly plunge his bill into the ground and pull out a worm. But the one who Wilton Robin got were always close to the surface.",
+          "tokens": 42,
+          "capped": false,
+          "reference_words": 35,
+          "errors": 5,
+          "substitutions": 4,
+          "deletions": 0,
+          "insertions": 1,
+          "wer": 0.14285714285714285
+        },
+        {
+          "text": " As I see there is no concealing anything from you. Yes, I was expected and very impatiently I acknowledge.",
+          "tokens": 26,
+          "capped": false,
+          "reference_words": 19,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": " And all the time the sly fox had at the times of his coat-cocket, but he was only obeying the orders of his master. It had been Captain Levison's recent pleasure, because the newspaper should not be seen by Lady Isabelle until he had overlooked them.",
+          "tokens": 60,
+          "capped": false,
+          "reference_words": 49,
+          "errors": 8,
+          "substitutions": 7,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.16326530612244897
+        },
+        {
+          "text": " since they are in doubt with many organs and analogous to ours. They could as easily communicate their thoughts to us as to their fellows.",
+          "tokens": 29,
+          "capped": false,
+          "reference_words": 23,
+          "errors": 3,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 2,
+          "wer": 0.13043478260869565
+        },
+        {
+          "text": " and go on exchanging, I shall certainly lose, and therefore should not exchange. My opponent has 16 men and I have 13. I might eat weaker than he. Then when I have exchanged 13 men,",
+          "tokens": 43,
+          "capped": false,
+          "reference_words": 38,
+          "errors": 7,
+          "substitutions": 4,
+          "deletions": 3,
+          "insertions": 0,
+          "wer": 0.18421052631578946
+        },
+        {
+          "text": " My father, shall I have time? Ask the dying man. God will give it to you, reply at the moment.",
+          "tokens": 27,
+          "capped": false,
+          "reference_words": 19,
+          "errors": 4,
+          "substitutions": 3,
+          "deletions": 0,
+          "insertions": 1,
+          "wer": 0.21052631578947367
+        },
+        {
+          "text": " whom I had made her meet, had told me that only rest in Tom could preserve her health, so that in place of supper and sleepless nights, I succeeded in substituting a hygienic regime and regular sleep. In spite of herself,",
+          "tokens": 53,
+          "capped": false,
+          "reference_words": 41,
+          "errors": 2,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.04878048780487805
+        },
+        {
+          "text": " Familiar with the ways of eating the ocean elsewhere in the universe, we naturally should have wondered what course it would take on this Earth. Even in this pout of the wake corner of the cosmos, we might have reflected, and on this tiny star,",
+          "tokens": 54,
+          "capped": false,
+          "reference_words": 43,
+          "errors": 5,
+          "substitutions": 3,
+          "deletions": 0,
+          "insertions": 2,
+          "wer": 0.11627906976744186
+        },
+        {
+          "text": " For several days the American and French aviators had their pouring heavy German formations in their region, then they dealt with the design of the terrific assault, but the Allied commanders had not expected it so soon, and in truth they were not fully prepared for it.",
+          "tokens": 55,
+          "capped": false,
+          "reference_words": 45,
+          "errors": 7,
+          "substitutions": 5,
+          "deletions": 0,
+          "insertions": 2,
+          "wer": 0.15555555555555556
+        },
+        {
+          "text": " It served as both nest and nourishment for periods of crustaceans and mollusks, for crabs and cuttlefish. Their seals and otters could indulge in a sensuous meal mixing meat from fish",
+          "tokens": 45,
+          "capped": false,
+          "reference_words": 31,
+          "errors": 3,
+          "substitutions": 3,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0967741935483871
+        },
+        {
+          "text": " who perhaps used to allow himself to be harmed by the pile. At any rate, or here, succeeded perfectly well in breaking up the green spord, and by the time that the moon was a quarter of her journey up the sky, the plowed field made before him.",
+          "tokens": 58,
+          "capped": false,
+          "reference_words": 47,
+          "errors": 8,
+          "substitutions": 7,
+          "deletions": 0,
+          "insertions": 1,
+          "wer": 0.1702127659574468
+        },
+        {
+          "text": " He was sitting upon his horse and staring with a nayzeman in the bath.",
+          "tokens": 20,
+          "capped": false,
+          "reference_words": 12,
+          "errors": 5,
+          "substitutions": 3,
+          "deletions": 0,
+          "insertions": 2,
+          "wer": 0.4166666666666667
+        },
+        {
+          "text": " The grand assignment carried in many a day. I reached the hotel on the lake about dusk with all my fresh riches, and my first motten rattle in Utah was accomplished. On my way back to the city the next day,",
+          "tokens": 50,
+          "capped": false,
+          "reference_words": 42,
+          "errors": 5,
+          "substitutions": 4,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.11904761904761904
+        },
+        {
+          "text": " was once united front to front with the greater glacier. Though at first both were tributaries of the main sticking glacier which once filled the whole Grand Canyon. After the main Trung Canyon was melted out,",
+          "tokens": 44,
+          "capped": false,
+          "reference_words": 36,
+          "errors": 2,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.05555555555555555
+        },
+        {
+          "text": " She struggled, they held her. Her eyes prayed to his. But his were the fire of cow. She fell back upon her pillow in silence. She had knocks after the word. He held her.",
+          "tokens": 43,
+          "capped": false,
+          "reference_words": 34,
+          "errors": 5,
+          "substitutions": 5,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.14705882352941177
+        },
+        {
+          "text": " universally received with favor and distinction. In reality his wealth and importance, his military honors and the dignity of his character as experienced in his honors are indifferent.",
+          "tokens": 33,
+          "capped": false,
+          "reference_words": 28,
+          "errors": 4,
+          "substitutions": 4,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.14285714285714285
+        },
+        {
+          "text": " I love selling many freshmen, shipologist. I care at all of them with their queer names for a member. Priscilla inquired about Kate Ferris from the freshman she knew.",
+          "tokens": 39,
+          "capped": false,
+          "reference_words": 27,
+          "errors": 10,
+          "substitutions": 8,
+          "deletions": 0,
+          "insertions": 2,
+          "wer": 0.37037037037037035
+        },
+        {
+          "text": " He felt that this time, at any rate, he was not being deceived by the outward shows of a Charlie and Human being. This young woman had real firmness of character to back up her free and independent judgments.",
+          "tokens": 46,
+          "capped": false,
+          "reference_words": 38,
+          "errors": 2,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 1,
+          "wer": 0.05263157894736842
+        },
+        {
+          "text": " which often saluted my ears, preceded from the throats of the little winged animals.",
+          "tokens": 20,
+          "capped": false,
+          "reference_words": 14,
+          "errors": 1,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.07142857142857142
+        },
+        {
+          "text": " Then the middle sun lights hunting, an sea issued from the town, a hair sprang out of a bush, and the prince after it, and hither and thither, till the hair fled into the water-nug and the prince after it.",
+          "tokens": 52,
+          "capped": false,
+          "reference_words": 42,
+          "errors": 8,
+          "substitutions": 7,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.19047619047619047
+        },
+        {
+          "text": " Four Indian asks entered and carried her off leaving her in a dark fell and in an up-nest deflation. The Indian said, Tintrai didn't really get awaited her reappearance, but she saw her no more.",
+          "tokens": 49,
+          "capped": false,
+          "reference_words": 34,
+          "errors": 18,
+          "substitutions": 11,
+          "deletions": 2,
+          "insertions": 5,
+          "wer": 0.5294117647058824
+        },
+        {
+          "text": " instead of the positive merit of doing good. Another early effect of the exclusion would be the temptation to sort it views, to calculation and in some instances to you's surface shape.",
+          "tokens": 38,
+          "capped": false,
+          "reference_words": 29,
+          "errors": 8,
+          "substitutions": 4,
+          "deletions": 0,
+          "insertions": 4,
+          "wer": 0.27586206896551724
+        }
+      ],
+      "random": [
+        {
+          "text": " Mrs. Rachel would have liked to stay until Matthew came along with his imported orphan. But reflecting that it would be a good two hours at least before his arrival, she concluded to go up the verge to rotted bells in total news. It would certainly make a sensation second to none.",
+          "tokens": 60,
+          "capped": false,
+          "reference_words": 54,
+          "errors": 8,
+          "substitutions": 6,
+          "deletions": 2,
+          "insertions": 0,
+          "wer": 0.14814814814814814
+        },
+        {
+          "text": " Isabelle presently found herself in the singular situation of defending the British Constitution against her aunt.",
+          "tokens": 20,
+          "capped": false,
+          "reference_words": 16,
+          "errors": 1,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0625
+        },
+        {
+          "text": " I'm so happy to be here.",
+          "tokens": 10,
+          "capped": false,
+          "reference_words": 7,
+          "errors": 7,
+          "substitutions": 7,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 1.0
+        },
+        {
+          "text": " People have ever had yet watched nothing rotten listen and then suddenly plunge his bill into the ground and pull out a lot, but the gluttony rotten die were always close to the surface.",
+          "tokens": 40,
+          "capped": false,
+          "reference_words": 35,
+          "errors": 12,
+          "substitutions": 11,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.34285714285714286
+        },
+        {
+          "text": " As I see there is no concealing anything from here. Yes, I was expected and very impatiently I acknowledge.",
+          "tokens": 26,
+          "capped": false,
+          "reference_words": 19,
+          "errors": 1,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.05263157894736842
+        },
+        {
+          "text": " And all the time the slam-farks had bapped the times of his coat-cocket, but he was hardly out there in the orders of his master. It had been kept in Levison's recent pleasure, if a newspaper should not be seen by many is about until he had overlooked them.",
+          "tokens": 65,
+          "capped": false,
+          "reference_words": 49,
+          "errors": 19,
+          "substitutions": 14,
+          "deletions": 1,
+          "insertions": 4,
+          "wer": 0.3877551020408163
+        },
+        {
+          "text": " since they are in debt with many organs and analogous to ours. They could as easily treat their thoughts to us as to their fellows.",
+          "tokens": 29,
+          "capped": false,
+          "reference_words": 23,
+          "errors": 4,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 2,
+          "wer": 0.17391304347826086
+        },
+        {
+          "text": " in an exchange of high shell certainly lives, and therefore should not exchange. An independent has 16 men, and I have 13 men, and let me leave her the V. Then I have exchanged 13 men.",
+          "tokens": 44,
+          "capped": false,
+          "reference_words": 38,
+          "errors": 21,
+          "substitutions": 19,
+          "deletions": 2,
+          "insertions": 0,
+          "wer": 0.5526315789473685
+        },
+        {
+          "text": " My father shall I have time? Ask the dying man. God will give it to you. Reply to the Lord.",
+          "tokens": 26,
+          "capped": false,
+          "reference_words": 19,
+          "errors": 4,
+          "substitutions": 3,
+          "deletions": 0,
+          "insertions": 1,
+          "wer": 0.21052631578947367
+        },
+        {
+          "text": " Her height made her meet, had told me that only rest in calm could preserve her health, so that in place of supper and sleepless nights, I succeeded in substituting a hygienic regime and regular sleep. In spite of herself,",
+          "tokens": 52,
+          "capped": false,
+          "reference_words": 41,
+          "errors": 4,
+          "substitutions": 3,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.0975609756097561
+        },
+        {
+          "text": " The milieu with the ways of using this or else where you get a nurse, we naturally should have wondered yet that it would take on this Earth. Even in this part of the wake corner of the cosmos we might have reflected, and on this tiny star,",
+          "tokens": 55,
+          "capped": false,
+          "reference_words": 43,
+          "errors": 15,
+          "substitutions": 10,
+          "deletions": 0,
+          "insertions": 5,
+          "wer": 0.3488372093023256
+        },
+        {
+          "text": " For several days the American French emeaters had their poor and heavy German formations in their region, that they were dealt with the design of the terrific assault, but the Allied commanders had not expected it so soon, and in truth they were not fully prepared for it.",
+          "tokens": 56,
+          "capped": false,
+          "reference_words": 45,
+          "errors": 11,
+          "substitutions": 6,
+          "deletions": 1,
+          "insertions": 4,
+          "wer": 0.24444444444444444
+        },
+        {
+          "text": " It served as both nest and nourishment for periods of crustaceans and mollusks, for crabs and cuttish. Their seals and otters could indulge in a sensuous meal mixing meat from fish,",
+          "tokens": 46,
+          "capped": false,
+          "reference_words": 31,
+          "errors": 4,
+          "substitutions": 4,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.12903225806451613
+        },
+        {
+          "text": " who perhaps used to allow himself to be harnessed by the plow. An innubate, or here, succeeded perfectly well in breaking up the green sport, and by the time that the news of the quarter of her journey up to sky, the plowed field made beforehand,",
+          "tokens": 59,
+          "capped": false,
+          "reference_words": 47,
+          "errors": 15,
+          "substitutions": 12,
+          "deletions": 2,
+          "insertions": 1,
+          "wer": 0.3191489361702128
+        },
+        {
+          "text": " He was sitting upon his horse and staring with an easement at back.",
+          "tokens": 17,
+          "capped": false,
+          "reference_words": 12,
+          "errors": 3,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 1,
+          "wer": 0.25
+        },
+        {
+          "text": " The gratitude is not carried in many a day. I reached the hotel on the lake about dusk with all my fresh riches, and my first moorable in Utah was accomplished. On my way back to the city the next day,",
+          "tokens": 49,
+          "capped": false,
+          "reference_words": 42,
+          "errors": 5,
+          "substitutions": 4,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.11904761904761904
+        },
+        {
+          "text": " was once united front to front with the greater glacier. Though at first both were tributaries of the main Stakeem Glacier, which once filled the whole brand canyon. After the main truck canyon was melted out,",
+          "tokens": 46,
+          "capped": false,
+          "reference_words": 36,
+          "errors": 3,
+          "substitutions": 3,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.08333333333333333
+        },
+        {
+          "text": " She startled, they held her. Her eyes prayed to his. But here's him with a fire of Cal. She fell back upon her pillow in silence. She had not altered her mind. She held her.",
+          "tokens": 45,
+          "capped": false,
+          "reference_words": 34,
+          "errors": 12,
+          "substitutions": 10,
+          "deletions": 0,
+          "insertions": 2,
+          "wer": 0.35294117647058826
+        },
+        {
+          "text": " universally received with favor and distinction. In reality, his world friend importance is military honors and the dignity of his character as experienced in his honors and department.",
+          "tokens": 33,
+          "capped": false,
+          "reference_words": 28,
+          "errors": 6,
+          "substitutions": 6,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.21428571428571427
+        },
+        {
+          "text": " I am so impressed with my friends, I carry out all of them with their queer names for a member. Priscilla inquired about Kate Ferris from the freshman she met.",
+          "tokens": 38,
+          "capped": false,
+          "reference_words": 27,
+          "errors": 12,
+          "substitutions": 9,
+          "deletions": 0,
+          "insertions": 3,
+          "wer": 0.4444444444444444
+        },
+        {
+          "text": " He felt that this time at any rate he was not being deceived by the outward shows of a Charlie and the human being. This young woman had real firmness of character to back up her free and independent judgments.",
+          "tokens": 45,
+          "capped": false,
+          "reference_words": 38,
+          "errors": 3,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 2,
+          "wer": 0.07894736842105263
+        },
+        {
+          "text": " which often saluted my ears, preceded from the throats of the little wind animals.",
+          "tokens": 19,
+          "capped": false,
+          "reference_words": 14,
+          "errors": 2,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.14285714285714285
+        },
+        {
+          "text": " Then the middle sun went hunting, and as he issued from the town, the hair sprang out of the bush, and the prince after it, bent hither and thither, till the hair fled into the water-know, and the prince after it.",
+          "tokens": 53,
+          "capped": false,
+          "reference_words": 42,
+          "errors": 7,
+          "substitutions": 7,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.16666666666666666
+        },
+        {
+          "text": " For a new mouse sent in and carried her off, leaving her in a dark spell and in an utmost deflation. Meantime, too much time either we had already appeared, but he saw her no more.",
+          "tokens": 45,
+          "capped": false,
+          "reference_words": 34,
+          "errors": 17,
+          "substitutions": 15,
+          "deletions": 0,
+          "insertions": 2,
+          "wer": 0.5
+        },
+        {
+          "text": " instead of the positive merit of doing Grillett. Another early effect of the exclusion would be the temptation to sort it views, to calculation and in some instances to usurpation.",
+          "tokens": 39,
+          "capped": false,
+          "reference_words": 29,
+          "errors": 5,
+          "substitutions": 4,
+          "deletions": 0,
+          "insertions": 1,
+          "wer": 0.1724137931034483
+        }
+      ],
+      "original": [
+        {
+          "text": " Mises Rachel would have liked to stay until Matthew came along with his importe de morphin, but reflecting that it would be a good two hours at least before his arrival, she concluded to go up the road to rotted bells until the news. It would certainly make a sensation second to none.",
+          "tokens": 64,
+          "capped": false,
+          "reference_words": 54,
+          "errors": 10,
+          "substitutions": 7,
+          "deletions": 2,
+          "insertions": 1,
+          "wer": 0.18518518518518517
+        },
+        {
+          "text": " Isabelle presently found herself in the singular situation of defending the British Constitution against her aunt.",
+          "tokens": 20,
+          "capped": false,
+          "reference_words": 16,
+          "errors": 1,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0625
+        },
+        {
+          "text": " The clothing you cake that ensures beautiful teeth.",
+          "tokens": 11,
+          "capped": false,
+          "reference_words": 7,
+          "errors": 4,
+          "substitutions": 3,
+          "deletions": 0,
+          "insertions": 1,
+          "wer": 0.5714285714285714
+        },
+        {
+          "text": " Peter remembered having him watched, while Thun Robin listened, and then suddenly plunged his bill into the ground and plowed along. But Thun, while Thun Robin died were always close to the surface.",
+          "tokens": 45,
+          "capped": false,
+          "reference_words": 35,
+          "errors": 15,
+          "substitutions": 13,
+          "deletions": 2,
+          "insertions": 0,
+          "wer": 0.42857142857142855
+        },
+        {
+          "text": " As I see there is no concealing anything from you. Yes, I was expected and very impatiently I acknowledge.",
+          "tokens": 26,
+          "capped": false,
+          "reference_words": 19,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": " And all the time the sly farks had at the times of his coat-cockett, but he was only obeying the orders of his master. It had been Captain Levison's recent pleasure, if a newspaper should not be seen by the Elizabeth, until he had overlooked them.",
+          "tokens": 60,
+          "capped": false,
+          "reference_words": 49,
+          "errors": 11,
+          "substitutions": 10,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.22448979591836735
+        },
+        {
+          "text": " since they are in debt with many organs and malleges to power. They could as easily create their thoughts to us as to their fellows.",
+          "tokens": 31,
+          "capped": false,
+          "reference_words": 23,
+          "errors": 6,
+          "substitutions": 4,
+          "deletions": 0,
+          "insertions": 2,
+          "wer": 0.2608695652173913
+        },
+        {
+          "text": " In co-oxchanging, I shall certainly lose, and therefore should not exchange. In my parent, I have 16 men, and I have 13 men, and let me eat weaker than me. Then I have exchanged 13 hair men.",
+          "tokens": 50,
+          "capped": false,
+          "reference_words": 38,
+          "errors": 18,
+          "substitutions": 14,
+          "deletions": 2,
+          "insertions": 2,
+          "wer": 0.47368421052631576
+        },
+        {
+          "text": " My father shall I have time? Ask the dying man? Dine will give it to you, reply of the morning.",
+          "tokens": 27,
+          "capped": false,
+          "reference_words": 19,
+          "errors": 5,
+          "substitutions": 4,
+          "deletions": 0,
+          "insertions": 1,
+          "wer": 0.2631578947368421
+        },
+        {
+          "text": " Her life made her meet, and told me that only rest in calm could preserve her health, so that in place of supper and sleepless nights, I succeeded in substituting a hygienic regime and red dealer's sleep. In spite of herself,",
+          "tokens": 54,
+          "capped": false,
+          "reference_words": 41,
+          "errors": 8,
+          "substitutions": 5,
+          "deletions": 1,
+          "insertions": 2,
+          "wer": 0.1951219512195122
+        },
+        {
+          "text": " To milieu with the ways of using you should elsewhere the bitterness we naturally should have wondered yet such that we would take on this Earth. Even in this pout of the wake corner of the cosmos we neither reflected and on this tiny star",
+          "tokens": 50,
+          "capped": false,
+          "reference_words": 43,
+          "errors": 15,
+          "substitutions": 11,
+          "deletions": 1,
+          "insertions": 3,
+          "wer": 0.3488372093023256
+        },
+        {
+          "text": " For several days, the American have such e-beers had their poor and heavy German formations in their region. They had the deliab with the design of the terrific assault, but the Allied commanders had not expected it so soon, and in truth, they were not fully prepared for it.",
+          "tokens": 62,
+          "capped": false,
+          "reference_words": 45,
+          "errors": 13,
+          "substitutions": 8,
+          "deletions": 0,
+          "insertions": 5,
+          "wer": 0.28888888888888886
+        },
+        {
+          "text": " It served as both nest and nourishment for periods of crustaceans and mollusks, for crabs and cuttlefish. Their seals and otters could indulge in a sensuous meal mixing meat from fish,",
+          "tokens": 46,
+          "capped": false,
+          "reference_words": 31,
+          "errors": 3,
+          "substitutions": 3,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0967741935483871
+        },
+        {
+          "text": " who perhaps used to allow himself to be harnessed by the plow. An innubate, or here, succeeded perfectly well in greatly nipped the green sport, and by the time that the noon was a quarter of her journey up to sky, the plowed field made before him.",
+          "tokens": 61,
+          "capped": false,
+          "reference_words": 47,
+          "errors": 13,
+          "substitutions": 11,
+          "deletions": 1,
+          "insertions": 1,
+          "wer": 0.2765957446808511
+        },
+        {
+          "text": " He was sitting upon his horse and staring with a naze and a back.",
+          "tokens": 18,
+          "capped": false,
+          "reference_words": 12,
+          "errors": 5,
+          "substitutions": 3,
+          "deletions": 0,
+          "insertions": 2,
+          "wer": 0.4166666666666667
+        },
+        {
+          "text": " The gratitude is not interred in many a day. I reached the hotel on the lake about dusk with all my fresh riches, and my first moorable in Utah was accomplished. On my way back to the city the next day,",
+          "tokens": 50,
+          "capped": false,
+          "reference_words": 42,
+          "errors": 6,
+          "substitutions": 5,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.14285714285714285
+        },
+        {
+          "text": " was once united front to front with the greater glacier. Though at first both were tributaries of the main sticking glacier which once filled the whole brand canyon. After the main trolley canyon was melted out,",
+          "tokens": 44,
+          "capped": false,
+          "reference_words": 36,
+          "errors": 3,
+          "substitutions": 3,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.08333333333333333
+        },
+        {
+          "text": " She startled, they held her. Her eyes prayed to his. But he isn't with a fire of Cal. She fell back upon her pillow in silence. She had not altered her word. She held her.",
+          "tokens": 45,
+          "capped": false,
+          "reference_words": 34,
+          "errors": 11,
+          "substitutions": 9,
+          "deletions": 0,
+          "insertions": 2,
+          "wer": 0.3235294117647059
+        },
+        {
+          "text": " universally received with favor and distinction. In reality, his world friend importance, his military honors, and the dignity of his character as experienced in his manners and department.",
+          "tokens": 35,
+          "capped": false,
+          "reference_words": 28,
+          "errors": 4,
+          "substitutions": 4,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.14285714285714285
+        },
+        {
+          "text": " I am so a mental freshman, ship-all-jars, I care at all of them with their career remains for a member. Priscilla inquired about Kate Ferris from the freshman she knew.",
+          "tokens": 44,
+          "capped": false,
+          "reference_words": 27,
+          "errors": 15,
+          "substitutions": 10,
+          "deletions": 0,
+          "insertions": 5,
+          "wer": 0.5555555555555556
+        },
+        {
+          "text": " He felt that this time at any rate he was not being deceived by the outward shows of a Charlie Newman being. This young woman had real firmness of character to back up her free and independent judgments.",
+          "tokens": 44,
+          "capped": false,
+          "reference_words": 38,
+          "errors": 2,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.05263157894736842
+        },
+        {
+          "text": " which often saluted my ears, preceded from the throats of the little wind animals.",
+          "tokens": 19,
+          "capped": false,
+          "reference_words": 14,
+          "errors": 2,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.14285714285714285
+        },
+        {
+          "text": " Then the middle sun went hunting, and as he issued from the town, the hair sprang out of the bush, and the prince after it bent hither and thither, till the hair fled into the water-know, and the prince after it.",
+          "tokens": 52,
+          "capped": false,
+          "reference_words": 42,
+          "errors": 7,
+          "substitutions": 7,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.16666666666666666
+        },
+        {
+          "text": " For a new mouse entered and teary her off, leaving her in a dark spell and ended up most of the full-ation. Meantime, too much harm, either we had a way to her reappearment, but he far heard no more.",
+          "tokens": 55,
+          "capped": false,
+          "reference_words": 34,
+          "errors": 25,
+          "substitutions": 18,
+          "deletions": 0,
+          "insertions": 7,
+          "wer": 0.7352941176470589
+        },
+        {
+          "text": " instead of the positive merit of doing Grülnert. Another early effect of the exclusion would be the temptation to sort it views, to calculation and in some instances to usurpation.",
+          "tokens": 41,
+          "capped": false,
+          "reference_words": 29,
+          "errors": 5,
+          "substitutions": 4,
+          "deletions": 0,
+          "insertions": 1,
+          "wer": 0.1724137931034483
+        }
+      ],
+      "target_mean": [
+        {
+          "text": " Mrs. Rachel would have liked to stay until Matthew came home with his imported morphin, but reflecting that it would be a good two hours at least before his arrival, she concluded to blow up the roads to rotted bells until the news. It would certainly make a sensation second to none.",
+          "tokens": 62,
+          "capped": false,
+          "reference_words": 54,
+          "errors": 8,
+          "substitutions": 6,
+          "deletions": 2,
+          "insertions": 0,
+          "wer": 0.14814814814814814
+        },
+        {
+          "text": " Isabelle presently found herself in a singular situation of defending the British Constitution against her aunt.",
+          "tokens": 20,
+          "capped": false,
+          "reference_words": 16,
+          "errors": 2,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.125
+        },
+        {
+          "text": " The token won't take that and shows Peter Sotyev.",
+          "tokens": 16,
+          "capped": false,
+          "reference_words": 7,
+          "errors": 9,
+          "substitutions": 6,
+          "deletions": 0,
+          "insertions": 3,
+          "wer": 1.2857142857142858
+        },
+        {
+          "text": " Pete remembered how he had watched Malcolm Rodden listen and then suddenly plunge his bill into the ground and pull out a run. But the one he got from Rodden were always close to the surface.",
+          "tokens": 44,
+          "capped": false,
+          "reference_words": 35,
+          "errors": 9,
+          "substitutions": 8,
+          "deletions": 0,
+          "insertions": 1,
+          "wer": 0.2571428571428571
+        },
+        {
+          "text": " As I see there is no conceitling anything from you. Yes, I was expected and very impatiently, I acknowledge.",
+          "tokens": 28,
+          "capped": false,
+          "reference_words": 19,
+          "errors": 1,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.05263157894736842
+        },
+        {
+          "text": " And all the time was slammed far except at the times of his coat-cocket, but he was hardly out there in the orders of his master. It had been kept in life as since recent pleasure, if a newspaper should not be seen by many is about until he had over-lec time.",
+          "tokens": 65,
+          "capped": false,
+          "reference_words": 49,
+          "errors": 24,
+          "substitutions": 19,
+          "deletions": 0,
+          "insertions": 5,
+          "wer": 0.4897959183673469
+        },
+        {
+          "text": " Since they are in doubt with many organs and analogous to ours, they could as easily treat their thoughts to us as to their fellows.",
+          "tokens": 29,
+          "capped": false,
+          "reference_words": 23,
+          "errors": 4,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 2,
+          "wer": 0.17391304347826086
+        },
+        {
+          "text": " in the clock exchange of the shelter in the years, and therefore should not exchange, no matter parent has 16 men, and I have 13 parents living in the need for the need, but then I have exchanged 13 men.",
+          "tokens": 47,
+          "capped": false,
+          "reference_words": 38,
+          "errors": 24,
+          "substitutions": 20,
+          "deletions": 1,
+          "insertions": 3,
+          "wer": 0.631578947368421
+        },
+        {
+          "text": " My father shall I have tied as the dying man. God will give it to you, revive the Lord.\"",
+          "tokens": 24,
+          "capped": false,
+          "reference_words": 19,
+          "errors": 4,
+          "substitutions": 4,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.21052631578947367
+        },
+        {
+          "text": " Her life made her meet, and told me that only rest in calm could preserve her health, so that in place of supper and sleepless nights, I succeeded in substituting a hygienic regime and regular sleep. In spite of herself,",
+          "tokens": 52,
+          "capped": false,
+          "reference_words": 41,
+          "errors": 5,
+          "substitutions": 4,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.12195121951219512
+        },
+        {
+          "text": " To build you with the ways of using you through elsewhere, you're the universe, we naturally should have wondered, yes, that would take on this Earth. Even in this pout of the wake corner of the cosmos, we neither reflected, and on this tiny star,",
+          "tokens": 57,
+          "capped": false,
+          "reference_words": 43,
+          "errors": 15,
+          "substitutions": 8,
+          "deletions": 2,
+          "insertions": 5,
+          "wer": 0.3488372093023256
+        },
+        {
+          "text": " For several days, the American average e-beers had their reporting heavy German formations in their region that they dealt with the design of the terrific assault, but the Allied commanders had not expected it so soon, and in truth they were not fully prepared for it.",
+          "tokens": 55,
+          "capped": false,
+          "reference_words": 45,
+          "errors": 9,
+          "substitutions": 7,
+          "deletions": 0,
+          "insertions": 2,
+          "wer": 0.2
+        },
+        {
+          "text": " It served as both nest and nourishment for periods of crustaceans and mollusks, for crabs and cuttlefish. Here seals and otters could indulge in a sensuous meal mixing meat from fish,",
+          "tokens": 46,
+          "capped": false,
+          "reference_words": 31,
+          "errors": 2,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.06451612903225806
+        },
+        {
+          "text": " who perhaps used to allow himself to be harnessed by the plow. An innu-bait, or here a succeeded perfectly well in breaking up the green sport, and by the time that the noon was a quarter of her journey up to sky, the plowed field made before him,",
+          "tokens": 62,
+          "capped": false,
+          "reference_words": 47,
+          "errors": 12,
+          "substitutions": 10,
+          "deletions": 0,
+          "insertions": 2,
+          "wer": 0.2553191489361702
+        },
+        {
+          "text": " Keep us sitting upon his horse and staring with a naze mid-back.",
+          "tokens": 18,
+          "capped": false,
+          "reference_words": 12,
+          "errors": 6,
+          "substitutions": 5,
+          "deletions": 0,
+          "insertions": 1,
+          "wer": 0.5
+        },
+        {
+          "text": " The grind is so tarrant in many a day. I reached the hotel on the lake about dusk with all my fresh riches, and my first muck-muck muck-muck in Utah was accomplished. On my way back to the city the next day,",
+          "tokens": 58,
+          "capped": false,
+          "reference_words": 42,
+          "errors": 8,
+          "substitutions": 6,
+          "deletions": 0,
+          "insertions": 2,
+          "wer": 0.19047619047619047
+        },
+        {
+          "text": " was once united front to front with the greater glacier. Though at first both were tributaries of the main sticking glacier, which once filled the whole Grand Canyon. After the famed Trunk Canyon was melted out,",
+          "tokens": 45,
+          "capped": false,
+          "reference_words": 36,
+          "errors": 2,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.05555555555555555
+        },
+        {
+          "text": " She struggled, they held her. Her eyes prayed to his. But his were the fire of Cal. She fell back upon her pillow in silence. She had not suffered a word. She held her.",
+          "tokens": 43,
+          "capped": false,
+          "reference_words": 34,
+          "errors": 4,
+          "substitutions": 4,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.11764705882352941
+        },
+        {
+          "text": " universally received with favor and distinction. In reality, his world friend importance, his military honors, and the dignity of his character as experienced in his honors and departed.",
+          "tokens": 35,
+          "capped": false,
+          "reference_words": 28,
+          "errors": 5,
+          "substitutions": 5,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.17857142857142858
+        },
+        {
+          "text": " I am so a mental freshman, Chief Algiers, I care about all of them with their career names for a member. Priscilla inquired about Kate Ferris from the freshman she knew.",
+          "tokens": 42,
+          "capped": false,
+          "reference_words": 27,
+          "errors": 13,
+          "substitutions": 9,
+          "deletions": 0,
+          "insertions": 4,
+          "wer": 0.48148148148148145
+        },
+        {
+          "text": " He felt that this time at any rate he was not being deceived by the outward shows of a Charlie and Human being. This young woman had real firmness of character to back up her free and independent judgments.",
+          "tokens": 44,
+          "capped": false,
+          "reference_words": 38,
+          "errors": 2,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 1,
+          "wer": 0.05263157894736842
+        },
+        {
+          "text": " which often saluted my ears, preceded from the throats of the little wind animals.",
+          "tokens": 19,
+          "capped": false,
+          "reference_words": 14,
+          "errors": 2,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.14285714285714285
+        },
+        {
+          "text": " Then the middle sun went hunting, and as he issued from the town, the hair sprang out of a bush, and the prince after it, bent hither and thither, till the hair fled into the water now, and the prince after it.",
+          "tokens": 52,
+          "capped": false,
+          "reference_words": 42,
+          "errors": 6,
+          "substitutions": 6,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.14285714285714285
+        },
+        {
+          "text": " For only now, since entering and tearing her off, leaving her in a dark soil and ended up not once to fall asleep. Meantime, too much harmony either way at a rate of her reappearment, but he's far her no more.",
+          "tokens": 54,
+          "capped": false,
+          "reference_words": 34,
+          "errors": 27,
+          "substitutions": 19,
+          "deletions": 0,
+          "insertions": 8,
+          "wer": 0.7941176470588235
+        },
+        {
+          "text": " instead of the positive merit of doing Grunett. Another irote effect of the exclusion would be the temptation to sort it views to calculation and in some instances to use their passion.",
+          "tokens": 39,
+          "capped": false,
+          "reference_words": 29,
+          "errors": 8,
+          "substitutions": 5,
+          "deletions": 0,
+          "insertions": 3,
+          "wer": 0.27586206896551724
+        }
+      ]
+    }
+  },
+  "summary": {
+    "ctc": {
+      "source": {
+        "errors": 11,
+        "words": 803,
+        "wer": 0.0136986301369863,
+        "median": 0.0,
+        "capped": []
+      },
+      "reconstruction": {
+        "errors": 127,
+        "words": 803,
+        "wer": 0.1581569115815691,
+        "median": 0.12962962962962962,
+        "capped": []
+      },
+      "random": {
+        "errors": 175,
+        "words": 803,
+        "wer": 0.21793275217932753,
+        "median": 0.1724137931034483,
+        "capped": []
+      },
+      "original": {
+        "errors": 180,
+        "words": 803,
+        "wer": 0.22415940224159403,
+        "median": 0.17647058823529413,
+        "capped": []
+      },
+      "target_mean": {
+        "errors": 192,
+        "words": 803,
+        "wer": 0.23910336239103364,
+        "median": 0.20588235294117646,
+        "capped": []
+      }
+    },
+    "whisper": {
+      "source": {
+        "errors": 22,
+        "words": 803,
+        "wer": 0.0273972602739726,
+        "median": 0.0,
+        "capped": []
+      },
+      "reconstruction": {
+        "errors": 135,
+        "words": 803,
+        "wer": 0.16811955168119552,
+        "median": 0.14285714285714285,
+        "capped": []
+      },
+      "random": {
+        "errors": 201,
+        "words": 803,
+        "wer": 0.2503113325031133,
+        "median": 0.21052631578947367,
+        "capped": []
+      },
+      "original": {
+        "errors": 207,
+        "words": 803,
+        "wer": 0.2577833125778331,
+        "median": 0.22448979591836735,
+        "capped": []
+      },
+      "target_mean": {
+        "errors": 211,
+        "words": 803,
+        "wer": 0.2627646326276463,
+        "median": 0.19047619047619047,
+        "capped": []
+      }
+    }
+  },
+  "ctc_training_overlap": true,
+  "whisper_archived": false
+}

@@ -66,6 +66,7 @@ def parser():
     infer.add_argument("--input", required=True)
     infer.add_argument("--checkpoint", required=True)
     infer.add_argument("--output", required=True)
+    infer.add_argument("--compare-audio", action="store_true", help="Compute waveform, mel and speaker comparison")
     infer.add_argument("--pool", default=None)
     infer.add_argument("--source-speaker", default=None, help="Source speaker ID to exclude from the pool")
     infer.add_argument("--debug-pool", action="store_true", help="Allow <200 speakers, explicitly diagnostic")

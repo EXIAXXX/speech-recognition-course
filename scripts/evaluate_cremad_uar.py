@@ -24,13 +24,7 @@ SER_HASH = "dac0f46128deec048751ce33eb1a9caecb570904d3d6cf732d6ec345cd6c2e1b"
 OUT = ROOT / "artifacts/ser_cremad_frozen_20261213"
 
 
-@torch.inference_mode()
-def main():
-    configure_runtime()
-    configure_decoder_precision()
-    torch.set_num_threads(3)
-    device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
-    panel = json.loads((DATA / "panel.json").read_text())["items"]
+def load_ser(device):
     ser_dir = ROOT / "data/models/superb_er" / SER_REV
     if file_sha256(ser_dir / "pytorch_model.bin") != SER_HASH:
         raise ValueError("SER weight digest mismatch")
@@ -45,6 +39,17 @@ def main():
     ser.load_state_dict(state, strict=True)
     del state
     ser.to(device).eval()
+    return frontend, ser
+
+
+@torch.inference_mode()
+def main():
+    configure_runtime()
+    configure_decoder_precision()
+    torch.set_num_threads(3)
+    device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    panel = json.loads((DATA / "panel.json").read_text())["items"]
+    frontend, ser = load_ser(device)
     weights_dir = ROOT / "artifacts/submission_weights_20261125"
     for filename in ("model.pt", "speaker_pool.pt"):
         manifest = json.loads((weights_dir / "manifest.json").read_text())

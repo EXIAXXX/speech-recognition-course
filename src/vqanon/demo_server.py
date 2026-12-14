@@ -97,6 +97,20 @@ class DemoHandler(BaseHTTPRequestHandler):
             self.end_headers()
             self.wfile.write(payload)
             return
+        if path == "/example.wav":
+            filename = "source_reconstruction_controls/trial_02_source.wav"
+            candidates = [ROOT / "artifacts/anonymization_dev_20261125_002" / filename,
+                          ROOT / "examples" / filename]
+            example = next((item for item in candidates if item.is_file()), None)
+            if example is None:
+                return self.send_error(404)
+            payload = example.read_bytes()
+            self.send_response(200)
+            self.send_header("Content-Type", "audio/wav")
+            self.send_header("Content-Length", str(len(payload)))
+            self.end_headers()
+            self.wfile.write(payload)
+            return
         if path == "/api/health":
             try:
                 checkpoint = latest_checkpoint()
@@ -161,13 +175,13 @@ class DemoHandler(BaseHTTPRequestHandler):
                 info = sf.info(io.BytesIO(audio))
             except (RuntimeError, sf.LibsndfileError) as error:
                 raise ValueError("无法读取音频，请上传有效的 WAV 或 FLAC。") from error
-            if info.frames < 1 or info.duration > MAX_DURATION_SECONDS:
-                raise ValueError("音频须非空且不超过 30 秒。")
+            if not 0.25 <= info.duration <= MAX_DURATION_SECONDS:
+                raise ValueError("请选择 0.25 到 30 秒的音频。")
             if info.channels > 2 or info.samplerate > 192000:
                 raise ValueError("仅接受单声道或双声道，采样率不超过 192 kHz。")
             strategy = fields.get("f0_strategy", ("random", b"random"))[1].decode("utf-8", "strict")
-            if strategy not in {"random", "target_mean"}:
-                raise ValueError("匿名化必须选择 random 或 target_mean 韵律策略。")
+            if strategy not in {"original", "random", "target_mean"}:
+                raise ValueError("请选择一种有效的音高策略。")
             seed_text = fields.get("seed", ("", b"42"))[1].decode("ascii", "strict")
             seed = int(seed_text)
             if not 0 <= seed <= 2**31 - 1:
@@ -186,7 +200,7 @@ class DemoHandler(BaseHTTPRequestHandler):
                        "--input", str(input_path), "--checkpoint", str(checkpoint),
                        "--pool", str(POOL), "--f0-strategy", strategy,
                        "--seed", str(seed), "--max-seconds", str(MAX_DURATION_SECONDS),
-                       "--device", "auto", "--output", str(output_path)]
+                       "--device", "auto", "--compare-audio", "--output", str(output_path)]
             if source_speaker:
                 command.extend(["--source-speaker", source_speaker])
             if not INFERENCE_LOCK.acquire(blocking=False):
@@ -212,7 +226,7 @@ class DemoHandler(BaseHTTPRequestHandler):
             return self.send_json(200, {"ok": True, "run_id": run_id,
                                         "audio_url": f"/runs/{run_id}/output.wav",
                                         "metadata": metadata,
-                                        "warning": "仅完成固定 ECAPA 攻击器的开发集诊断；未完成正式隐私验收或情绪评估。"})
+                                        "warning": "单句余弦相似度只反映这两段录音的声纹接近程度。"})
         except (ValueError, UnicodeError, json.JSONDecodeError) as error:
             return self.send_json(400, {"ok": False, "error": str(error)})
         except subprocess.TimeoutExpired:

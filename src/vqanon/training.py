@@ -492,7 +492,8 @@ def infer(args, device: torch.device) -> dict:
     state = load_tensor_file(args.checkpoint, "cpu")
     config, weights, step = _inference_checkpoint_parts(state)
     padded_context = bool(state.get("protocol")) or state.get("inference_protocol") == "context32_v1"
-    data = process_audio(Path(args.input), config["audio"], SpeakerExtractor(device), args.source_speaker)
+    extractor = SpeakerExtractor(torch.device("cpu") if getattr(args, "compare_audio", False) else device)
+    data = process_audio(Path(args.input), config["audio"], extractor, args.source_speaker)
     duration = data["metadata"]["duration_seconds"]
     if duration > args.max_seconds:
         raise ValueError(f"Clip is {duration:.1f}s; use a shorter clip or explicitly increase --max-seconds")
@@ -506,6 +507,10 @@ def infer(args, device: torch.device) -> dict:
         raise ValueError("target_mean requires --pool")
     factor = float(np.random.default_rng(args.seed).uniform(0.8, 1.2)) if args.f0_strategy == "random" else 1.0
     f0 = transform_f0(data["f0"], args.f0_strategy, factor, target_mean)
+    bounded_frames = 0
+    if config.get("phase_alignment_diagnostic", {}).get("aligned"):
+        from .audio import bound_excitation_pitch
+        f0, bounded_frames = bound_excitation_pitch(f0)
     rhythm = make_prosody(f0, data["energy"])
     from .vocoder_adaptation import configure_decoder_precision
     configure_decoder_precision()
@@ -547,5 +552,9 @@ def infer(args, device: torch.device) -> dict:
               "privacy_evaluated": False, "emotion_evaluated": False,
               "input_samples": len(data["wave"]), "output_samples": len(wave),
               "dropped_tail_samples": len(data["wave"]) - len(wave)}
+    result["bounded_frames"] = bounded_frames
+    if getattr(args, "compare_audio", False):
+        from .features import compare_audio
+        result["comparison"] = compare_audio(data, output, extractor)
     save_json(output.with_suffix(".json"), result)
     return result

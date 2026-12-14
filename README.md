@@ -4,6 +4,16 @@
 
 成员：孙鼎，1120241810；谭子聪（学号待补）。孙鼎负责系统实现、训练、调试与评测，谭子聪负责调研和资料整理。
 
+## 答辩演示
+
+下载主分支或答辩版源码。首次使用按下方说明安装环境并解压权重。启动网页后点「载入示例」，再点「生成匿名语音」。切换策略可保持样句、种子和伪身份一致。示例来自 LibriSpeech（Panayotov 等，CC BY 4.0，OpenSLR 12），已统一采样率并去直流。浏览器显示单句声纹余弦值及同尺度波形和频谱。
+
+[离线四段试听](docs/delivery/三种策略试听.html) 下载后用浏览器打开。[答辩简报](docs/delivery/A086_语音匿名化现场演示.pptx) · [配对实验](docs/delivery/report.md) · [原始分数与逐句预测](docs/delivery/results/pitch)
+
+同一开发集上，保留音高、随机缩放、匹配目标均值分别认出 11、14、8 人，共 25 人。对应 Whisper 词错率为 25.78%、25.03%、26.28%。目标均值是对论文第三种方案的近似实现。另在 CREMA-D 的 48 条语音上，情绪 UAR 分别为 41.67%、37.50%、35.42%。
+
+研究环境另需归档的开发及测试计划、原始语料、CREMA-D 面板，以及 ECAPA、Whisper、Wav2Vec2 和 SER 缓存。依次执行 python scripts/compare_pitch_systems.py 和 python scripts/score_pitch_systems.py，输出在 artifacts/pitch_comparison_20261214。后者重用已冻结的预留集结果并补算 CTC，CTC 训练与此语料有重叠。
+
 ## 当前状态
 
 2026-11-25：训练按用户要求暂停。当前检查点修正分支 step 127384，累计模型更新 307725。已实现本地上传、匿名化、试听及下载，并完成 25 人开发集评测。模型含显式 F0 谐波激励扩展，训练规模和原论文不同，不能称为精确复现或已达到满分标准。
@@ -26,7 +36,7 @@
 .\.venv\Scripts\python.exe -m vqanon.demo_server
 ```
 
-也可双击 `运行匿名化演示.cmd`。打开 http://127.0.0.1:8767/ 。默认读取暂停训练的最新检查点和真实说话人池。上传 0.25–30 秒、≤25 MiB 的 WAV/FLAC，选择随机 F0 或目标均值，处理后试听和下载。来源 speaker ID 已知时填写，便于排除池中同一身份。任意上传的音频没有自动获得隐私或情绪验收。
+也可双击 `运行匿名化演示.cmd`。打开 http://127.0.0.1:8767/ 。默认读取暂停训练的最新检查点和真实说话人池。上传 0.25–30 秒、≤25 MiB 的 WAV/FLAC，选择保留原始音高、随机缩放或目标均值，处理后试听和下载。来源 speaker ID 已知时填写，便于排除池中同一身份。任意上传的音频没有自动获得隐私或情绪验收。
 
 服务仅绑定本机。按 Ctrl+C 停止网页服务，这不会恢复训练。上传输入在推理完成后删除，输出保存在 `artifacts/local_demo/runs/`，可手动清理。
 
@@ -47,7 +57,7 @@ py -3.10 -m venv .venv
 
 ## 权重与离线使用
 
-**推理权重**：[在课程仓库的 Release 下载 inference_weights_local.zip](https://github.com/EXIAXXX/speech-recognition-course/releases/tag/a086-course)。仓库目前为私有，下载者需有仓库权限。压缩包 SHA256 为 4a526b361150127a8df643f1cec59167c6d63bc6ee7b454d56caecd4c39fb285。 本地已导出 `artifacts/submission_weights_20261125/`，包含 `model.pt`、`speaker_pool.pt`、固定版本 ECAPA 和 SHA256 清单。该目录不进入 Git。推理导出不支持续训，继续训练应保留原始完整检查点。
+**推理权重**：[在课程仓库的 Release 下载 inference_weights_local.zip](https://github.com/EXIAXXX/speech-recognition-course/releases/tag/a086-course)。压缩包 SHA256 为 4a526b361150127a8df643f1cec59167c6d63bc6ee7b454d56caecd4c39fb285。 本地已导出 `artifacts/submission_weights_20261125/`，包含 `model.pt`、`speaker_pool.pt`、固定版本 ECAPA 和 SHA256 清单。该目录不进入 Git。推理导出不支持续训，继续训练应保留原始完整检查点。
 
 在另一台电脑解压权重到 `weights/`，将其中 `ecapa/0f99f2d0ebe89ac095bcc5903c4dd8f72b367286/` 复制到项目 `data/models/ecapa/` 下同名版本目录，然后运行：
 
@@ -102,7 +112,7 @@ py -3.10 -m venv .venv
 - [答辩与贡献填写](docs/delivery/defense_and_contributions.md)
 - [课程要求逐项检查](docs/delivery/acceptance_checklist.md)
 
-正式 Word 报告见 [课程项目报告](docs/delivery/A086_课程项目报告.docx)。四页现场演示辅助 PPT 已生成并逐页检查；现场网页和音频仍是演示重点。[课程仓库](https://github.com/EXIAXXX/speech-recognition-course) 目前为私有。历史 README 保存在 `docs/archive/README_before_delivery_20261125.md`。旧计划反映当时状态，最新状态以本 README 与本次结果为准。
+正式 Word 报告见 [课程项目报告](docs/delivery/A086_课程项目报告.docx)。四页现场演示辅助 PPT 已生成并逐页检查；现场网页和音频仍是演示重点。[课程仓库](https://github.com/EXIAXXX/speech-recognition-course) 已公开。历史 README 保存在 `docs/archive/README_before_delivery_20261125.md`。旧计划反映当时状态，最新状态以本 README 与本次结果为准。
 
 最终测试与重建控制在带训练数据的项目环境分别运行上述两个 evaluate 脚本并添加 --split test。冻结评测保留全部 25 条试句，结果位于 artifacts/anonymization_final_20261213。情绪标注和模型版本见 [UAR 说明](docs/delivery/emotion_evaluation.md)。
 

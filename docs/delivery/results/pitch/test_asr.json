@@ -1,0 +1,1500 @@
+{
+  "split": "test",
+  "records": {
+    "ctc": {
+      "source": [
+        {
+          "text": "I COULD HAVE TALKED A LONG TIME TO SUCH A LISTENER HE WAS SO QUIET SO INTENSE HE DRANK IT ALL IN WHAT DID YOU SAY ABOUT ME ISABEL ASKED I SAID YOU WERE ON THE WHOLE THE FINEST CREATURE I KNOW",
+          "reference_words": 42,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": "SIX O'CLOCK EH YOU WILL TELL MISTER KARA THAT I CALLED GIVE ME THOSE BOOKS BUT I ASSURE YOU SIR STAMMERED FISHER GIVE ME THOSE BOOKS ROARED THE OTHER",
+          "reference_words": 29,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": "I TOLD YOU TO PUT IT UP SAID PRISCILLA JUST WAIT SAID PATTY PORTENTOUSLY WHEN I WENT UPSTAIRS TO DRESS FOR DINNER THE MAID MET ME IN THE HALL WITH HER EYES POPPING OUT OF HER HEAD BEG PARDON MISS PATTY SHE SAID BUT IS THAT YOUR SUIT CASE YES I SAID OF COURSE IT'S MY SUIT CASE",
+          "reference_words": 59,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": "THAT'S A BETTER SONG THAN WELCOME ROBIN'S WELCOME ROBIN'S SONG IS ONE OF GOOD CHEER BUT THIS ONE IS OF PURE HAPPINESS I WOULDN'T HAVE A PAIR OF EARS LIKE YOURS FOR ANYTHING IN THE WORLD PETER RABBIT",
+          "reference_words": 42,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": "THAT SENT OUT THE GIRL WITH THE EXACT ORDERS HOW SHE SHOULD ACT IF YOU WAS TO COME OUT AND SPEAK TO HER WHEN YOU SEEN HER BILL WHAT THAT GIRL TOLD YOU DIDN'T COME OUT OF HER OWN HEAD IT COME OUT OF THE HEAD OF THE GEN ACROSS THE WAY WHEN YOU TURNED YOUR BACK ON HER",
+          "reference_words": 59,
+          "errors": 2,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 1,
+          "wer": 0.03389830508474576
+        },
+        {
+          "text": "SHE GAVE HER A NUT DESIRING HER ONLY TO OPEN IT IN THE MOST URGENT NEED AFTER A LONG AND TIRING JOURNEY FAIRER THAN A FAIRY WAS ONCE MORE RECEIVED IN A HOUSE AND BY A LADY EXACTLY LIKE THE ONE SHE",
+          "reference_words": 42,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": "WHEN HE WAS SITTING OR STANDING STILL HE SWAYED BACK AND FORTH INCESSANTLY LIKE A ROCKING TOY AT THE PIANO HE SWAYED IN TIME TO THE MUSIC AND WHEN HE WAS NOT PLAYING HIS BODY KEPT UP THIS MOTION LIKE AN EMPTY MILL GRINDING ON",
+          "reference_words": 45,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": "THERE WAS NOTHING THAT WOULD LEAD US TO BELIEVE THAT ANY ONE HAD BEEN THERE BEFORE WHEN WE REACHED THE TREE THE CORONER EXAMINED THE GROUND AROUND IT CAREFULLY WHEN HE ROSE HE SEEMED DISAPPOINTED WHAT DID YOU EXPECT TO FIND HERE I ASKED",
+          "reference_words": 44,
+          "errors": 1,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.022727272727272728
+        },
+        {
+          "text": "THE LONELY SEPULCHRE IN WHICH I HAD THE MORNING BEFORE SEEN POOR MAMMA LAID AT THE SIGHT THE FOUNTAINS OF MY GRIEF REOPENED AND I CRIED BITTERLY REPEATING OH MAMMA MAMMA LITTLE MAMMA",
+          "reference_words": 33,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": "TRADITIONS TEACHINGS EDUCATION ENVIRONMENT OF GENERATIONS OF THINKING HAVE DISFIGURED MORALLY BROKEN SIN BURDENED HUMANITY ALL ARE THOUGHT CREATED CONDITIONS THOUGHT MADE LIMITATIONS",
+          "reference_words": 23,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": "ALREADY YOU MAY BE HAVING DREAMS IN YOUR HEAD",
+          "reference_words": 9,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": "SHE GAVE THE QUICK CALL WHICH BROUGHT THE FRAU VERTHEN TO THE SCENE OF CONFUSION WHERE IN MUTE AGONY SHE LOOKED FROM SERVANT TO SERVANT UNTIL WITH HANDS CLASPED AND EYES FULL OF TEARS SHE IMPLORED MARI",
+          "reference_words": 37,
+          "errors": 2,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.05405405405405406
+        },
+        {
+          "text": "BUT FOR THE PRESENCE OF EUROPEANS WOULD PROBABLY HAVE SUBJECTED ABSORBED OR EXTERMINATED EVERY OTHER INDIAN COMMUNITY EAST OF THE MISSISSIPPI AND NORTH OF THE OHIO THE VAST TRACT OF WILDERNESS FROM THE MISSISSIPPI TO THE ATLANTIC",
+          "reference_words": 37,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": "SINCE THE REFUSAL WHICH HIS COUSIN HAD STEADFASTLY GIVEN HIM WOULD NATURALLY FLOW FROM HER BASHFUL MODESTY AND THE GENUINE DELICACY OF HER CHARACTER THIS INFORMATION HOWEVER STARTLED MISSUS BENNET",
+          "reference_words": 30,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": "AND HOPED THEY WOULD IF THAT WOULD PUT AN END TO THEIR SUFFERINGS WE TRIED AT LAST TO GIVE THEM COMFORT BY RECOMMENDING OUT OF FORMER EXPERIENCES SHIP'S BISCUIT DRY TOAST AND POP CORN AS REMEDIES",
+          "reference_words": 37,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": "AND PUTTING GRAVER CONSIDERATIONS ASIDE THAT WOULD BE PLEASANT FOR NEITHER YOU NOR FOR ME TO HAVE A CONNECTION GIBBETED FOR A WILFUL MURDER WOULD BE AN UGLY BLOT ON THE CARLYLE ESCUCHON CORNELIA",
+          "reference_words": 34,
+          "errors": 2,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.058823529411764705
+        },
+        {
+          "text": "FANCY IF YOU CAN MY EXTREME HORROR AT FINDING A MOUSE DROWNED IN THAT PUDDING SAUCE I LIFTED THE MOUSE OUT WITH A SPOON AND THREW IT OUT IN THE YARD AND THEN I WASHED THE SPOON IN THREE WATERS",
+          "reference_words": 40,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": "ASK HIM TO WAIT SAID THE MASTER CURTLY FOR A FEW MOMENTS HIS BOOTS SQUEAKED UP AND DOWN THE ROOM PREPARING THE VISITOR WHO WAS WAITING IN THE CORRIDOR FOR HIS ARRIVAL THE TREMBLING LEVIN GREATLY IMPRESSED BY THE NEWLY INVENTED WAITING IN THE CORRIDOR",
+          "reference_words": 45,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": "SO FASTIDIOUSLY NEAT IT GLITTERED WITH GLASS AND FRENCH CHINA COUSIN CHARLES SENT AWAY A GLASS AND A PLATE FROWNING AT THE GIRL WHO WAITED THERE MUST HAVE BEEN A SPECK OR A FLAW IN THEM THE VIANDS WERE AS PRETTY AS THE DISHES",
+          "reference_words": 44,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": "AND NEVER DEVIATING INTO INVECTIVE OR EXCLAMATION THE MAGISTRATE APPEARED AT FIRST PERFECTLY INCREDULOUS BUT AS I CONTINUED HE BECAME MORE ATTENTIVE AND INTERESTED",
+          "reference_words": 24,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": "FRANK WAS ALWAYS ACCOMMODATING ESPECIALLY WHEN ANYTHING CONNECTED WITH HIS KNOWLEDGE OF NATURE WAS CONCERNED HE LOVED TO WATCH THE SMALL WOOD FOLK WHEN THEY DID NOT SUSPECT HIS PRESENCE AND LEARN MORE AND MORE OF THEIR INTERESTING HABITS",
+          "reference_words": 39,
+          "errors": 1,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.02564102564102564
+        },
+        {
+          "text": "THEIR SHARP CUR LIKE BARKS USED OFTEN TO ROUSE US AND OF A DARK EVENING WE WOULD HEAR THEM OUT IN THE FIELDS MOUSING AROUND THE STONE HEAPS MAKING A QUEER SQUEAKING SOUND LIKE A MOUSE",
+          "reference_words": 36,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": "NOW ISN'T THAT STRANGE THE PRESIDENT REPLIED INSTANTLY HERE I AM STUDYING THIS QUESTION DAY AND NIGHT AND GOD HAS PLACED IT UPON ME TOO",
+          "reference_words": 26,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": "DIFFERENTIATIONS BROUGHT ABOUT BY DIVERSE CONDITIONS AND INFUSIONS OF OTHER BLOOD BUT DOWN AT THE BOTTOM OF THEIR BEING TWISTED INTO THE FIBRES OF THEM IS A HERITAGE IN COMMON A SAMENESS IN KIND WHICH TIME HAS NOT OBLITERATED",
+          "reference_words": 39,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": "WE WERE NOT REALLY WHERE THE PROFESSOR SUPPOSED WE WERE IN FACT WE WERE NOT UPON THE NORTH SHORE OF THE SEA NOW LET US START UPON FRESH DISCOVERIES I SAID AND LEAVING HANS TO HIS WORK WE STARTED OFF TOGETHER",
+          "reference_words": 41,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        }
+      ],
+      "reconstruction": [
+        {
+          "text": "I COULD HAVE TALKED A LONG TIME TO SUCH A LICERER HE WAS SO QUIET SO INCENSE HE DRANK IT ALL ON WHAT DID YOU SO ABOUT ME ISABEL ASKED I SAID YOU WERE ON THE WHOLE THE FINEST CREATURE I KNOW",
+          "reference_words": 42,
+          "errors": 4,
+          "substitutions": 4,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.09523809523809523
+        },
+        {
+          "text": "SIX O'CLOCK EH YOU WILL COUT MISTER KARA THAT I CALL IT GIVE ME THOSE BOOKS BUT I ASSURE YOU SIR STAMMERED FISHER GIVE ME THOSE BOOKS ROARED THE OTHER",
+          "reference_words": 29,
+          "errors": 3,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 1,
+          "wer": 0.10344827586206896
+        },
+        {
+          "text": "I TOLD YOU TO PUT IT OUT SAID PRISSOLA JUST WAIT SAID PATTY PORTENTIOUSLY WHEN I WENT UPSTAIRS TO DRESS FOR DINNER THE MAID MET ME IN THE HALL WITH HER EYES POPPING OUT OF HER HEAD BEG PARDON MISS PATTY SHE SAID BUT IS THAT YOUR SUIT KISS YES I SAID OF COURSE IT'S MY SUITCASE",
+          "reference_words": 59,
+          "errors": 6,
+          "substitutions": 5,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.1016949152542373
+        },
+        {
+          "text": "THAT'S A BETTER SOMG THAN WELCOME ROBINS WOLTOM ROBIN SOM IS WANT OF GOOD CHEETER BUT THIS ONE IS OF PULE HAPPINESS I WOULDN'T HAVE A BEAIR OF EARS LIKE YOLNEST FOR ANYTHING IN THE MORLD DEATER RABBIT",
+          "reference_words": 42,
+          "errors": 13,
+          "substitutions": 11,
+          "deletions": 2,
+          "insertions": 0,
+          "wer": 0.30952380952380953
+        },
+        {
+          "text": "THAT SENT OUT THE GIRL WITH THE EXACT ORDERS HOW SHE SHOULD ACT IF YOU WAS TO COME OUT AND SPEAK TO HER WHEN YOU SEEN HER ELL WHAT THAT GIRL TOLD YOU DIDN'T COME OUT OF HER OWN HEAD IT COME OUT OF THE HEAD OF THE JET ACROSS THE WAY AN YOU TURNED YOUR BACK ON HER",
+          "reference_words": 59,
+          "errors": 4,
+          "substitutions": 3,
+          "deletions": 0,
+          "insertions": 1,
+          "wer": 0.06779661016949153
+        },
+        {
+          "text": "SHE GAVE HER A NUT DESIRING HER ONLY TO OPEN IT IN THE MOST URGENT NEED AFTER A LONG AND TIRING JOURNEY FAIRY LADED FAIRY WAS ONCE MORE RECEIVED IN A HOUSE AND BY A LADY EXACTLY RY VOY AND SHE",
+          "reference_words": 42,
+          "errors": 6,
+          "substitutions": 5,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.14285714285714285
+        },
+        {
+          "text": "WHEN HE WAS SITTING OR STANDING STILL HE SWAYED BACK AND FORTH INCESSANTLY LIKE A ROCKING TOY AT THE PIANO HE SWAYED IN TAND TO THE MUSIC AND WHEN HE WAS NOT PLAYING HIS BODY KEPT UP TIS NOTION LIKE AN EMPTY MELL GLINDING ON",
+          "reference_words": 45,
+          "errors": 5,
+          "substitutions": 5,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.1111111111111111
+        },
+        {
+          "text": "THERE WAS NOTHING THAT WOULD LEAD US TO BELIEVE THAT ANY ONE HAD BEEN THERE BEFORE WHEN WE REACHED THE TREE THE CORNER EXAMINED THE GROUND AROUND IT CAREFULLY WHEN HE ROSE HE SEEMED DISAPPOINTED WHAT DID YOU EXPECT TO FIND HERE I ASKED",
+          "reference_words": 44,
+          "errors": 2,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.045454545454545456
+        },
+        {
+          "text": "THE LONELY SEPULCHRE IN WHICH I HAVE THE MORNING BEFORE SEEN POOR MAMMA LEAD AT THE SIGHT THE FOUNTAINS OF MY BREEF REOPENED AND I CRIED BITTERLY REPEATING OH MAMMA MA HA LITTLE MAMMA",
+          "reference_words": 33,
+          "errors": 5,
+          "substitutions": 4,
+          "deletions": 0,
+          "insertions": 1,
+          "wer": 0.15151515151515152
+        },
+        {
+          "text": "TRADITIONS TEACHINGS EDUCATION ENVIRONMENT OF GENERATIONS OF THINKING HAVE DISFIGURED MORALLY BROKEN SINBURG AND HUMANITY ALL ARE THOUGHT CREATED CONDITIONS THOUGHT MADE LIMITATIONS",
+          "reference_words": 23,
+          "errors": 2,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.08695652173913043
+        },
+        {
+          "text": "ALREADY YOU MADE ME HAVIN DREAMS IN TYEIR HEAD",
+          "reference_words": 9,
+          "errors": 4,
+          "substitutions": 4,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.4444444444444444
+        },
+        {
+          "text": "SHE GAVE THE GRIP CURAL WHICH BROUGHT THE FROUVERTHAN TO THE SCENE OF CONFUSION WHERE IN VUED AGONY SHE LOOKED FROM SERVANT TO SERVANT UNTIL WITH HANDS CLASPED AND EYES FULL OF TEARS SHE IMPLORED MARI",
+          "reference_words": 37,
+          "errors": 6,
+          "substitutions": 5,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.16216216216216217
+        },
+        {
+          "text": "BUT FOR THE PRESENCE OF EUROPEANS WOULD PROBABLY HAVE SUBJECTED ABSORBED OR EXTERMINATED EVERY OTHER INDIAN COMMUNITY EAST OF THE MISSISSIPPI AND NORTH OF THE OHIO THE VAST TRACT OF WILDERNESS FROM THE MISSISSIPPI TO THE ATLANTIC",
+          "reference_words": 37,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0
+        },
+        {
+          "text": "SINCE THE REFUSAL WHICH HIS COUSIN HAD STEADFASTLY GIVEN IN WOULD NATURALLY FLOW FROM HER BASHFUL MADUSTY AND THE GENUINE DELICACY OF HER CHARACTER THIS INFORMATION HOWEVER STARTLED MISSUS BENNET",
+          "reference_words": 30,
+          "errors": 2,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.06666666666666667
+        },
+        {
+          "text": "AND HEPED THEY WOD IF THAT WOULD BURTEN END TO THEIR SUFFERINGS WE TRIED AT LAST TO GIVE THEM COMFORT I RECKON THEM HE OLTER FORMER EXPERIENCES SHIP'S BISCUIT DRY TOAST AND PLAPP CORN AS REMEDIES",
+          "reference_words": 37,
+          "errors": 10,
+          "substitutions": 8,
+          "deletions": 1,
+          "insertions": 1,
+          "wer": 0.2702702702702703
+        },
+        {
+          "text": "AND PUTTING BRAVER CONSIDERATIONS ASIDE THAT WOULD BE PLEASANT FOR NEITHER YOU NOR FOR ME TO HAVE THE CRENICTION DIBBITED FOR A WOFUN MURDERER WOULD BE UGLY BLOT ON THE CAIWL ESCUCHEN CONIONA",
+          "reference_words": 34,
+          "errors": 10,
+          "substitutions": 9,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.29411764705882354
+        },
+        {
+          "text": "BAN SYF YOU PLOUN MART EXTREME HORROR AT FRIGTING AN MILES GROUND IN THAT BRIDTIN SAUCE I LIFTED THE MOUSE OUT WITH THE SPOOLE AND THREW IT OUT IN A YARD AND THEN I WASHED THE SPOON IN THREE WATERS",
+          "reference_words": 40,
+          "errors": 12,
+          "substitutions": 12,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.3
+        },
+        {
+          "text": "ASK HIM TO WAIT SAID THE MASTER CURTLY FOR A FEW MOMENTS HIS BOOTS SQUEAKED UP AND DOWN THE ROOM PREPARING THE VISITOR WHO WAS WAITING IN THE CARRTER FROM HIS ARRIVAL BUT TREMELLING LEVIN GREATLY IMPRESSED BY THE NUWLY INVENTED WAITING IN THE CORRIDOR",
+          "reference_words": 45,
+          "errors": 5,
+          "substitutions": 5,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.1111111111111111
+        },
+        {
+          "text": "SO FASTUDIOUS THY NEAT IT GLITTERED WITH GLASS AND FRENCH CHINA COUSIN CHARLES SAD THE WAY AT GLASS AN A PLATE FROWNING AT THE GIRL WHO WAITED THERE MUST HAVE BEEN A SPECK OR A FLY IN THEM THE VIOLENS WERE AS PRETTY AS THE DISHES",
+          "reference_words": 44,
+          "errors": 9,
+          "substitutions": 7,
+          "deletions": 0,
+          "insertions": 2,
+          "wer": 0.20454545454545456
+        },
+        {
+          "text": "NEVER DEVIATING INTO REBECTIVE OR EXPLANATION COMBADO STRAIT APPERIOD LOOK FIRST PERFECTLY INCREDULOUS BUT AS I CONTINUED IT BECAME MORE ATTENTIVE AND INTERESTED",
+          "reference_words": 24,
+          "errors": 8,
+          "substitutions": 7,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.3333333333333333
+        },
+        {
+          "text": "FRANK WAS ALWAYS THE COMMODATING ESPITALLY WHEN ANYTHING CONNECTED WITH HIS KNOWLEDGE OF NATURE WAS CONCERNED HE LEGED TO WATCH THE SMALL WOOD FOLK WHEN THEY DID NOT SUSPECT HIS PRESENCE AND THER MORE AND MORE OF THEIR INTERESTING HABITS",
+          "reference_words": 39,
+          "errors": 6,
+          "substitutions": 5,
+          "deletions": 0,
+          "insertions": 1,
+          "wer": 0.15384615384615385
+        },
+        {
+          "text": "THEIR SHARP CUR LIKE BARKS USED OFFEM TO ROUSES AND OF THE DARK EVENING WE WOULD HEAR THEM MOUTIN THEFIELDS MELSING AROUND THE STONE HEAVS AKING A QUEER SQUEAKING SOUND LIKE A MOUSE",
+          "reference_words": 36,
+          "errors": 11,
+          "substitutions": 8,
+          "deletions": 3,
+          "insertions": 0,
+          "wer": 0.3055555555555556
+        },
+        {
+          "text": "NOW HASA NOT STRANGE THE PRESIDENT REPLIED INSTANTLY HERE ARE AM STUDYING THIS QUESTION DAY AND NIGHT AND GOD HAS PLACED IT UPON ME TOO",
+          "reference_words": 26,
+          "errors": 3,
+          "substitutions": 2,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.11538461538461539
+        },
+        {
+          "text": "DIFFERENTIATIONS BROUGHT ABOUT BY DIVERS CONDITIONS AND INFUSIONS OF OTHER BLOOD A DOWN AT THE BOTTOM OF THEIR BEING TWISTED INTO THE FIBRES OF THEN IS A HERITAGE IN TOMMON A SAME MIZIN KIND WHICH TIME HAS NOT OBLITERATED",
+          "reference_words": 39,
+          "errors": 6,
+          "substitutions": 6,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.15384615384615385
+        },
+        {
+          "text": "WE WERE NOT REALLY WERE THE PROFESSOR SUPPOSED WE WERE IN FACT WE WERE NOT UPON THE NORTH SHORE OF THE SEA NOW LET US START UPON FRESH DISCOVERIES I SAID AND LEAVING HALMISTER'S WORK WE STARTED OFF TOGETHER",
+          "reference_words": 41,
+          "errors": 4,
+          "substitutions": 3,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.0975609756097561
+        }
+      ],
+      "random": [
+        {
+          "text": "I COULD HAVE TALKED A LONG TIME TO SUCH A LISCENER HE WAS SO QUIET SO INTINSE HE DRANK IT ALL ON WHAT DID YOU SAY ABOUT CLE ISABEL ASKED I SAID YOU WERE ON THE WHOLE THE FINEST CREATURE I KNOW",
+          "reference_words": 42,
+          "errors": 4,
+          "substitutions": 4,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.09523809523809523
+        },
+        {
+          "text": "SIX O'CLOCK EH YOU WILL COLE MISTER KARA THAT I CALLED GIVE RA THOSE BOOKS BUT I ASSURE YOU SIR STAMMERED FISHER GIVE ME THOSE BOOKS ROARED THE OTHER",
+          "reference_words": 29,
+          "errors": 2,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.06896551724137931
+        },
+        {
+          "text": "I TOLD YOU TO PUT IT UP SAID PASOLA JUST WAIT SAID PATTY PORTENTIOUSLY WHEN I WENT UPSTAIRS TO DRESS FOR DINNER THE MAID MET ME IN THE HALL WITH HER EYES POPPING OUT OF HER HEAD BEG PARDON MISS PATTY SHE SAID BUT IS THAT YOUR SUIT KISS YES I SAID OF COURSE IT'S MY SUIT CASE",
+          "reference_words": 59,
+          "errors": 3,
+          "substitutions": 3,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.05084745762711865
+        },
+        {
+          "text": "THAT'S A BETTER SUNG THAN WALTER ROBINS LALTON ROBIN'S SON IS ONE OF GOOD CHEETER BUT THIS ONE IS OF PUNE HAPPINESS I COULDN'T HAVE A BEAR OF EARS LIKE HOLLESS FOR ANYTHING IN THE MORALD GETER RABBIT",
+          "reference_words": 42,
+          "errors": 13,
+          "substitutions": 12,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.30952380952380953
+        },
+        {
+          "text": "THAT SENT OUT THE GIRL WITH THE EXACT ORDERS HOW SHE SHOULD ACT IF YOU WAS TO COME OUT AND SPEAK TO HER WHEN YOU SEEN HER BILL WHAT THAT GIRL TOLD YOU DIDN'T COME OUT OF HER OWN HEAD IT COME OUT OF THE HEAD OF THE JET ACROSS THE WAY AN YOU TURNED YOUR BACK ON HER",
+          "reference_words": 59,
+          "errors": 3,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 1,
+          "wer": 0.05084745762711865
+        },
+        {
+          "text": "SHE GAVE HER A NUT DESIGNG HER ONLY TO OPEN ITE IN THE MOST URGENT ED AFTER A LONG AND TIRING JOURNEY FAIRER LADY FAIRY WAS ONCE MORE RECEIVED IN THE HOUSE AND BY A LADY EXACTLY LIKE THEIN SHE",
+          "reference_words": 42,
+          "errors": 8,
+          "substitutions": 6,
+          "deletions": 2,
+          "insertions": 0,
+          "wer": 0.19047619047619047
+        },
+        {
+          "text": "WHEN HE WAS SITTING OR STEALING STILL HE SWAYED BACK AND FORTH INCESSARANTLY LIKE A ROCKING TOY AT THE PIANO HE SWAYED IN TIME TO THE MUSIC AND WHEN HE WAS NOT WHEN HIS BODY KEPPT UP TIS NOTION LIKE AN EMPTY MOW GLINDING ON",
+          "reference_words": 45,
+          "errors": 8,
+          "substitutions": 8,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.17777777777777778
+        },
+        {
+          "text": "THERE WAS NOTHING THAT WOULD LEAD US TO BELIEVE THAT ANY ONE HAD BEEN THERE BEFORE WHEN WE REACHED THE TREE THE CORONER EXAMINED THE GROUND AROUND IT CAREFULLY WHEN HE ROSE HE SEEMED DISAPPOINTED WHET DID YOU EXPECT TO FIND HERE I ASKED",
+          "reference_words": 44,
+          "errors": 2,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.045454545454545456
+        },
+        {
+          "text": "THE MONY SAPULCHRE IN WHICH I HAD THE MORNING BEFORE SEEN POOR MANO LAD AT THE SIGHT THE FOUNTAINS OF MY BREAV REOPENED AND I CRIED BITTERLY REPEATING OH MAMA VAHA LITTLE MAMMA",
+          "reference_words": 33,
+          "errors": 7,
+          "substitutions": 7,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.21212121212121213
+        },
+        {
+          "text": "PRADIGIONS TEACHINGS EDUCATION ENVIRONMENT OF GENERATIONS OF THINKING HAVE DISFIGURED MORALLY BROKEN CINENBURG AND HUMANITY ALL ARE THOUGHT CREATED CONDITIONS THOUGHT MADE LIMITATIONS",
+          "reference_words": 23,
+          "errors": 3,
+          "substitutions": 3,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.13043478260869565
+        },
+        {
+          "text": "ALREADY YOURE MAYBE HARRING GREEVS IN HER N",
+          "reference_words": 9,
+          "errors": 7,
+          "substitutions": 6,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.7777777777777778
+        },
+        {
+          "text": "SHE GAVE THE CRICK CURAL WHICH BROUGHT THE FROUVERTINTO THE SCENE OF CONFUSION WHERE INVUWED IDONY SHE LIPED FROM SERVANT TO SERVANT UNTIL WITH HANDS CRASPED AND EYES FULL OF TEARS SHE IMPLORED MARI",
+          "reference_words": 37,
+          "errors": 11,
+          "substitutions": 8,
+          "deletions": 3,
+          "insertions": 0,
+          "wer": 0.2972972972972973
+        },
+        {
+          "text": "BUT FOR THE PRESENCE OF EUROPEANS WOULD PROBABLY HAVE SUBJAPED OBSORBED OR EXTERMINATED EVERY OTHER INDIAN COMMUNITY EASTERN MISSISSIPPI AND NORTH OF THE OIO THE VAST TRACK IN WILDERNESS FROM THE MISSISSIPPI TO THE ATLANTIC",
+          "reference_words": 37,
+          "errors": 8,
+          "substitutions": 6,
+          "deletions": 2,
+          "insertions": 0,
+          "wer": 0.21621621621621623
+        },
+        {
+          "text": "SINCE THE REFUSAL WHICH HIS COUSIN HAD STEADFASTLY GIVENIN IN HIM WOULD NATURALLY FLOW FROM HER BASHFUL MODESTY AND THE GENUINE DELICACY OF HER CHARACTER THIS INFORMATION HOWEVER STARTLED MISSUS BENNETT",
+          "reference_words": 30,
+          "errors": 3,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 1,
+          "wer": 0.1
+        },
+        {
+          "text": "AND HOPE HA THEY' LUED IF THAT WOULD BURTEN END TO THEIR SUFFERINGS WE TRIED AT LAST TO GIVE THEM COMFORT I RECKON THEM E OUTER FORMER EXPERIENCES SHIP'S BISCUIT DRY A TOAST AND PLAP CORMAS REMEDIES",
+          "reference_words": 37,
+          "errors": 14,
+          "substitutions": 9,
+          "deletions": 2,
+          "insertions": 3,
+          "wer": 0.3783783783783784
+        },
+        {
+          "text": "AND PUTTING BRAVER CONSIDERATIONS A SONET THAT WOULD BE PUSEN FOR NEITHER YOU NOR FOR ME TO HAVE THE PERNITION DIBBITED FOR A WOFUN MURDERER WOULD BE AN UGLY BLOT ON THE CARLILE ESCUCHEN QUONONA",
+          "reference_words": 34,
+          "errors": 12,
+          "substitutions": 11,
+          "deletions": 0,
+          "insertions": 1,
+          "wer": 0.35294117647058826
+        },
+        {
+          "text": "FAN SE IF YOU CARO MART EXTREME HORROR AT FRENDYAN MOUSE ROUND AN THAT BRIDEN SROSS I LIFTED THE MOS OUT WITH A SPOOL AND THREW IT OUT IN THE YARD AND THEN I WASHE A SPEARING THREE WATERS",
+          "reference_words": 40,
+          "errors": 16,
+          "substitutions": 13,
+          "deletions": 2,
+          "insertions": 1,
+          "wer": 0.4
+        },
+        {
+          "text": "ASK HIM TO WAIT SAID THE MASTER CURTLY FOR A FEW MOMENTS HIS BOOTS SQUEAKED UP AND DOWN THE ROOM PREPARING THE VISITOR WHO WAS WAITING IN THE CAR FOM HIS ARRIVAL THE TRAVELLING LEVIN GREATLY IMPRESSED BY THE NEWLY INVENTED WAITING IN THE CORRIDOR",
+          "reference_words": 45,
+          "errors": 3,
+          "substitutions": 3,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.06666666666666667
+        },
+        {
+          "text": "SO FASTIDIOUSTY NEAT BING BLITTERED WITH GLASS AND FRONCH CHINA COUSIN CHARLES TOD AWAY A GLASS AND AP TROAT FROWNING THAT THE GIRL WAITED THERE MUST HAVE BEEN A SPECK OR A FLAWINGMAN REVILERANS WERE AS PRETTY AS THE DUSHES",
+          "reference_words": 44,
+          "errors": 15,
+          "substitutions": 11,
+          "deletions": 4,
+          "insertions": 0,
+          "wer": 0.3409090909090909
+        },
+        {
+          "text": "NEVER DEVIATING INTERD VACTRUT OR EXCLANATION COMMAGISTRATE APPEARED AT FIRST PERFECTLY INCREDULOUS BUT AS I CONTINUED HE BECAME MORE ITTENTIVE AND INTERESTED",
+          "reference_words": 24,
+          "errors": 7,
+          "substitutions": 5,
+          "deletions": 2,
+          "insertions": 0,
+          "wer": 0.2916666666666667
+        },
+        {
+          "text": "FANK WAS ALWAYS THE COMMODATING ESPECTALBY WHEN ANYTHING CONNECTED WITH HIS KNOWLEDGE OF NATURE WAS CONCERNED HE LEGGED TO WATCH THE SMALL WOOD FOLK WHEN THEY DID NOT SUSPECT HIS PRESENCE AND THEN MORE AND MORE OF THEIR INTERESTING HABITS",
+          "reference_words": 39,
+          "errors": 7,
+          "substitutions": 6,
+          "deletions": 0,
+          "insertions": 1,
+          "wer": 0.1794871794871795
+        },
+        {
+          "text": "THEIR SHARP CUR LIKE BARKS USED OFTWENTO ROUSERS THE END OF THE DARK EVENING WE WOULD PEER THEM OUTIN THE FIELDS MELCING AROUND THE STONE EAVES AHIN A QUEER SQUEETING SOUND LIKE A MOUSE",
+          "reference_words": 36,
+          "errors": 13,
+          "substitutions": 11,
+          "deletions": 2,
+          "insertions": 0,
+          "wer": 0.3611111111111111
+        },
+        {
+          "text": "OW HEE'S A LOT STRANGE THE PRESIDENT REPLIED INSTANTLY HERE ARE AM STUDYING THIS QUESTION DANIA NIGHT AND GOD HAS PLACED IT UPON ME TOO",
+          "reference_words": 26,
+          "errors": 7,
+          "substitutions": 5,
+          "deletions": 1,
+          "insertions": 1,
+          "wer": 0.2692307692307692
+        },
+        {
+          "text": "DIFFERENTIATIONS BROUGHT ABOUT BY DIVERSE CONDITIONS AND INFUSIONS OF OTHER BLOOD BUT DOWN AT THE BOTTOM OF THEIR BEING TWISTED INTO THE FIVERS OF THEM IS A HERITAGE IN TONUM A SAME MIZSIN KIND WHICH TIME HAS NOT OBLITERATED",
+          "reference_words": 39,
+          "errors": 4,
+          "substitutions": 4,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.10256410256410256
+        },
+        {
+          "text": "WE WERE NOT REALLY WHERE THE PROFESSOR SUPPOSED WE WERE IN FACT WE WERE NOT UPON THE NORTH SHORE OF THE SEA NOW LET US START UPON FRESH DISCOVERIES I SAID AND LEAVING HALMSTER'S WORK WE STARTED OFF TOGETHER",
+          "reference_words": 41,
+          "errors": 3,
+          "substitutions": 2,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.07317073170731707
+        }
+      ]
+    },
+    "whisper": {
+      "source": [
+        {
+          "hypothesis": " I could have talked a long time to such a listener. He was so quiet, so intense. He drank it all in.\" What did you say about me, Isabelle asked? I said you were on the whole, the finest creature I know.",
+          "reference_words": 42,
+          "errors": 1,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.023809523809523808,
+          "capped": false
+        },
+        {
+          "hypothesis": " Six o'clock, eh? You will tell Mr. Cara that I called. Give me those books. But I assure you, sir, stammered fisher, give me those books toward the other.",
+          "reference_words": 29,
+          "errors": 2,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.06896551724137931,
+          "capped": false
+        },
+        {
+          "hypothesis": " I told you to put it up, said Priscilla. Just wait, said Patty, portentiously. When I went upstairs to dress for dinner, the maid met me in the hall with her eyes popping out of her head. Big pardon, Miss Patty, she said. But is that your suitcase? Yes, I said. Of course it's my suitcase.",
+          "reference_words": 59,
+          "errors": 6,
+          "substitutions": 4,
+          "deletions": 2,
+          "insertions": 0,
+          "wer": 0.1016949152542373,
+          "capped": false
+        },
+        {
+          "hypothesis": " That's a better song than Welcome Robins. Welcome Robins song is one of good cheer, but this one is of pure happiness. I wouldn't have a pair of ears like yours for anything in the world, Peter Rabbit.",
+          "reference_words": 42,
+          "errors": 4,
+          "substitutions": 2,
+          "deletions": 2,
+          "insertions": 0,
+          "wer": 0.09523809523809523,
+          "capped": false
+        },
+        {
+          "hypothesis": " that sent out the girl with the exact orders how she should act if you was to come out and speak to her when you seen her. Bill, what that girl told you didn't come out of her own head. It come out of the head of the gen across the way. When you turned your back on her,",
+          "reference_words": 59,
+          "errors": 2,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 1,
+          "wer": 0.03389830508474576,
+          "capped": false
+        },
+        {
+          "hypothesis": " She gave her a nut, desiring her only to open it in the most urgent need. After a long and tiring journey, fairer than a fairy was once more received in a house, and by a lady exactly like the one she had",
+          "reference_words": 42,
+          "errors": 1,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 1,
+          "wer": 0.023809523809523808,
+          "capped": false
+        },
+        {
+          "hypothesis": " When he was sitting or standing still, he swayed back and forth incessantly, like a rocking toy. At the piano, he swayed in time to the music, and when he was not playing, his body kept up this motion, like an empty mill grinding on.",
+          "reference_words": 45,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0,
+          "capped": false
+        },
+        {
+          "hypothesis": " There was nothing that would lead us to believe that anyone had been there before. When we reached the tree, the coroner examined the ground around it carefully. When he rose, he seemed disappointed. What did you expect to find here, I asked?",
+          "reference_words": 44,
+          "errors": 3,
+          "substitutions": 2,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.06818181818181818,
+          "capped": false
+        },
+        {
+          "hypothesis": " The lonely sepulchre in which I had the morning before seeing poor mama laid. At the sight, the fountains of my grief reopened, and I cried bitterly, repeating,",
+          "reference_words": 33,
+          "errors": 7,
+          "substitutions": 2,
+          "deletions": 5,
+          "insertions": 0,
+          "wer": 0.21212121212121213,
+          "capped": false
+        },
+        {
+          "hypothesis": " Traditions, teachings, education, environment of generations of thinking have disfigured, morally broken, sin-burdened humanity. All our thought-created conditions, thought-made limitations.",
+          "reference_words": 23,
+          "errors": 1,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.043478260869565216,
+          "capped": false
+        },
+        {
+          "hypothesis": " Already you may be having dreams in your head.",
+          "reference_words": 9,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0,
+          "capped": false
+        },
+        {
+          "hypothesis": " She gave the quick call which brought the frow e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e",
+          "reference_words": 37,
+          "errors": 183,
+          "substitutions": 29,
+          "deletions": 0,
+          "insertions": 154,
+          "wer": 4.945945945945946,
+          "capped": true
+        },
+        {
+          "hypothesis": " but for the presence of Europeans would probably have subjected, absorbed, or exterminated every other Indian community east of the Mississippi and north of the Ohio. The vast tract of wilderness from the Mississippi to the Atlantic",
+          "reference_words": 37,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0,
+          "capped": false
+        },
+        {
+          "hypothesis": " Since the refusal which his cousin had steadfastly given him would naturally flow from her bashful modesty and the genuine delicacy of her character. This information, however, startled Mrs. Bennett,",
+          "reference_words": 30,
+          "errors": 1,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.03333333333333333,
+          "capped": false
+        },
+        {
+          "hypothesis": " and hoped they would if that would put an end to their sufferings. We tried at last to give them comfort by recommending out of former experiences ships biscuit, dry toast, and popcorn as remedies.",
+          "reference_words": 37,
+          "errors": 4,
+          "substitutions": 2,
+          "deletions": 2,
+          "insertions": 0,
+          "wer": 0.10810810810810811,
+          "capped": false
+        },
+        {
+          "hypothesis": " and putting graver considerations aside, that would be pleasant for neither you nor for me. To have a connection givoted for a willful murder would be an ugly blot on the Carlisle Ascucian Cornelia.",
+          "reference_words": 34,
+          "errors": 3,
+          "substitutions": 3,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.08823529411764706,
+          "capped": false
+        },
+        {
+          "hypothesis": " Fancy if you can, my extreme horrid finding a mouse drowned in that pudding sauce. I lifted the mouse out with a spoon and threw it out in the yard and then I washed the spoon in three waters.",
+          "reference_words": 40,
+          "errors": 2,
+          "substitutions": 1,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.05,
+          "capped": false
+        },
+        {
+          "hypothesis": " Ask him to wait,\" said the master. Curly, for a few moments his boots squeaked up and down the room, preparing the visitor who was waiting in the corridor for his arrival. The trembling leaven, greatly impressed by the newly invented waiting in the corridor,",
+          "reference_words": 45,
+          "errors": 2,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.044444444444444446,
+          "capped": false
+        },
+        {
+          "hypothesis": " so fastidiously neat, it glittered with glass and French china. Cousin Charles sent away a glass and a plate frowning at the girl who waited. There must have been a speck or a flaw in them. The Vions were as pretty as the dishes.",
+          "reference_words": 44,
+          "errors": 1,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.022727272727272728,
+          "capped": false
+        },
+        {
+          "hypothesis": " and never deviating into invective or exclamation. The magistrate appeared at first perfectly incredulous, but as I continued he became more attentive and interested.",
+          "reference_words": 24,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0,
+          "capped": false
+        },
+        {
+          "hypothesis": " Frank was always accommodating, especially when anything connected with his knowledge of nature was concerned. He loved to watch the small wood folk when they did not suspect his presence, and learn more and more of their interesting habits.",
+          "reference_words": 39,
+          "errors": 1,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.02564102564102564,
+          "capped": false
+        },
+        {
+          "hypothesis": " Their sharp, cur-like barks used often to rouse us. And of a dark evening we would hear them out in the fields, mousing around the stone heaps, making a queer squeaking sound like a mouse",
+          "reference_words": 36,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0,
+          "capped": false
+        },
+        {
+          "hypothesis": " Isn't that strange? The president replied instantly. Here I am studying this question day and night, and God has placed it upon me too.",
+          "reference_words": 26,
+          "errors": 1,
+          "substitutions": 0,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.038461538461538464,
+          "capped": false
+        },
+        {
+          "hypothesis": " Differentiations brought about by diverse conditions and infusions of other blood, but down at the bottom of their being, twisted into the fibers of them, is a heritage in common. A sameness in kind which time has not obliterated.",
+          "reference_words": 39,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0,
+          "capped": false
+        },
+        {
+          "hypothesis": " We were not really where the professor supposed we were. In fact, we were not upon the north shore of the sea. Now let us start upon fresh discoveries, I said. And leaving Hans to his work, we started off together.",
+          "reference_words": 41,
+          "errors": 0,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.0,
+          "capped": false
+        }
+      ],
+      "random": [
+        {
+          "hypothesis": " I could have talked a long time to such a listener. He was so quiet, so intense. He drank it all on.\" What did you say about that, Isabelle asked? I said to her on the whole, the thinnest creature I know.",
+          "reference_words": 42,
+          "errors": 6,
+          "substitutions": 6,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.14285714285714285,
+          "capped": false
+        },
+        {
+          "hypothesis": " 6 o'clock eh? You will tell Mr. Kara that I called. Give me those books. But I assure you, Sir Stemard Fisher, give me those books for the other.",
+          "reference_words": 29,
+          "errors": 2,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.06896551724137931,
+          "capped": false
+        },
+        {
+          "hypothesis": " I told you to put her down, said Priscilla. Just wait,\" said Patty, portentiously, when I went upstairs to dress for dinner, the maid met me in the hall with her eyes popping out of her head.",
+          "reference_words": 59,
+          "errors": 25,
+          "substitutions": 3,
+          "deletions": 22,
+          "insertions": 0,
+          "wer": 0.423728813559322,
+          "capped": false
+        },
+        {
+          "hypothesis": " That's a better song than Walter Malbans. Think of Robin's song as one of good cheer, but this one is of killing and happiness. I wouldn't have a bear of ears like Hill has for anything and a moral geeter rabbit.",
+          "reference_words": 42,
+          "errors": 14,
+          "substitutions": 12,
+          "deletions": 0,
+          "insertions": 2,
+          "wer": 0.3333333333333333,
+          "capped": false
+        },
+        {
+          "hypothesis": " that sent out the girl with the exact orders how she should act if you was to come out and speak to her when you seen her. Bill, what that girl told you didn't come out of her own head. It'd come out of the head of the gen across the way. And you turned your back on her.",
+          "reference_words": 59,
+          "errors": 4,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 2,
+          "wer": 0.06779661016949153,
+          "capped": false
+        },
+        {
+          "hypothesis": " She gave her a nut, desiring her only to open it in the most urgent need. After a long, entireing journey, Farrah the new ferry was once more received in the house, and by a lady exactly like the one she had",
+          "reference_words": 42,
+          "errors": 8,
+          "substitutions": 6,
+          "deletions": 1,
+          "insertions": 1,
+          "wer": 0.19047619047619047,
+          "capped": false
+        },
+        {
+          "hypothesis": " When he was sitting or standing still, he swayed back and forth incessantly like a rockin' toy. At the piano, he swayed and turned to the music, and when he was not playing his body kept up his motion, by the empty mill grinding on.",
+          "reference_words": 45,
+          "errors": 6,
+          "substitutions": 6,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.13333333333333333,
+          "capped": false
+        },
+        {
+          "hypothesis": " There was nothing that would lead us to believe that anyone had been there before. Where we reached the tree, the corner examined the ground around it carefully. When you rose, you seemed disappointed. What did you expect to find here, I asked?",
+          "reference_words": 44,
+          "errors": 7,
+          "substitutions": 6,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.1590909090909091,
+          "capped": false
+        },
+        {
+          "hypothesis": " The lonely sepulchre in which I had the morning before seemed for Mauna laid. At the sight, the fountains of my very free open, and I cried bitterly, repeating, O Mauna! L'Hath! L'Hath! L'Hath! L'Hath! L'Hath! L'Hath! L'Hath! L'Hath! L'Hath! L'Hath! L'Hath! L'Hath! L'Hath! L'Hath! L'Hath! L'Hath! L'Hath! L'Hath! L'Hath! L'Hath! L'Hath! L'Hath! L'Hath! L'Hath! L'Hath! L'Hath! L'Hath! L'Hath! L'Hath! L'H",
+          "reference_words": 33,
+          "errors": 67,
+          "substitutions": 9,
+          "deletions": 0,
+          "insertions": 58,
+          "wer": 2.0303030303030303,
+          "capped": true
+        },
+        {
+          "hypothesis": " Traditions, teachings, education, environment of generations of thinking have disfigured, morally broken, sin-burdened humanity, while all our thought-creating conditions, thought-made limitations.",
+          "reference_words": 23,
+          "errors": 3,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 1,
+          "wer": 0.13043478260869565,
+          "capped": false
+        },
+        {
+          "hypothesis": " already you're manly having dreams in their head",
+          "reference_words": 9,
+          "errors": 3,
+          "substitutions": 3,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.3333333333333333,
+          "capped": false
+        },
+        {
+          "hypothesis": " She gave the krip curl, which brought the frown verth into the scene of confusion. Where in mute agony she returned servant to servant, until with hands grasped and eyes full of tears she implored. Nari!",
+          "reference_words": 37,
+          "errors": 9,
+          "substitutions": 8,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.24324324324324326,
+          "capped": false
+        },
+        {
+          "hypothesis": " but for the presence of Europeans would probably have subjected absorbed or exterminated in every other Indian community east of the Mississippi and north of the Ohio. The vast tract of wilderness from the Mississippi to the Atlantic",
+          "reference_words": 37,
+          "errors": 1,
+          "substitutions": 0,
+          "deletions": 0,
+          "insertions": 1,
+          "wer": 0.02702702702702703,
+          "capped": false
+        },
+        {
+          "hypothesis": " Since the refusal of which his cousin had steadfastly given in him would naturally flow from her bashful modesty and then genuine delicacy of her character. This information, however, startled Mrs. Bennett.",
+          "reference_words": 30,
+          "errors": 4,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 2,
+          "wer": 0.13333333333333333,
+          "capped": false
+        },
+        {
+          "hypothesis": " and helped them to wonder if that would burden them to their sufferings. We tried at last to give them comfort. I recommend having outer former experiences, ships, biscuits, dry toast, and popcorn as remedies.",
+          "reference_words": 37,
+          "errors": 16,
+          "substitutions": 12,
+          "deletions": 3,
+          "insertions": 1,
+          "wer": 0.43243243243243246,
+          "capped": false
+        },
+        {
+          "hypothesis": " and putting braver considerations aside, that would be pleasant for neither you nor for me. To have the connection limited for a wolf and murderer would be an ugly blot on the car oil as cutian, quingunner.",
+          "reference_words": 34,
+          "errors": 11,
+          "substitutions": 8,
+          "deletions": 0,
+          "insertions": 3,
+          "wer": 0.3235294117647059,
+          "capped": false
+        },
+        {
+          "hypothesis": " Fancy if you tell my extreme horror at Freddy and Marl's throne to Mac Prune sauce. I lifted the Marl's out with a spoon and threw it out in the yard and then I washed the spoon in three waters.",
+          "reference_words": 40,
+          "errors": 11,
+          "substitutions": 9,
+          "deletions": 0,
+          "insertions": 2,
+          "wer": 0.275,
+          "capped": false
+        },
+        {
+          "hypothesis": " asked him to wait,\" said the master curly. For a few moments his boots squeaked up and down the room, preparing the visitor who was waiting in the car for his arrival. The traveling leaven greatly impressed by the newly invented waiting in the car.",
+          "reference_words": 45,
+          "errors": 6,
+          "substitutions": 6,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.13333333333333333,
+          "capped": false
+        },
+        {
+          "hypothesis": " so often studiously neat, being littered with glass and French China. Cousin Charles said the way it was in a throat, frowning at the girl who waited. There must have been a speck or a flaw in them. For violence were as pretty as the duchess.",
+          "reference_words": 44,
+          "errors": 14,
+          "substitutions": 12,
+          "deletions": 0,
+          "insertions": 2,
+          "wer": 0.3181818181818182,
+          "capped": false
+        },
+        {
+          "hypothesis": " and never deviating into room-backthrough or exclamation. I could demonstrate a period at first perfectly incredulous, but as I continued, you became more or a tenther and interested.",
+          "reference_words": 24,
+          "errors": 11,
+          "substitutions": 6,
+          "deletions": 0,
+          "insertions": 5,
+          "wer": 0.4583333333333333,
+          "capped": false
+        },
+        {
+          "hypothesis": " Think was always accommodating, especially when anything connected with his knowledge of nature was concerned. He liked to watch the small wood folk when they did not suspect his presence, and learn more and more of their interesting habits.",
+          "reference_words": 39,
+          "errors": 3,
+          "substitutions": 3,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.07692307692307693,
+          "capped": false
+        },
+        {
+          "hypothesis": " Their sharp, curled light barks used off-mentarousers. At the end of the door evening we would hear the mowering reveals, mousing around the stone heaves, making it for your sweet-in sound like a mouse.",
+          "reference_words": 36,
+          "errors": 20,
+          "substitutions": 16,
+          "deletions": 2,
+          "insertions": 2,
+          "wer": 0.5555555555555556,
+          "capped": false
+        },
+        {
+          "hypothesis": " That is not strange, the President replied instantly. Here I am, stubby misquestioned, day and night, that God has placed him upon me too.",
+          "reference_words": 26,
+          "errors": 7,
+          "substitutions": 5,
+          "deletions": 2,
+          "insertions": 0,
+          "wer": 0.2692307692307692,
+          "capped": false
+        },
+        {
+          "hypothesis": " Differentiations brought about by diverse conditions and infusions of other blood, but down at the bottom of their being, twisted into the fibers of them is a heritaging tonnum, a same misinkind which time has not obliterated.",
+          "reference_words": 39,
+          "errors": 6,
+          "substitutions": 4,
+          "deletions": 2,
+          "insertions": 0,
+          "wer": 0.15384615384615385,
+          "capped": false
+        },
+        {
+          "hypothesis": " We were not really where the Professor supposed to be. In fact, we were not upon the North Shore of the city. Now let us start upon fresh discoveries, I said. And leading Hounster's work, we started off together.",
+          "reference_words": 41,
+          "errors": 7,
+          "substitutions": 6,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.17073170731707318,
+          "capped": false
+        }
+      ],
+      "reconstruction": [
+        {
+          "hypothesis": " I could have talked a long time to such a listener. He was so quiet, so intense. He drank it all on.\" What did you sell about me? Isabel asked. I said you were on the whole with Franest creature I know.",
+          "reference_words": 42,
+          "errors": 4,
+          "substitutions": 4,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.09523809523809523,
+          "capped": null
+        },
+        {
+          "hypothesis": " 6 o'clock eh? You will tell Mr. Tara that I called. Give me those books. But I assure you, sir, Stemard Fisher. Give me those books toward the other.",
+          "reference_words": 29,
+          "errors": 3,
+          "substitutions": 3,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.10344827586206896,
+          "capped": null
+        },
+        {
+          "hypothesis": " I told you to put her out, said Priscilla. Just wait, said Patty, portentiously, when I went upstairs to dress for dinner, the maid met me in the hall with her eyes popping out of her head.",
+          "reference_words": 59,
+          "errors": 25,
+          "substitutions": 3,
+          "deletions": 22,
+          "insertions": 0,
+          "wer": 0.423728813559322,
+          "capped": null
+        },
+        {
+          "hypothesis": " That's a better song than welcome Robbins. Welcome Robbins' song is one of good cheater, but this one is of pure happiness. I wouldn't have a pair of ears like you as for anything in the moral, Peter Rabbit.",
+          "reference_words": 42,
+          "errors": 8,
+          "substitutions": 5,
+          "deletions": 2,
+          "insertions": 1,
+          "wer": 0.19047619047619047,
+          "capped": null
+        },
+        {
+          "hypothesis": " That sent out the girl with the exact orders how she should act if you was to come out and speak to her when you seen her. Bill, what that girl told you didn't come out of her own head. It come out of the head of the gen across the way. And you turned your back on her.",
+          "reference_words": 59,
+          "errors": 3,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 1,
+          "wer": 0.05084745762711865,
+          "capped": null
+        },
+        {
+          "hypothesis": " She gave her a nut, desiring her only to open it in the most urgent need. After a long, entireing journey, fairy-related fairy was once more received in her house, and by a lady exactly right away in she'd have",
+          "reference_words": 42,
+          "errors": 11,
+          "substitutions": 7,
+          "deletions": 2,
+          "insertions": 2,
+          "wer": 0.2619047619047619,
+          "capped": null
+        },
+        {
+          "hypothesis": " When he was sitting or standing still, he swayed back and forth incessantly like a rockin' toy. At the piano, he swayed and turned to the music, and when he was not playing his body kept up his motion, but an empty note grinding on.",
+          "reference_words": 45,
+          "errors": 6,
+          "substitutions": 6,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.13333333333333333,
+          "capped": null
+        },
+        {
+          "hypothesis": " There was nothing that would lead us to believe that anyone had been there before. When we reached the tree, the coroner examined the ground around it carefully. When he rose, he seemed disappointed. What did you expect to find here, I asked?",
+          "reference_words": 44,
+          "errors": 3,
+          "substitutions": 2,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.06818181818181818,
+          "capped": null
+        },
+        {
+          "hypothesis": " The lonely sepulchre in which I had the morning before a scene poor Manna laid. At the sight, the fountain of my grief reopened, and I cried bitterly, repeating, O Manna! Manna! Manna! Manna!",
+          "reference_words": 33,
+          "errors": 8,
+          "substitutions": 7,
+          "deletions": 0,
+          "insertions": 1,
+          "wer": 0.24242424242424243,
+          "capped": null
+        },
+        {
+          "hypothesis": " Traditions, teachings, education, environment of generations of thinking have disfigured, morally broken, sin-warden humanity. All our thought-created conditions, thought-made limitations,",
+          "reference_words": 23,
+          "errors": 2,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.08695652173913043,
+          "capped": null
+        },
+        {
+          "hypothesis": " already you may be having dreams in their head",
+          "reference_words": 9,
+          "errors": 1,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.1111111111111111,
+          "capped": null
+        },
+        {
+          "hypothesis": " She gave the krip curl, which brought the frown verven to the scene of confusion, where in mute agony she looked from servant to servant, until with hands clasped and eyes full of tears she implored.",
+          "reference_words": 37,
+          "errors": 5,
+          "substitutions": 4,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.13513513513513514,
+          "capped": null
+        },
+        {
+          "hypothesis": " but through the presence of Europeans would probably have subjected, absorbed, or exterminated every other Indian community east of the Mississippi and north of the Ohio. The vast tract of wilderness from the Mississippi to the Atlantic",
+          "reference_words": 37,
+          "errors": 1,
+          "substitutions": 1,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.02702702702702703,
+          "capped": null
+        },
+        {
+          "hypothesis": " Since the refusal of which his cousin had steadfastly given in would naturally fly over her bashful modesty and then genuine delicacy of her character. This information, however, startled Mrs. Bennett.",
+          "reference_words": 30,
+          "errors": 6,
+          "substitutions": 5,
+          "deletions": 0,
+          "insertions": 1,
+          "wer": 0.2,
+          "capped": null
+        },
+        {
+          "hypothesis": " and helped the lukem one of that would burden them to their sufferings. We tried at last to give them comfort. I recommend having outer former experiences, ships, biscuits, dry toast, and popcorn as remedies.",
+          "reference_words": 37,
+          "errors": 17,
+          "substitutions": 13,
+          "deletions": 3,
+          "insertions": 1,
+          "wer": 0.4594594594594595,
+          "capped": null
+        },
+        {
+          "hypothesis": " and putting braver considerations aside, that would be pleasant for neither you nor for me. To have a connection with a wolf in murder would be an ugly blot on the coyote's cuteness.",
+          "reference_words": 34,
+          "errors": 8,
+          "substitutions": 8,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.23529411764705882,
+          "capped": null
+        },
+        {
+          "hypothesis": " Ben City town might extreme horror at finding a mouse ground in that grilling sauce. I lifted the mouse out with a spoon and threw it out in the yard and then I washed the spoon in three waters.",
+          "reference_words": 40,
+          "errors": 7,
+          "substitutions": 6,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.175,
+          "capped": null
+        },
+        {
+          "hypothesis": " \"'As come to wait,' said the master currently, for a few moments his boots squeaked up and down the room, preparing the visitor who was waiting in the car for his arrival. The traveling leaven greatly impressed by the newly invented waiting in the car.",
+          "reference_words": 45,
+          "errors": 7,
+          "substitutions": 7,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.15555555555555556,
+          "capped": null
+        },
+        {
+          "hypothesis": " so more prestigious they meet, big little with glass and French China. Cousin Charles said the way it glassed in a plate frowning at the girl who waited. There must have been a speck or a flaw in them. The violins were as pretty as the dishes.",
+          "reference_words": 44,
+          "errors": 13,
+          "substitutions": 10,
+          "deletions": 0,
+          "insertions": 3,
+          "wer": 0.29545454545454547,
+          "capped": null
+        },
+        {
+          "hypothesis": " and never deviating into an effective or explanation. Can I illustrate a period that first perfectly incredulous, but as I continued, you became more attentive and interested.",
+          "reference_words": 24,
+          "errors": 10,
+          "substitutions": 7,
+          "deletions": 0,
+          "insertions": 3,
+          "wer": 0.4166666666666667,
+          "capped": null
+        },
+        {
+          "hypothesis": " Think was always accommodating, especially when anything connected with his knowledge of nature was concerned. He alleged to watch the small wood folk when they did not suspect his presence, and thrown more and more of their interesting habits.",
+          "reference_words": 39,
+          "errors": 4,
+          "substitutions": 4,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.10256410256410256,
+          "capped": null
+        },
+        {
+          "hypothesis": " Their sharp, curd-like barks used off from the rouse of the end of the dork evening we would hear the mouthing the fields, mouthing the round the stone-eaves, making it for your squeaking sound like a mouse.",
+          "reference_words": 36,
+          "errors": 19,
+          "substitutions": 14,
+          "deletions": 1,
+          "insertions": 4,
+          "wer": 0.5277777777777778,
+          "capped": null
+        },
+        {
+          "hypothesis": " That is not strange, the President replied instantly. Here I am studying this question day and night, and God has placed it upon me too.",
+          "reference_words": 26,
+          "errors": 2,
+          "substitutions": 1,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.07692307692307693,
+          "capped": null
+        },
+        {
+          "hypothesis": " Differentiations brought about by diverse conditions and infusions of other blood, but down at the bottom of their being, twisted into the fibers of them, is a heritage in common. A same missing kind which time has not obliterated.",
+          "reference_words": 39,
+          "errors": 2,
+          "substitutions": 2,
+          "deletions": 0,
+          "insertions": 0,
+          "wer": 0.05128205128205128,
+          "capped": null
+        },
+        {
+          "hypothesis": " We were not really where the professor supposed to be. In fact, we were not upon the north shore of the city. Now let us start upon fresh discoveries, I said. And meeting Hollister's work, we started off together.",
+          "reference_words": 41,
+          "errors": 7,
+          "substitutions": 6,
+          "deletions": 1,
+          "insertions": 0,
+          "wer": 0.17073170731707318,
+          "capped": null
+        }
+      ]
+    }
+  },
+  "summary": {
+    "ctc": {
+      "source": {
+        "errors": 8,
+        "words": 936,
+        "wer": 0.008547008547008548,
+        "median": 0.0,
+        "capped": []
+      },
+      "reconstruction": {
+        "errors": 146,
+        "words": 936,
+        "wer": 0.15598290598290598,
+        "median": 0.14285714285714285,
+        "capped": []
+      },
+      "random": {
+        "errors": 183,
+        "words": 936,
+        "wer": 0.1955128205128205,
+        "median": 0.19047619047619047,
+        "capped": []
+      }
+    },
+    "whisper": {
+      "source": {
+        "errors": 225,
+        "words": 936,
+        "wer": 0.2403846153846154,
+        "median": 0.03389830508474576,
+        "capped": [
+          12
+        ]
+      },
+      "random": {
+        "errors": 271,
+        "words": 936,
+        "wer": 0.28952991452991456,
+        "median": 0.19047619047619047,
+        "capped": [
+          9
+        ]
+      },
+      "reconstruction": {
+        "errors": 182,
+        "words": 936,
+        "wer": 0.19444444444444445,
+        "median": 0.15555555555555556,
+        "capped": []
+      }
+    }
+  },
+  "ctc_training_overlap": true,
+  "whisper_archived": true
+}

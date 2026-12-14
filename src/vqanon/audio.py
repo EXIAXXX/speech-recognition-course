@@ -124,3 +124,8 @@ def transform_f0(f0: torch.Tensor, strategy: str, factor: float = 1.0,
             raise ValueError("target_mean requires a positive target F0")
         return f0 * (target_mean / f0[voiced].mean())
     raise ValueError(f"Unknown F0 strategy: {strategy}")
+
+def bound_excitation_pitch(f0: torch.Tensor) -> tuple[torch.Tensor, int]:
+    """Keep unvoiced frames at zero and log/exp round trips inside the decoder limits."""
+    outside = (f0 > 0) & ((f0 < 40.001) | (f0 > 699.999))
+    return torch.where(outside, f0.clamp(40.001, 699.999), f0), int(outside.sum())

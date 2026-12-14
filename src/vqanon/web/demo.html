@@ -1,115 +1,230 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>VQ-VAE 语音匿名化演示</title>
-  <style>
-    :root { color-scheme: light; font-family: "Microsoft YaHei UI", "Segoe UI", sans-serif; color: #17212b; background: #f4f6f8; }
-    body { max-width: 880px; margin: 32px auto; padding: 0 20px; }
-    header { margin-bottom: 22px; }
-    h1 { margin: 0 0 8px; font-size: 28px; }
-    p { line-height: 1.55; }
-    .notice { border-left: 4px solid #d69018; background: #fff8e9; padding: 12px 16px; }
-    main { background: white; padding: 22px; border: 1px solid #dce2e8; border-radius: 8px; }
-    label { display: block; margin: 16px 0 6px; font-weight: 600; }
-    input, select, button { font: inherit; }
-    input[type=file], input[type=text], input[type=number], select { width: 100%; box-sizing: border-box; padding: 10px; border: 1px solid #aebbc7; border-radius: 4px; background: white; }
-    button { margin-top: 20px; border: 0; border-radius: 4px; padding: 11px 18px; color: white; background: #145b87; cursor: pointer; }
-    button:disabled { opacity: .55; cursor: wait; }
-    #status { min-height: 24px; margin-top: 16px; }
-    #result { display: none; margin-top: 20px; border-top: 1px solid #dce2e8; padding-top: 18px; }
-    audio { display: block; width: 100%; margin: 12px 0; }
-    pre { white-space: pre-wrap; overflow-wrap: anywhere; background: #f4f6f8; padding: 12px; }
-    .small { color: #4f5d6a; font-size: 14px; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A086 · 说话人匿名化</title>
+<style>
+:root{font-family:"Microsoft YaHei UI","Segoe UI",sans-serif;color:#172f3d;background:#f1f5f5;--teal:#006c60;--line:#d7e2e4}
+*{box-sizing:border-box}
+body{margin:0}
+header{background:#112b39;color:white}
+nav,main{width:min(1120px,93%);margin:auto}
+nav,.row{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+nav{min-height:68px;padding:12px 0}
+nav strong{font-size:19px}
+nav span{color:#abe1d8;font-size:14px}
+main{padding:30px 0 60px}
+h1{font-size:28px;letter-spacing:.03em;margin:0}
+h2{font-size:18px;margin:0}
+p{margin:7px 0;line-height:1.65;color:#546b77;font-size:14px}
+.workspace{display:grid;grid-template-columns:340px minmax(0,1fr);gap:20px;margin-top:20px;align-items:start}
+section,form{background:white;border:1px solid var(--line);border-radius:14px;padding:22px}
+section+section{margin-top:18px}
+fieldset{margin:0;padding:0;border:none;min-width:0}
+input,button,select{font:inherit;max-width:100%;border:1px solid #becfd3;border-radius:7px;padding:10px;background:white;color:inherit}
+input,select{width:100%;font-size:14px}
+input[type=file]{font-size:13px;padding:12px 9px;border-style:dashed;background:#f7fafb}
+button,a{color:var(--teal);cursor:pointer;font-size:14px;font-weight:600}
+button:hover{background:#edf8f6}
+button:disabled{cursor:wait;opacity:.6}
+#example{padding:6px 10px}
+#submit{width:100%;background:var(--teal);color:white;border:0;font-size:16px;margin-top:19px;min-height:47px}
+label{font-size:14px;display:block;font-weight:600;margin:16px 0 7px}
+details{margin-top:15px}
+summary{color:#496271;cursor:pointer;font-size:14px}
+audio{width:100%;height:40px;margin:10px 0 4px}
+#status{margin-bottom:0}
+#status.error{color:#a33b24}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.grid>div{min-width:0}
+.track{margin-top:20px;font-size:15px;font-weight:600}
+#empty{padding:16px 0}
+#empty p{margin:10px 0}
+canvas{width:100%;height:158px;border-radius:6px;background:#102b39;display:block}
+#metrics{background:#ebf6f3;border-radius:10px;padding:15px;margin:14px 0 0}
+#metrics b{display:block;font:600 24px "Segoe UI",sans-serif;color:#075c54}
+small{font-size:13px;color:#496271}
+table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums;margin:12px 0}
+td,th{text-align:right;border-bottom:1px solid var(--line);padding:12px 6px}
+th{color:#556c76;font-size:13px;background:#f5f8f9}
+td:first-child,th:first-child{text-align:left}
+td strong{color:var(--teal)}
+[hidden]{display:none!important}
+@media(max-width:840px){.workspace{grid-template-columns:1fr}main{padding-top:18px}section,form{padding:15px}.grid{gap:10px}td,th{font-size:12px;padding:10px 2px}canvas{height:125px}}
+</style>
 </head>
 <body>
-  <header>
-    <h1>VQ-VAE + Prosody 语音匿名化</h1>
-    <p id="modelStatus" class="small">正在检查本机模型状态…</p>
-  </header>
-  <p class="notice">课程工程演示：上传音频后，使用真实多说话人池替换说话人条件。现有结果来自小规模开发集及固定 ECAPA 攻击器，尚未完成正式隐私验收或情绪保留评估。</p>
-  <main>
-    <form id="form">
-      <label for="audio">输入语音（WAV 或 FLAC，最多 25 MiB、30 秒）</label>
-      <input id="audio" name="audio" type="file" accept="audio/wav,audio/x-wav,audio/flac,.wav,.flac" required>
-      <audio id="sourcePlayer" controls hidden aria-label="原始音频试听"></audio>
+<header><nav><strong>语音匿名化实验室</strong><span id="modelStatus">正在检查模型…</span></nav></header>
+<main>
+<div class="row"><h1>说话人匿名化</h1><small>VQ-VAE · ECAPA · HiFi-GAN</small></div>
+<div class="workspace">
+<form id="form">
+<fieldset id="settings">
+<div class="row"><h2>输入语音</h2><button id="example" type="button">载入示例 · 6.96 秒</button></div>
+<label for="audio">选择 WAV 或 FLAC</label>
+<input id="audio" name="audio" type="file" accept=".wav,.flac" required>
+<p>0.25–30 秒，最大 25 MiB</p>
+<audio id="sourcePlayer" controls hidden aria-label="试听上传的原声"></audio>
+<label for="f0_strategy">音高策略</label>
+<select name="f0_strategy" id="f0_strategy">
+<option value="original">S1　保留原音高</option>
+<option selected value="random">S2　随机缩放音高</option>
+<option value="target_mean">S3　匹配目标平均音高</option>
+</select>
+<p id="hint"></p>
+<details id="options"><summary>随机种子与来源身份</summary>
+<label for="seed">随机种子</label><input name="seed" id="seed" type="number" required value="42" min="0" max="2147483647">
+<label for="source_speaker">来源说话人 ID（可选）</label><input id="source_speaker" name="source_speaker" maxlength="120" placeholder="例如 LibriSpeech:1098">
+<p>已知 ID 可排除同名候选人。固定种子后切换策略，可保持同一句的伪身份一致。</p>
+</details>
+<button id="submit" type="submit">生成匿名语音</button>
+</fieldset>
+<p id="status" role="status" aria-live="polite"></p>
+</form>
+<div>
+<section>
+<div class="row"><h2>原声与匿名输出</h2><a id="download" hidden download="anonymous.wav">下载 WAV</a></div>
+<div id="empty"><p>选择录音或载入示例，生成后可试听两段语音，查看波形、Mel 频谱和声纹相似度。</p></div>
+<div id="result" hidden>
+<div class="grid">
+<div><div class="track">原声</div><audio id="before" controls aria-label="原声"></audio><canvas width="448" height="172" id="srcPlot" aria-label="原声峰值包络和频谱"></canvas></div>
+<div><div class="track" id="mode"></div><audio id="player" controls aria-label="匿名输出"></audio><canvas width="448" height="172" id="outPlot" aria-label="匿名峰值包络和频谱"></canvas></div>
+</div>
+<p>上方为波形峰值包络，下方为 Mel 频谱。左右图采用相同的幅度和颜色范围。</p>
+<div id="metrics" class="row">
+<div><small>声纹余弦相似度</small><b id="cosine"></b></div>
+<div><small>处理用时</small><b id="elapsed"></b></div>
+<div><small>采样率</small><b>16 kHz</b></div>
+</div>
+<p id="detail"></p><p>ECAPA 分数越高，两段录音的声纹向量越接近。单句分数无法给出匿名成功率。</p>
+</div>
+</section>
+<section>
+<h2>三种策略的离线评测</h2>
+<table>
+<thead><tr><th>处理方式</th><th>词错率 ↓</th><th>EER ↑</th><th>认出人数 ↓</th><th>UAR ↑</th></tr></thead>
+<tbody>
+<tr><td>原声</td><td>2.74%</td><td>0.00%</td><td>25 / 25</td><td>41.67%</td></tr>
+<tr><td>S1 保留</td><td>25.78%</td><td>17.67%</td><td>11 / 25</td><td><strong>41.67%</strong></td></tr>
+<tr><td>S2 随机</td><td><strong>25.03%</strong></td><td>16.67%</td><td>14 / 25</td><td>37.50%</td></tr>
+<tr><td>S3 均值</td><td>26.28%</td><td><strong>20.33%</strong></td><td><strong>8 / 25</strong></td><td>35.42%</td></tr>
+</tbody>
+</table>
+<p>LibriSpeech 开发集 25 人，Whisper 统计词错率，ECAPA 计算等错误率与 25 选 1 识别人数。情绪 UAR 来自 CREMA-D 的 48 条配对录音。</p>
+</section>
+</div></div>
+</main>
+<script>
+const get = id => document.getElementById(id);
+const message = (text, error = false) => {
+  get("status").textContent = text;
+  get("status").classList.toggle("error", error);
+};
+const hints = {
+  original: "替换说话人向量，沿用原始音高轨迹。",
+  random: "替换说话人向量，将有声部分的音高乘以 0.8–1.2 之间的随机因子。",
+  target_mean: "替换说话人向量，将有声部分的平均音高调整到所选说话人的平均值。"
+};
+function resetResult() {
+  get("result").hidden = get("download").hidden = true;
+  get("empty").hidden = false;
+  get("player").pause();
+  get("before").pause();
+  get("sourcePlayer").hidden = !get("audio").files.length;
+  get("hint").textContent = hints[get("f0_strategy").value];
+  message("");
+}
+get("form").addEventListener("input", resetResult);
+resetResult();
+for (const player of document.querySelectorAll("audio")) {
+  player.addEventListener("play", () => {
+    for (const other of document.querySelectorAll("audio")) if (other !== player) other.pause();
+  });
+}
+fetch("/api/health", {cache:"no-store"}).then(r => r.json()).then(data => {
+  get("modelStatus").textContent = data.ready ? "模型就绪 · " + data.model_updates + " 次更新" : data.error;
+}).catch(() => get("modelStatus").textContent = "推理服务未连接");
+let sourceUrl;
+function showSource() {
+  resetResult();
+  if (sourceUrl) URL.revokeObjectURL(sourceUrl);
+  const file = get("audio").files[0];
+  if (file) {
+    sourceUrl = URL.createObjectURL(file);
+    get("sourcePlayer").src = sourceUrl;
+  }
+}
+get("audio").onchange = () => {
+  get("source_speaker").value = "";
+  showSource();
+};
+get("example").onclick = async () => {
+  get("settings").disabled = true;
+  try {
+    const response = await fetch("/example.wav");
+    if (!response.ok) throw new Error("示例未安装。请将试听包解压到 examples 目录或选择自己的录音。");
+    const files = new DataTransfer();
+    files.items.add(new File([await response.blob()], "trial_02.wav", {type:"audio/wav"}));
+    get("audio").files = files.files;
+    get("seed").value = "20261127";
+    get("source_speaker").value = "LibriSpeech:1098";
+    showSource();
+    message("已载入开发集第 2 句，种子 20261127。");
+  } catch (e) {message(e.message,true)}
+  finally {get("settings").disabled = false}
+};
+function draw(canvas, data) {
+  const ctx = canvas.getContext("2d");
+  ctx.fillStyle = "#112b39";
+  ctx.fillRect(0,0,448,172);
+  ctx.fillStyle = "#69dfc3";
+  data.peaks.forEach((peak,x) => {
+    const h = Math.max(1,peak*84);
+    ctx.fillRect(x,44-h/2,1,h);
+  });
+  const pixels = atob(data.mel);
+  const image = ctx.createImageData(448,80);
+  for (let i=0;i<pixels.length;i++) {
+    const t = pixels.charCodeAt(i)/255;
+    image.data.set([15+240*t*t,22+180*t,53+95*Math.sin(t*Math.PI),255],i*4);
+  }
+  ctx.putImageData(image,0,92);
+}
+get("form").onsubmit = async event => {
+  event.preventDefault();
+  const fields = new FormData(event.currentTarget);
+  resetResult();
+  get("sourcePlayer").pause();
+  get("settings").disabled = true;
+  const started = performance.now();
+  const seconds = () => ((performance.now()-started)/1000).toFixed(1);
+  message("正在提取特征并合成语音…");
+  const timer = setInterval(() => message("正在处理 · " + seconds() + " 秒"),500);
+  try {
+    const response = await fetch("/api/infer",{method:"POST",body:fields});
+    const data = await response.json();
+    if (!data.ok) throw new Error(data.error);
+    const meta = data.metadata;
+    draw(get("srcPlot"),meta.comparison.source);
+    draw(get("outPlot"),meta.comparison.output);
+    get("mode").textContent = get("f0_strategy").selectedOptions[0].text;
+    get("before").src = sourceUrl;
+    get("sourcePlayer").hidden = true;
+    get("player").src = get("download").href = data.audio_url;
+    get("cosine").textContent = meta.comparison.cosine.toFixed(3);
+    get("elapsed").textContent = seconds()+" s";
+    let detail = "随机种子 " + meta.seed;
+    if (meta.f0_strategy==="random") detail += " · 音高因子 " + meta.f0_factor.toFixed(3);
+    if (meta.f0_strategy==="target_mean") detail += " · 目标 " + meta.target_f0_mean.toFixed(1)+" Hz";
+    if (meta.bounded_frames) detail += " · 已限制 " + meta.bounded_frames + " 个越界音高帧";
+    get("detail").textContent = detail;
+    get("result").hidden = get("download").hidden = false;
+    get("empty").hidden = true;
+    message("处理完成，可试听或下载。");
+  } catch(e) {message(e.message,true)}
+  finally {clearInterval(timer); get("settings").disabled=false}
+};
+</script>
+</body></html>
 
-      <label for="f0_strategy">匿名化韵律策略</label>
-      <select id="f0_strategy" name="f0_strategy">
-        <option value="random">随机音高因子（0.8–1.2）</option>
-        <option value="target_mean">伪说话人目标平均音高</option>
-      </select>
-
-      <label for="seed">随机种子</label>
-      <input id="seed" name="seed" type="number" min="0" max="2147483647" value="42" required>
-
-      <label for="source_speaker">已知来源 speaker ID（可选）</label>
-      <input id="source_speaker" name="source_speaker" type="text" maxlength="120" placeholder="例如 LibriSpeech:1034">
-      <p class="small">若该身份存在于伪说话人池中，算法会将其排除。身份未知时留空；来源身份排除情况需在报告中披露。</p>
-
-      <button id="submit" type="submit">运行匿名化</button>
-    </form>
-    <div id="status" role="status" aria-live="polite"></div>
-    <section id="result">
-      <h2>匿名化输出</h2>
-      <audio id="player" controls></audio>
-      <a id="download" download="anonymous.wav">下载 WAV</a>
-      <pre id="metadata"></pre>
-    </section>
-  </main>
-  <script>
-    const statusNode = document.getElementById("status");
-    const button = document.getElementById("submit");
-    const modelStatus = document.getElementById("modelStatus");
-    async function health() {
-      try {
-        const response = await fetch("/api/health", { cache: "no-store" });
-        const body = await response.json();
-        modelStatus.textContent = body.ready
-          ? `模型已就绪 · 更新步数 ${body.model_updates} · 本机推理`
-          : `暂不可用：${body.error}`;
-      } catch (_) { modelStatus.textContent = "无法连接本机推理服务。"; }
-    }
-    health();
-    let sourceUrl;
-    document.getElementById("audio").addEventListener("change", event => {
-      if (sourceUrl) URL.revokeObjectURL(sourceUrl);
-      const file = event.target.files[0];
-      const player = document.getElementById("sourcePlayer");
-      player.hidden = !file;
-      if (file) { sourceUrl = URL.createObjectURL(file); player.src = sourceUrl; }
-    });
-    document.getElementById("form").addEventListener("submit", async (event) => {
-      event.preventDefault();
-      button.disabled = true;
-      statusNode.textContent = "正在提取特征并运行模型；首次加载可能需要一些时间…";
-      document.getElementById("result").style.display = "none";
-      try {
-        const response = await fetch("/api/infer", { method: "POST", body: new FormData(event.currentTarget) });
-        const body = await response.json();
-        if (!response.ok || !body.ok) throw new Error(body.error || `请求失败（${response.status}）`);
-        const audioUrl = `${body.audio_url}?v=${Date.now()}`;
-        document.getElementById("player").src = audioUrl;
-        document.getElementById("download").href = body.audio_url;
-        document.getElementById("metadata").textContent = JSON.stringify({
-          warning: body.warning,
-          checkpoint_step: body.metadata.checkpoint_step,
-          config_name: body.metadata.config_name,
-          speaker_selection: body.metadata.speaker_selection,
-          f0_strategy: body.metadata.f0_strategy,
-          f0_factor: body.metadata.f0_factor,
-          target_f0_mean: body.metadata.target_f0_mean,
-          forward_seconds: body.metadata.forward_seconds,
-          real_time_factor: body.metadata.real_time_factor,
-          privacy_evaluated: body.metadata.privacy_evaluated
-        }, null, 2);
-        document.getElementById("result").style.display = "block";
-        statusNode.textContent = "处理完成。请试听，并注意页面上的评估限制。";
-      } catch (error) { statusNode.textContent = `处理失败：${error.message}`; }
-      finally { button.disabled = false; }
-    });
-  </script>
-</body>
-</html>

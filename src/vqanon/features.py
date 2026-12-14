@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import base64
 import json
 import os
 import time
@@ -146,3 +147,26 @@ def read_manifest(path: str | Path) -> dict:
     if not manifest.get("items"):
         raise ValueError("Manifest is empty")
     return manifest
+
+@torch.inference_mode()
+def compare_audio(data: dict, output: Path, extractor: SpeakerExtractor) -> dict:
+    """Display the two signals with shared amplitude and log-mel scales."""
+    config = data["audio_config"]
+    pcm = read_audio(output, config["sample_rate"], remove_dc=config.get("remove_dc", False))
+    generated = torch.from_numpy(pcm)
+    mel, _ = MelTransform(config)(generated[None])
+    cosine = torch.nn.functional.cosine_similarity(data["speaker"], extractor(pcm), dim=0)
+    low = min(float(data["mel"].min()), float(mel.min()))
+    high = max(float(data["mel"].max()), float(mel.max()))
+
+    def preview(wave, spectrum):
+        peaks = torch.nn.functional.adaptive_max_pool1d(wave.abs()[None, None], 448)
+        scaled = (spectrum - low) / max(high - low, 1e-6)
+        pixels = torch.nn.functional.interpolate(scaled[None, None], size=(80, 448),
+                                                  mode="bilinear", align_corners=False)[0, 0]
+        matrix = (pixels.flip(0) * 255).clamp(0, 255).byte().numpy()
+        return {"peaks": peaks.flatten().tolist(),
+                "mel": base64.b64encode(matrix.tobytes()).decode("ascii")}
+
+    return {"cosine": float(cosine), "source": preview(data["wave"], data["mel"]),
+            "output": preview(generated, mel[0])}
